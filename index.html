@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liturgia Horarum</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#5b2a86">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: recogida, solemne; un breviario, no una app de productividad.
+   IDEA: la página de un breviario interlineal: rúbricas en rojo, original en negro, glosa pequeña bajo cada grupo de palabras.
+   PICTURE: la propia hora rezable; la cabecera toma el color litúrgico del día.
+   COLOUR and TYPE: papel #f7f1e6, tinta #1d1712, rojo de rúbrica #a3241a; EB Garamond + Noto Serif Hebrew.
+   LAYOUT: una columna de lectura de 820px; pestañas de horas en una barra fija; todo se apila en el móvil. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f1e6,#15110e);--ink:light-dark(#1d1712,#eadfcc);--mut:light-dark(#6f6255,#a8998a);--red:light-dark(#a3241a,#e0715f);--rule:light-dark(#dccfba,#3a3028);--card:light-dark(#fffaf1,#1d1814);--lit:#5b2a86}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "EB Garamond",Georgia,serif;overflow-x:clip}
+header{background:var(--lit);color:#fff;padding:clamp(20px,4vw,40px) max(5vw,16px) 16px;transition:background .6s}
+@media(prefers-reduced-motion:reduce){header{transition:none}}
+.wrap{max-width:820px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 2px;font-weight:600;text-wrap:balance}
+.lat{margin:0;opacity:.85;font-size:17px;font-style:italic}
+.day{margin:8px 0 0;font-size:18px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:1px 12px;font-size:15px;white-space:nowrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:8px max(5vw,16px)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row+.row{margin-top:8px}
+.tabs{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none}
+button,input{font:16px "EB Garamond",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:10px;min-height:44px;padding:0 14px}
+button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sp{flex:1}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.seg button{border:0;border-radius:0;border-inline-start:1px solid var(--rule)}.seg button:first-child{border-inline-start:0}
+main{padding:6px max(5vw,16px) 60px}
+h2{color:var(--red);font-size:20px;font-weight:600;margin:30px 0 8px;text-align:center;line-height:1.25;text-wrap:balance}
+.sub{text-align:center;margin:-4px 0 12px;font-size:15px;letter-spacing:.02em}
+.sub .g{display:block;letter-spacing:0;text-align:center}
+.rub{color:var(--red);font-style:italic;font-size:16px;margin:10px 0 6px}
+.alt{color:var(--red);font-style:italic;font-size:15.5px;margin:2px 0 14px;padding-inline-start:1.6em}
+.badge{display:inline-block;color:var(--red);border:1px solid var(--red);border-radius:6px;font-size:14px;padding:0 8px;margin:14px 0 2px}
+.il{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:.55em;row-gap:2px;margin:0 0 9px;position:relative;padding-inline-start:1.6em}
+.il.epi{font-style:italic;font-size:.88em;justify-content:center;padding-inline-start:0}
+.w{display:inline-flex;flex-direction:column}
+.g{font:italic 13px/1.25 "EB Garamond",Georgia,serif;color:var(--mut);direction:ltr;text-align:start;margin-top:1px}
+[lang=he] .g{text-align:right}
+.v{position:absolute;inset-inline-start:0;top:.35em;color:var(--red);font-size:12px;font-style:normal}
+.m{color:var(--red)}
+.ast{color:var(--red);margin-inline-start:.15em}
+.il[lang=he]{direction:rtl;padding-inline-start:1.8em;column-gap:.7em}
+[lang=he] .wo{font-family:"Noto Serif Hebrew","SBL Hebrew","Ezra SIL",serif;font-size:1.3em;line-height:1.55}
+[lang=la],.lat{font-feature-settings:"locl" 0}
+body.orig .g{display:none}body.orig .il{row-gap:0;margin-bottom:5px}
+body.rev .fix{background:light-dark(#fff1a8,#4a3d00);border-radius:4px}
+.empty{border:1.5px dashed var(--rule);border-radius:14px;padding:22px;margin:28px 0;text-align:center}
+.empty p{margin:0 0 12px}
+.hide{display:none}
+footer{color:var(--mut);font-size:15px;padding:0 max(5vw,16px) 40px}
+footer label{display:inline-flex;gap:8px;align-items:center;min-height:44px}
+footer input{min-height:0;width:20px;height:20px}
+@media(max-width:600px){.bar{position:static}h2{font-size:19px}.il{padding-inline-start:1.4em}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1 id="ttl">Liturgia Horarum</h1>
+  <p class="lat" id="lat"></p>
+  <p class="day" id="day"></p>
+  <div class="meta" id="meta"></div>
+</div></header>
+<div class="bar"><div class="wrap">
+  <div class="row">
+    <button id="prev" aria-label="Día anterior">‹</button>
+    <input type="date" id="date" aria-label="Fecha">
+    <button id="next" aria-label="Día siguiente">›</button>
+    <button id="hoy">Hoy</button>
+    <span class="sp"></span>
+    <span class="seg" role="group" aria-label="Modo"><button data-m="inter">Interlineal</button><button data-m="orig">Original</button></span>
+    <button id="am" aria-label="Letra más pequeña">A−</button>
+    <button id="ap" aria-label="Letra más grande">A+</button>
+  </div>
+  <div class="row tabs" id="tabs" role="tablist" aria-label="Horas"></div>
+  <div class="row tabs hide" id="opts" role="group" aria-label="Hora intermedia"></div>
+</div></div>
+<main><div class="wrap" id="hora"><p>Cargando…</p></div></main>
+<footer><div class="wrap">
+  <label><input type="checkbox" id="rev"> Resaltar las palabras hebreas reparadas con el Códice de Leningrado</label>
+</div></footer>
+
+<script>
+{
+/* ---------- DÍAS DISPONIBLES: id → archivo de datos ---------- */
+const DOCS={'adv-dom1':{f:'data/adv-dom1.json',es:'Domingo I de Adviento'}};
+const HORAS=[['AD I VESPERAS','I Vísperas'],['AD INVITATORIUM','Invitatorio'],['AD LAUDES MATUTINAS','Laudes'],['AD HORAM MEDIAM','Hora intermedia'],['AD II VESPERAS','II Vísperas']];
+const OPTS=[['t','Tercia'],['s','Sexta'],['n','Nona']];
+
+/* ---------- CALENDARIO LITÚRGICO ---------- */
+const D=(y,m,d)=>new Date(y,m,d);
+const diff=(a,b)=>Math.round((Date.UTC(a.getFullYear(),a.getMonth(),a.getDate())-Date.UTC(b.getFullYear(),b.getMonth(),b.getDate()))/864e5);
+const add=(d,n)=>D(d.getFullYear(),d.getMonth(),d.getDate()+n);
+function pascua(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return D(y,mo-1,da)}
+function adviento(y){const n=D(y,11,25);return add(n,-(n.getDay()||7)-21)}
+function bautismo(y){const e=D(y,0,6);return add(e,7-e.getDay())}
+const ROM=['','I','II','III','IV'],ps4=w=>((w-1)%4)+1;
+function ciclo(d){const y=diff(d,adviento(d.getFullYear()))>=0?d.getFullYear()+1:d.getFullYear();return ['C','A','B'][y%3]}
+function tiempo(d){
+ const y=d.getFullYear(),P=pascua(y),A=adviento(y),B=bautismo(y),C=add(P,-46),r={};
+ if(diff(d,D(y,11,25))>=0||diff(d,B)<=0){r.t='Tiempo de Navidad';r.c='#a07a22';return r}
+ if(diff(d,A)>=0){const w=Math.floor(diff(d,A)/7)+1;r.t='Adviento';r.w=w;r.p=ps4(w);r.c=(w==3&&d.getDay()==0)?'#b5577a':'#5b2a86';r.key=d.getDay()==0?'adv-dom'+w:null;return r}
+ if(diff(d,add(P,-3))>=0&&diff(d,P)<0){r.t='Triduo pascual';r.c='#9b1b1b';return r}
+ if(diff(d,C)>=0&&diff(d,P)<0){const s=diff(d,add(C,4));if(s<0){r.t='Días después de Ceniza';r.p=4}else{const w=Math.floor(s/7)+1;r.t=w==6?'Semana Santa':'Cuaresma';r.w=w<6?w:null;r.p=ps4(w);if(w==4&&d.getDay()==0)r.rosa=1}r.c=r.rosa?'#b5577a':'#5b2a86';return r}
+ if(diff(d,P)>=0&&diff(d,add(P,49))<=0){const w=Math.floor(diff(d,P)/7)+1;r.t='Tiempo pascual';r.w=w;r.p=ps4(w);r.c='#a07a22';return r}
+ const w=diff(d,C)<0?Math.floor(diff(d,B)/7)+1:34-Math.floor((diff(A,d)-1)/7);
+ r.t='Tiempo ordinario';r.w=w;r.p=ps4(w);r.c='#2f6b3a';return r;
+}
+/* el sábado ya se rezan las I Vísperas del domingo */
+function docFor(d){const r=tiempo(d);if(r.key&&DOCS[r.key])return {key:r.key,first:false};const t=tiempo(add(d,1));if(d.getDay()==6&&t.key&&DOCS[t.key])return {key:t.key,first:true};return null}
+
+/* ---------- RENDER ---------- */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const langOf=t=>/[֐-׿]/.test(t)?'he':/[Ͱ-Ͽἀ-῿]/.test(t)?'grc':'la';
+function chunk(e){
+ const fix=e.fix?` fix" title="Reparada según el Códice de Leningrado (en el PDF: ${esc(e.fix.join(', '))})`:'';
+ return `<span class="w${fix}"><span class="wo${e.m?' m':''}">${esc(e.o)}${e.a?'<span class="ast">*</span>':''}</span><span class="g" lang="es">${e.g?esc(e.g):'&nbsp;'}</span></span>`;
+}
+function line(b,showSingle){
+ const lg=b.he?'he':langOf(b.c.map(e=>e.o).join(' '));
+ const ind=b.i&&b.k!='epi'?` style="padding-inline-start:${1.6+b.i*.7}em"`:'';
+ return `<div class="il${b.k=='epi'?' epi':''}" lang="${lg}"${ind}>${b.n?`<span class="v">${esc(b.n)}</span>`:''}${b.c.map(chunk).join('')}</div>`;
+}
+const optKey=t=>{const m=/(TERTI|SEXT|NON)/i.exec(t);return m?{TERTI:'t',SEXT:'s',NON:'n'}[m[1].toUpperCase()]:null};
+function renderHour(h,cyc,opt){
+ let year=null,o=null,out='';
+ for(const b of h.b){
+  if(b.k=='head'){year=null;const k=/^AD (TERTIAM|SEXTAM|NONAM)/.test(b.t)?optKey(b.t):null;if(k)o=k;else if(!/^(LECTIO|VERSUS)/.test(b.t))o=null}
+  if(b.k=='year')year=b.t;
+  if(b.k=='opt')o=optKey(b.t);
+  if(b.k=='rub'&&/^Repetir/.test(b.t))year=null;
+  const hidden=(year&&cyc!='*'&&year!=cyc)||(o&&opt!='*'&&o!=opt);
+  if(hidden)continue;
+  switch(b.k){
+   case 'head':out+=`<h2>${esc(b.t)}</h2>`;break;
+   case 'sub':out+=`<p class="sub">${esc(b.t)}${b.g?`<span class="g" lang="es">${esc(b.g)}</span>`:''}</p>`;break;
+   case 'alt':out+=`<p class="alt" lang="la">${esc(b.t)}</p>`;break;
+   case 'rub':out+=`<p class="rub" lang="la">${esc(b.t)}</p>`;break;
+   case 'year':out+=`<span class="badge">Año ${esc(b.t)}</span>`;break;
+   case 'opt':if(opt=='*')out+=`<span class="badge">${esc(b.t)}</span>`;break;
+   default:out+=line(b);
+  }
+ }
+ return out;
+}
+
+/* ---------- ESTADO ---------- */
+const $=id=>document.getElementById(id);
+const cache={};
+let cur=new Date(),size=18,mode='inter',hour=null,opt=null,allYears=false,rev=false;
+try{size=+localStorage.getItem('horas-size')||18;mode=localStorage.getItem('horas-mode2')||'inter';rev=localStorage.getItem('horas-rev')=='1'}catch(e){}
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const FMT=new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+function defaultHour(){const h=new Date().getHours();return h<9?2:h<15?3:4}
+function defaultOpt(){const h=new Date().getHours();return h<12?'t':h<15?'s':'n'}
+async function load(key){if(!cache[key]){const r=await fetch(DOCS[key].f);if(!r.ok)throw new Error(r.status);cache[key]=await r.json()}return cache[key]}
+function findDate(key){const now=new Date();for(const yy of [now.getFullYear()-1,now.getFullYear()]){const A=adviento(yy);for(let i=0;i<28;i+=7){const d=add(A,i);if(tiempo(d).key==key&&diff(now,d)<300&&diff(now,d)>=-60)return d}}return adviento(now.getFullYear())}
+
+async function render(){
+ const r=tiempo(cur),cyc=ciclo(cur),doc=docFor(cur);
+ document.querySelector('header').style.background=r.c;
+ $('day').textContent=FMT.format(cur).replace(/^./,c=>c.toUpperCase());
+ $('meta').innerHTML=[r.t,r.w?`Semana ${r.w}`:'',r.p?`Salterio: semana ${ROM[r.p]}`:'',`Año ${cyc}`].filter(Boolean).map(c=>`<span class="chip">${esc(c)}</span>`).join('');
+ $('date').value=iso(cur);
+ if(!doc){
+  $('ttl').textContent='Liturgia Horarum';$('lat').textContent='';$('tabs').innerHTML='';$('opts').classList.add('hide');
+  const av=Object.entries(DOCS).map(([k,v])=>`<button data-k="${k}">${esc(v.es)}</button>`).join(' ');
+  $('hora').innerHTML=`<div class="empty"><p>Todavía no hay textos cargados para este día.</p><p>Días disponibles:</p>${av}</div>`;
+  $('hora').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{cur=findDate(b.dataset.k);hour=null;render()});
+  return;
+ }
+ let d;
+ try{d=await load(doc.key)}catch(e){$('hora').innerHTML='<div class="empty"><p>No se pudo cargar el texto de este día.</p></div>';return}
+ $('ttl').textContent=DOCS[doc.key].es;$('lat').textContent=d.title;
+ const hs=HORAS.map(([lat,es])=>[es,d.hours.find(h=>h.name==lat)]).filter(x=>x[1]);
+ if(hour==null||hour>=hs.length)hour=doc.first?0:Math.min(defaultHour(),hs.length-1);
+ $('tabs').innerHTML=hs.map(([es],i)=>`<button role="tab" aria-selected="${i==hour}" aria-pressed="${i==hour}" data-h="${i}">${es}</button>`).join('');
+ $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{hour=+b.dataset.h;render();scrollTo(0,0)});
+ const H=hs[hour][1],media=H.name=='AD HORAM MEDIAM';
+ if(media&&!opt)opt=defaultOpt();
+ $('opts').classList.toggle('hide',!media);
+ $('opts').innerHTML=OPTS.map(([k,es])=>`<button data-o="${k}" aria-pressed="${opt==k}">${es}</button>`).join('')+`<button data-o="*" aria-pressed="${opt=='*'}">Todas</button>`;
+ $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{opt=b.dataset.o;render()});
+ const yr=H.b.some(b=>b.k=='year');
+ $('hora').innerHTML=renderHour(H,allYears?'*':cyc,media?opt:'*')+(yr?`<p style="text-align:center;margin-top:24px"><button id="yrs">${allYears?`Ver solo el año ${cyc}`:'Ver las antífonas de los años A, B y C'}</button></p>`:'');
+ if(yr)$('yrs').onclick=()=>{allYears=!allYears;render()};
+ applyPrefs();
+}
+function applyPrefs(){
+ document.body.style.fontSize=size+'px';
+ document.body.classList.toggle('orig',mode=='orig');
+ document.body.classList.toggle('rev',rev);
+ $('rev').checked=rev;
+ document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==mode));
+ try{localStorage.setItem('horas-size',size);localStorage.setItem('horas-mode2',mode);localStorage.setItem('horas-rev',rev?'1':'0')}catch(e){}
+}
+const go=n=>{cur=add(cur,n);hour=null;render()};
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('hoy').onclick=()=>{cur=new Date();hour=null;render()};
+$('date').onchange=e=>{const [y,m,d]=e.target.value.split('-').map(Number);if(y){cur=D(y,m-1,d);hour=null;render()}};
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;applyPrefs()});
+$('am').onclick=()=>{size=Math.max(14,size-1);applyPrefs()};
+$('ap').onclick=()=>{size=Math.min(28,size+1);applyPrefs()};
+$('rev').onchange=e=>{rev=e.target.checked;applyPrefs()};
+applyPrefs();render();
+try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+}
+</script>
+</body>
+</html>

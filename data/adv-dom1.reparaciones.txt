@@ -1,0 +1,31 @@
+AD I VESPERAS v: עֲ֝צָמֵ֗ינו → עֲ֝צָמֵ֗ינוּ
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v2: אֲֽשַׁחֲ֫רֶ֥ך → אֲֽשַׁחֲ֫רֶ֥ךָּ
+AD LAUDES MATUTINAS v: כָּמַ֣ה → כָּמַ֣הּ
+AD LAUDES MATUTINAS v: לְך → לְךָ
+AD LAUDES MATUTINAS v3: בַּקֹּ֣דֶש → בַּקֹּ֣דֶשׁ
+AD LAUDES MATUTINAS v: עֻ֝זְּך → עֻ֝זְּךָ
+AD LAUDES MATUTINAS v5: אֲבָרֶכְך → אֲבָרֶכְךָ
+AD LAUDES MATUTINAS v: בְּ֝שִׁמְך → בְּ֝שִׁמְךָ
+AD LAUDES MATUTINAS v: כְּנָפֶ֣יך → כְּנָפֶ֣יךָ
+AD LAUDES MATUTINAS v: תְּ֝הִלָּת֗ו → תְּ֝הִלָּת֗וֹ
+AD LAUDES MATUTINAS v: יָגִ֥ילו → יָגִ֥ילוּ
+AD LAUDES MATUTINAS v3: שְׁמ֣ו → שְׁמ֣וֹ
+AD LAUDES MATUTINAS v: יְ֝רַנְּנ֗ו → יְ֝רַנְּנ֗וּ
+AD HORAM MEDIAM v: דֹּ֭עֲכו → דֹּ֭עֲכוּ
+AD HORAM MEDIAM v27: לָ֥נו → לָ֥נוּ
+AD II VESPERAS v: אֹ֝יְבֶ֗יך → אֹ֝יְבֶ֗יךָ
+AD II VESPERAS v3: חֵ֫ילֶ֥ך → חֵ֫ילֶ֥ךָ
+AD II VESPERAS v: קֹ֖דֶש → קֹ֖דֶשׁ
+AD II VESPERAS v: לְ֝ך → לְ֝ךָ
+AD II VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
+AD II VESPERAS v4: רָקְד֣ו → רָקְד֣וּ
+AD II VESPERAS v6: תִּרְקְד֣ו → תִּרְקְד֣וּ
+AD II VESPERAS v: חַ֝לָּמִ֗יש → חַ֝לָּמִ֗ישׁ
+AD LAUDES MATUTINAS v: עֻ֝זְּךָ → עֻ֝זְּךָ֗ (acento)
+AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
+AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
