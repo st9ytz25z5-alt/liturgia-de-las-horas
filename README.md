@@ -56,7 +56,7 @@ decide la clave de cada fecha a partir de la Pascua, el Adviento y el Bautismo:
 - Tiempo ordinario: `to-dom2` … `to-dom33` (domingo del salterio con las antífonas del Benedictus y del Magníficat de los
   años A, B y C y la oración propia), `trinidad`, `corpus`, `sagrado-corazon`, `cristo-rey`.
 
-Ascensión y Corpus van en jueves, como en el breviario; `ASC_DOMINGO` y `CORPUS_DOMINGO` en `index.html` los pasan al domingo.
+Ascensión y Corpus van en domingo, como en España; con `ASC_DOMINGO` y `CORPUS_DOMINGO` a `false` en `index.html` vuelven al jueves (calendario general y breviario).
 Los tramos de páginas están en `tools/units_tiempos.py`.
 
 Lagunas del PDF: al domingo I de Cuaresma le faltan las páginas del Invitatorio y del comienzo de Laudes (se avisa en la app

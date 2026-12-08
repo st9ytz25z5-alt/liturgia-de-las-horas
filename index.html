@@ -137,8 +137,8 @@ function solemne(d){
 const ORD=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV'];
 /* ---------- PROPIO DEL TIEMPO (data/tiempos.js, generado con tools/build_tiempos.py) ---------- */
 let TV=new Set(),TV1=new Set();
-/* Ascensión y Corpus: jueves (calendario general, como el breviario) o domingo (España y otros países) */
-const ASC_DOMINGO=false,CORPUS_DOMINGO=false;
+/* Ascensión y Corpus: domingo, como en España (false = jueves, calendario general y breviario) */
+const ASC_DOMINGO=true,CORPUS_DOMINGO=true;
 const pad=n=>String(n).padStart(2,'0');
 function sagradaFamilia(y){const n=D(y,11,25),w=n.getDay();return w==0?D(y,11,30):add(n,7-w)}
 /* semana del salterio en Navidad: I desde la Sagrada Familia (o el 25 si cae en domingo), II desde el domingo siguiente */
