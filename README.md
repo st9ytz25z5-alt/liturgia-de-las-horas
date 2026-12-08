@@ -12,6 +12,7 @@ con traducción interlineal al español.
 - `tools/wlc.py`: carga el WLC y localiza una línea hebrea por aproximación. Lo usa `extract.py` cuando el hebreo del PDF viene en FreeSerif sin capa de texto fiable: el texto se reconstruye del WLC y se anota en `<salida>.geo.log`.
 - `tools/completar.py`: completa los salmos que el breviario abrevia (hebreo del WLC, glosa añadida, marcado `add`).
 - `tools/hebcover.py`: comprueba que cada salmo del JSON cubre seguido su pasaje del WLC.
+- `tools/build.py`: índice de páginas del PDF y generación en bloque del salterio (`ps1-dom` … `ps4-sab`), las Completas (`comp-dom1`, `comp-dom2`, `comp-f2` … `comp-f6`) y el propio de los santos (`santos`): `python3 tools/build.py breviario.pdf [clave …]`.
 - `sw.js`, `manifest.webmanifest`, `icon.svg`: instalación y uso sin conexión.
 
 ## Añadir un día
@@ -22,3 +23,6 @@ python3 tools/hebcheck.py /tmp/dia.json data/<id>.json   # escribe también <id>
 Si el día trae salmos abreviados, añadir los pasajes a `tools/completar.py` y ejecutar `python3 tools/completar.py data/<id>.json`.
 
 Luego registrar `<id>` en `DOCS` dentro de `index.html` (las fiestas de fecha fija llevan `fija:[mes0,día]`) y añadir el archivo a `sw.js`, subiendo la versión de la caché.
+
+## Calendario
+`index.html` decide el texto de cada día: primero un archivo por fecha (`data/dias.js`), luego las solemnidades fijas, los domingos de Adviento y, en el Tiempo ordinario, el día del salterio que toca. El sábado y la víspera de una solemnidad ofrece las I Vísperas del día siguiente, y siempre añade las Completas (tras I Vísperas, las del domingo I; en domingo y solemnidad, las del domingo II). Las memorias y fiestas del santoral salen en una pestaña aparte.
