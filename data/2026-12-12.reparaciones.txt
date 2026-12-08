@@ -21,3 +21,6 @@ AD HORAM MEDIAM v11: צִמְחָ֔ה → צִמְחָ֔הּ
 AD HORAM MEDIAM v: תַצְמִ֑יח → תַצְמִ֑יחַ
 AD HORAM MEDIAM v: יַצְמִ֤יח → יַצְמִ֤יחַ
 AD HORAM MEDIAM v: ל֑ו → ל֑וֹ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: ם׃ִָֽלָׁבִּירוּש → בִּירוּשָׁלִָֽם׃

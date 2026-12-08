@@ -112,3 +112,6 @@ nativ p1520 Ps.130.2: PDF «אֲדֹ» → WLC «אֲדֹנָי֮» (2 letra(s) 
 nativ p1521 Ps.130.7: PDF «וְהַבֵּ֖ה» → WLC «וְהַרְבֵּ֖ה» (1 letra(s) ausentes en el PDF)
 nativ p1521 Ps.130.8: PDF «יִשְׂאֵ֑ל» → WLC «יִשְׂרָאֵ֑ל» (1 letra(s) ausentes en el PDF)
 nativ p1521 Ps.130.8: PDF «כֹּ֗ל» → WLC «מִ֝כֹּ֗ל» (1 letra(s) ausentes en el PDF)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: ם׃ִָֽלָׁבִּירוּש → בִּירוּשָׁלִָֽם׃

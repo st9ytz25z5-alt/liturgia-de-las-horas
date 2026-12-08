@@ -13,6 +13,7 @@ con traducción interlineal al español.
   versión fija de morphhb: `MORPHHB_REV=<commit>`; sin red: `--no-download`.
 - `tools/wlc.py`: carga el WLC y localiza una línea hebrea por aproximación. Lo usa `extract.py` cuando el hebreo del PDF viene en FreeSerif sin capa de texto fiable: el texto se reconstruye del WLC y se anota en `<salida>.geo.log`.
 - `tools/completar.py`: completa los salmos que el breviario abrevia (hebreo del WLC, glosa añadida, marcado `add`).
+- `tools/rehaz.py`: rehace con el WLC los grupos hebreos desordenados o partidos que `hebcheck.py` no reconoce (p. ej. «Jerusalén»).
 - `tools/hebcover.py`: comprueba que cada salmo del JSON cubre seguido su pasaje del WLC.
 - `tools/build.py`: índice de páginas del PDF y generación en bloque del salterio (`ps1-dom` … `ps4-sab`), las Completas (`comp-dom1`, `comp-dom2`, `comp-f2` … `comp-f6`) y el propio de los santos (`santos`): `python3 tools/build.py breviario.pdf [clave …]`.
 - `sw.js`, `manifest.webmanifest`, `icon.svg`: instalación y uso sin conexión.
