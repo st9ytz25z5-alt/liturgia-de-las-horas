@@ -79,7 +79,9 @@ for h in d['hours']:
             for x in words(e['o']):
                 tot+=1
                 if canon(norm(x,False)) not in V1: err.append((h['name'],b.get('n',''),x,e['o']))
-                elif canon(norm(x)) not in V2: warn+=1
+                elif canon(norm(x)) not in V2:
+                    warn+=1
+                    if os.environ.get('VERACC'): print('acento:',h['name'],b.get('n',''),x)
 print(tot,'palabras hebreas;',len(err),'sin coincidencia de vocales;',warn,'con acentos distintos del WLC')
 for r in err: print(r)
 
