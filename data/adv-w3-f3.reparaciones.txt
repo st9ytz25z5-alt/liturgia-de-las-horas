@@ -39,4 +39,4 @@ AD VESPERAS v5: מִ֭מְּך → מִ֭מְּךָ (acento)
 AD VESPERAS v: יִרְצ֣ו → יִרְצ֣וּ (acento)
 AD VESPERAS v: לְעַמּ֑ו → לְעַמּ֑וֹ (acento)
 AD VESPERAS v: אִמּ֑ו → אִמּ֑וֹ (acento)
-## 12 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 12 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación

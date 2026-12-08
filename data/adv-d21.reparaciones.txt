@@ -10,4 +10,4 @@ AD LAUDES MATUTINAS v15: לְדַעְתּ֛ו → לְדַעְתּ֛וֹ (acento
 AD HORAM MEDIAM v: לְבַדּ֖ו → לְבַדּ֖וֹ (acento)
 AD HORAM MEDIAM v: וְזִמְרָת → וְזִמְרָת֙ (acento)
 AD HORAM MEDIAM v: עִירְך → עִירְךָ֖ (acento)
-## 1 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 1 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación

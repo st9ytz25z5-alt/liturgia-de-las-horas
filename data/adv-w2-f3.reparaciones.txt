@@ -39,7 +39,7 @@ AD VESPERAS v5: מִ֭מְּך → מִ֭מְּךָ (acento)
 AD VESPERAS v: יִרְצ֣ו → יִרְצ֣וּ (acento)
 AD VESPERAS v: לְעַמּ֑ו → לְעַמּ֑וֹ (acento)
 AD VESPERAS v: אִמּ֑ו → אִמּ֑וֹ (acento)
-## 35 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 138 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
 
 == Ortografía igualada al WLC (tools/acentos.py --exacto) ==
 AD HORAM MEDIAM v: מֶ֨לֶך → מֶ֨לֶךְ֙ (Jer.23.5)

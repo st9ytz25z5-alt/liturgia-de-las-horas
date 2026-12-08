@@ -46,4 +46,4 @@ AD VESPERAS v: יְבָרֵ֑כו → יְבָרֵ֑כוּ (acento)
 AD VESPERAS v: לָּ֣נו → לָּ֣נוּ (acento)
 AD VESPERAS v: אִתָּ֣נו → אִתָּ֣נוּ (acento)
 AD VESPERAS v: יֵבֹ֑שׁו → יֵבֹ֑שׁוּ (acento)
-## 13 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 13 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación

@@ -19,4 +19,7 @@ AD HORAM MEDIAM v: עִתָּ֔ה → עִתָּ֔הּ (acento)
 AD HORAM MEDIAM v: וְיָמֶ֖יה → וְיָמֶ֖יהָ (acento)
 AD HORAM MEDIAM v: הַגֵּר → הַגֵּר֙ (acento)
 AD HORAM MEDIAM v: וְנִסְפְּח֖ו → וְנִסְפְּח֖וּ (acento)
-## 5 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 4 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁמִירוּש → מִירוּשָׁלִָֽם׃

@@ -58,7 +58,10 @@ AD VESPERAS v: יְחַלּ֗ו → יְחַלּ֗וּ (acento)
 AD VESPERAS v: רֵעוֹתֶ֑יה → רֵעוֹתֶ֑יהָ (acento)
 AD VESPERAS v: יְ֝הוֹדֻ֗ך → יְ֝הוֹדֻ֗ךָ (acento)
 AD VESPERAS v: אֱלֹהֵ֑ינו → אֱלֹהֵ֑ינוּ (acento)
-## 23 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 95 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁמִירוּש → מִירוּשָׁלִָֽם׃
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD VESPERAS — Ps.45.5: repuesta la línea que faltaba «עַֽל־דְּבַר־אֱ֭מֶת וְעַנְוָה־צֶ֑דֶק» (copiada de cua-0sab.json)

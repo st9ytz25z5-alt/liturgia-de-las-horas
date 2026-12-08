@@ -76,13 +76,15 @@ def dom4():
     return {'title':a['title'],'es':'Domingo IV de Adviento','hours':v1+a['hours']}
 
 LET=re.compile(r'[א-ת]')
-def skel(t): return ''.join(c for c in LET.findall(t) if c not in 'וי').translate(str.maketrans('ךםןףץ','כמנפצ'))
+def skel(t): return ''.join(c for c in LET.findall(t) if c not in 'ויה').translate(str.maketrans('ךםןףץ','כמנפצ'))
 def gnorm(g): return re.sub(r'!(?:a!)+$','!',g or '')
 def hkey(b): return (tuple(gnorm(e.get('g')) for e in b['c']),skel(' '.join(e['o'] for e in b['c'])))
 import difflib
 from datetime import date
 def akey(b):
-    if b.get('he') and b.get('c'): return 'H'+json.dumps([gnorm(e.get('g')) for e in b['c']],ensure_ascii=False)
+    """Clave para alinear: el hebreo por sus consonantes (sin matres), el latín y el griego por el texto original."""
+    if b.get('c') and b.get('he'): return 'H'+skel(' '.join(e['o'] for e in b['c']))
+    if b.get('c'): return 'L'+' '.join(' '.join(e['o'] for e in b['c']).split())
     return json.dumps(b,ensure_ascii=False,sort_keys=True)
 def data(k):
     p=os.path.join(ROOT,'data',k+'.json')
@@ -110,18 +112,31 @@ def refs(k,name):
         hr(data(f'ps{W}-{dw}'),HN[hh],('AD II VESPERAS',))
     return out
 def alinea(bs,ref):
-    """Alinea con una hora ya revisada (por glosas): toma su hebreo corregido y los versos que se añadieron (add)."""
+    """Alinea con una hora ya revisada: toma su hebreo corregido, sus glosas revisadas y los versos que se añadieron (add)."""
     x=[akey(b) for b in bs];y=[akey(b) for b in ref];out=[];n=0
     for op,i1,i2,j1,j2 in difflib.SequenceMatcher(None,x,y,autojunk=False).get_opcodes():
         if op=='equal':
             for i,j in zip(range(i1,i2),range(j1,j2)):
-                if bs[i].get('he') and bs[i]!=ref[j]: out.append(copy.deepcopy(ref[j]));n+=1
+                ng=lambda x:sum(1 for e in x.get('c',[]) if e.get('g'))
+                if bs[i]!=ref[j] and (bs[i].get('he') or ng(ref[j])>=ng(bs[i])):   # hebreo corregido, glosas revisadas
+                    out.append(copy.deepcopy(ref[j]));n+=1
                 else: out.append(bs[i])
         elif op=='insert' and all(b.get('add') for b in ref[j1:j2]): out+=copy.deepcopy(ref[j1:j2]);n+=j2-j1
         elif op=='replace' and all(b.get('he') for b in bs[i1:i2]+ref[j1:j2]) and any(b.get('add') for b in ref[j1:j2]):
             out+=copy.deepcopy(ref[j1:j2]);n+=1
         elif op in('delete','replace','insert'): out+=bs[i1:i2]
     return out,n
+def seccion(bs,head):
+    i=next((i for i,b in enumerate(bs) if b['k']=='head' and txt(b).strip().upper().startswith(head)),None)
+    if i is None: return None
+    j=next((j for j in range(i+1,len(bs)) if bs[j]['k']=='head'),len(bs))
+    return i,j
+def padrenuestro(bs):
+    """El Padrenuestro, tal como quedó revisado (griego y latín con glosa española), del 1-12-2026."""
+    ref=next(h['b'] for h in data('2026-12-01')['hours'] if h['name']=='AD LAUDES MATUTINAS')
+    a=seccion(ref,'PATER NOSTER');b=seccion(bs,'PATER NOSTER')
+    if not a or not b: return bs
+    return bs[:b[0]]+copy.deepcopy(ref[a[0]:a[1]])+bs[b[1]:]
 def reusa(fn):
     """Toma el hebreo de los archivos ya revisados que traen el mismo texto; corrige «!a!a!a!» de la extracción."""
     k=os.path.basename(fn)[:-5];d=json.load(open(fn));n=0;g=0
@@ -129,10 +144,11 @@ def reusa(fn):
         for b in h['b']:
             for e in b.get('c',[]):
                 if e.get('g') and gnorm(e['g'])!=e['g']: e['g']=gnorm(e['g']);g+=1
+        h['b']=padrenuestro(h['b'])
         for r in refs(k,h['name'])[:1]:   # la primera: el día de 2026; si no, el salterio
             h['b'],m=alinea(h['b'],r);n+=m
     json.dump(d,open(fn,'w'),ensure_ascii=False,separators=(',',':'))
-    if n: open(fn[:-5]+'.reparaciones.txt','a').write(f'## {n} líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación\n')
+    if n: open(fn[:-5]+'.reparaciones.txt','a').write(f'## {n} líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación\n')
     return n,g
 
 FIXTOOLS=[['completar.py'],['rehaz.py'],['acentos.py','--corrige','--exacto'],['huecos.py','--corrige'],['glosas.py','--corrige'],['latin_acentos.py','--corrige']]

@@ -19,3 +19,4 @@
 == Revisión del latín y del griego (a mano) ==
 07-13|S. Teresiæ a Iesu de Los Andes, virginis (in Chilia) (Festum): virgínalis → virginális (acento)
 11-22|S. Cæciliæ, virginis et martyris (Memoria): aurórafinem → auróra finem (palabras pegadas)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

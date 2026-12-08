@@ -108,3 +108,4 @@ AD VESPERAS — Ps.11.2: repuesta la línea que faltaba «כּוֹנְנ֣וּ �
 AD LAUDES MATUTINAS — Ps.5.12: repuesta la línea que faltaba «וְתָסֵ֣ךְ עָלֵ֑ימוֹ» (copiada de ps1-f2.json)
 AD HORAM MEDIAM — Ps.19.15: repuesta la línea que faltaba «וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ» (copiada de 2026-12-25.json)
 AD VESPERAS — Ps.15.5: repuesta la línea que faltaba «וְשֹׁ֥חַד עַל־נָקִ֗י לֹ֥א לָ֫קָ֥ח» (copiada de ps1-f2.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

@@ -56,7 +56,16 @@ _ v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ (acento)
 _ v: קָ֝דְשְׁך → קָ֝דְשְׁךָ֗ (acento)
 _ v: שַׁ֝בְּח֗וּהו → שַׁ֝בְּח֗וּהוּ (acento)
 _ v: תֵּלֵ֔כו → תֵּלֵ֔כוּ (acento)
-## 139 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 296 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+III|f2|LAUDES v: ם׃ִָֽלָׁוּדְבַר־יְהוָ֖ה מִירוּש → וּדְבַר־יְהוָ֖ה מִירוּשָׁלִָֽם׃
+IV|f3|VESP. v: םִַ֑לָׁאִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּש → אִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּשָׁלִַ֑ם
+IV|f5|LAUDES v10: םִַ֛לָׁשִׂמְח֧וּ אֶת־יְרוּש → שִׂמְח֧וּ אֶת־יְרוּשָׁלִַ֛ם
+IV|f5|LAUDES v: ם תְּנֻחָֽמוּ׃ִַ֖לָׁוּבִירֽוּש → וּבִירֽוּשָׁלִַ֖ם תְּנֻחָֽמוּ׃
+IV|f5|LAUDES v2: ם יְהוָ֑הִַ֣לָׁבּוֹנֵ֣ה יְרוּש → בּוֹנֵ֣ה יְרוּשָׁלִַ֣ם יְהוָ֑ה
+III|f6|LAUDES v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃
+IV|f6|LAUDES v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 III|f2|LAUDES — Ps.96.10: repuesta la línea que faltaba «אַף־תִּכּ֣וֹן תֵּ֭בֵל בַּל־תִּמּ֑וֹט» (copiada de 2026-12-13.json)

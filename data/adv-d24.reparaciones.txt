@@ -13,4 +13,7 @@ AD HORAM MEDIAM v: ל֑ו → ל֑וֹ (acento)
 AD HORAM MEDIAM v11: צִמְחָ֔ה → צִמְחָ֔הּ (acento)
 AD HORAM MEDIAM v: תַצְמִ֑יח → תַצְמִ֑יחַ (acento)
 AD HORAM MEDIAM v: יַצְמִ֤יח → יַצְמִ֤יחַ (acento)
-## 2 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 1 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: ם׃ִָֽלָׁבִּירוּש → בִּירוּשָׁלִָֽם׃

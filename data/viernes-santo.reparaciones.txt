@@ -81,3 +81,4 @@ AD VESPERAS — Ps.143.3: repuesta la línea que faltaba «דִּכָּ֣א לָ
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD VESPERAS — Ps.143.1: repuesta la línea que faltaba «הַאֲזִ֥ינָה אֶל־תַּחֲנוּנַ֑י» (copiada de comp-f3.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

@@ -103,3 +103,4 @@ AD LAUDES MATUTINAS — Ps.84.4: repuesta la línea que faltaba «אֲשֶׁר־
 AD HORAM MEDIAM — Ps.71.20: repuesta la línea que faltaba «תָּשׁ֥וּב תְּחַיֵּ֑ינִו» (copiada de pas-7f2.json)
 AD HORAM MEDIAM — Ps.71.19: repuesta la línea que faltaba «אֲשֶׁר־עָשִׂ֥יתָ גְדֹל֑וֹת» (copiada de pas-7f2.json)
 AD HORAM MEDIAM — Ps.71.3: repuesta la línea que faltaba «צִוִּ֥יתָ לְהוֹשִׁיעֵ֑נִי» (copiada de pas-7f2.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

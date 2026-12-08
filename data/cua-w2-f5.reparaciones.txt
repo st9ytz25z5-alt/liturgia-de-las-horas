@@ -101,3 +101,4 @@ AD HORAM MEDIAM — Ps.57.5: repuesta la línea que faltaba «בְּֽנֵי־א
 AD HORAM MEDIAM — Ps.56.5: repuesta la línea que faltaba «בֵּאלֹהִ֣ים בָּ֭טַחְתִּי לֹ֣א אִירָ֑א» (copiada de 2026-12-10.json)
 AD VESPERAS — Ps.72.16: repuesta la línea que faltaba «יִרְעַ֣שׁ כַּלְּבָנ֣וֹן פִּרְי֑וֹ» (copiada de ps2-f5.json)
 AD VESPERAS — Ps.72.15: repuesta la línea que faltaba «וְיִתְפַּלֵּ֣ל בַּעֲד֣וֹ תָמִ֑יד» (copiada de ps2-f5.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

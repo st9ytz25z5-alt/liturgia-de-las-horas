@@ -85,3 +85,4 @@ AD HORAM MEDIAM — Ps.40.6: repuesta la línea que faltaba «נִֽפְלְאֹ
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD LAUDES MATUTINAS — Ps.19.7: repuesta la línea que faltaba «וּתְקוּפָת֥וֹ עַל־קְצוֹתָ֑ם» (copiada de ascension.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

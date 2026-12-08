@@ -39,7 +39,10 @@ AD VESPERAS v: אֵ֝לֶ֗יך → אֵ֝לֶ֗יךָ (acento)
 AD VESPERAS v8: בִּרְצוֹנְך → בִּרְצוֹנְךָ֮ (acento)
 AD VESPERAS v: פָנֶ֗יך → פָנֶ֗יךָ (acento)
 AD VESPERAS v: ב֑ו → ב֑וֹ (acento)
-## 29 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+## 136 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: ם לְעִיִּֽים׃ִַ֣לָׁשָׂ֖מוּ אֶת־יְרוּש → שָׂ֖מוּ אֶת־יְרוּשָׁלִַ֣ם לְעִיִּֽים׃
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD LAUDES MATUTINAS — Ps.99.8: repuesta la línea que faltaba «אֵ֣ל נֹ֭שֵׂא הָיִ֣יתָ לָהֶ֑ם» (copiada de 2026-12-17.json)

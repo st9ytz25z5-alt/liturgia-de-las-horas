@@ -34,3 +34,4 @@ AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acen
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD HORAM MEDIAM v: כׇּל־אֹ֖ רַ ח שֶׁ֣קֶר שָׂנֵֽאתִי׃ → כָּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).
