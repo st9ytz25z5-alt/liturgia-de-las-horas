@@ -14,3 +14,6 @@ AD VESPERAS v: יְבָרֵ֑כו → יְבָרֵ֑כוּ
 AD VESPERAS v: לָּ֣נו → לָּ֣נוּ
 AD VESPERAS v: אִתָּ֣נו → אִתָּ֣נוּ
 AD LAUDES MATUTINAS v: פָנַי → פָנַי֙ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: רַ כּ֖ וּדְבָרָ֥יו מִשֶּׁ֗מֶן → רַכּ֖וּ דְבָרָ֥יו מִשֶּׁ֗מֶן

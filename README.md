@@ -63,6 +63,10 @@ decide la clave de cada fecha a partir de la Pascua, el Adviento y el Bautismo:
 Ascensión y Corpus van en domingo, como en España; con `ASC_DOMINGO` y `CORPUS_DOMINGO` a `false` en `index.html` vuelven al jueves (calendario general y breviario).
 Los tramos de páginas están en `tools/units_tiempos.py`.
 
+Hebreo: tras extraer, `hebcheck.py` repara palabra a palabra con el WLC y `rehaz.py` rehace los grupos desordenados;
+lo poco que no resuelven se corrige en `A_MANO` (`tools/build_tiempos.py`). Comprobado: ≈97.000 palabras hebreas, todas con
+las consonantes y vocales del Códice de Leningrado (quedan avisos de acentos, que el PDF a veces omite).
+
 Lagunas del PDF: al domingo I de Cuaresma le faltan las páginas del Invitatorio y del comienzo de Laudes (se avisa en la app
 y se toma la salmodia del domingo I del salterio). Las Horas intermedias de algunas solemnidades remiten a la salmodia
 complementaria, que aún no está cargada.

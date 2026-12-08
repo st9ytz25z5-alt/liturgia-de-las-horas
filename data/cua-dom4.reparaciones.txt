@@ -35,3 +35,8 @@ AD HORAM MEDIAM v: וָנַ֨חַת → וָנַ֨חַת֙ (acento)
 AD HORAM MEDIAM v: יִשְׁכַּח → יִשְׁכַּח֙ (acento)
 AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
 AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD I VESPERAS v: ם׃ִָֽלָׁבִּ֝שְׁעָרַ֗יִךְ יְרוּש → בִּ֝שְׁעָרַ֗יִךְ יְרוּשָׁלִָֽם׃
+AD I VESPERAS v3: ם הַבְּנוּיָ֑הִַ֥לָׁיְרוּש → יְרוּשָׁלִַ֥ם הַבְּנוּיָ֑ה
+AD I VESPERAS v6: םִָ֑לָׁשַׁ֭אֲלוּ שְׁל֣וֹם יְרוּש → שַׁ֭אֲלוּ שְׁל֣וֹם יְרוּשָׁלִָ֑ם

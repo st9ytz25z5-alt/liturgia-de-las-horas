@@ -45,3 +45,6 @@ AD LAUDES MATUTINAS v: בְ֝ךָ → בְ֝ךָ֗ (acento)
 AD LAUDES MATUTINAS v: וּבְיָ֣דְךָ → וּבְיָ֣דְךָ֔ (acento)
 AD LAUDES MATUTINAS v9: אַיָּלוֹת → אַיָּלוֹת֮ (acento)
 AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁוּדְבַר־יְהוָ֖ה מִירוּש → וּדְבַר־יְהוָ֖ה מִירוּשָׁלִָֽם׃

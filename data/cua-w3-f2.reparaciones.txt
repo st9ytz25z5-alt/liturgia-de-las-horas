@@ -82,3 +82,6 @@ AD HORAM MEDIAM v: עָרֹם → עָרֹם֙ (acento)
 AD HORAM MEDIAM v: וּמִבְּשָׂרְךָ → וּמִבְּשָׂרְךָ֖ (acento)
 AD HORAM MEDIAM v: אֲהַבְתִּ֔יך → אֲהַבְתִּ֔יךְ (acento)
 AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁוּדְבַר־יְהוָ֖ה מִירוּש → וּדְבַר־יְהוָ֖ה מִירוּשָׁלִָֽם׃

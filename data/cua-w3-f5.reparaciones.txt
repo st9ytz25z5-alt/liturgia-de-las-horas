@@ -70,3 +70,6 @@ AD LAUDES MATUTINAS v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (
 AD HORAM MEDIAM v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (acento)
 AD HORAM MEDIAM v: שְׁבוּתְךָ → שְׁבוּתְךָ֖ (acento)
 AD VESPERAS v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: ם לְעִיִּֽים׃ִַ֣לָׁשָׂ֖מוּ אֶת־יְרוּש → שָׂ֖מוּ אֶת־יְרוּשָׁלִַ֣ם לְעִיִּֽים׃

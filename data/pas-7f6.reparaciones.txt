@@ -13,3 +13,6 @@ AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
 AD LAUDES MATUTINAS v: נַפְשֶׁ֔ך → נַפְשֶׁ֔ךָ
 AD LAUDES MATUTINAS v: הִכִּיתָ֔נו → הִכִּיתָ֔נוּ
 AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃

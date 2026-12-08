@@ -11,3 +11,6 @@ AD HORAM MEDIAM v: וּפִסֵּ֔ח → וּפִסֵּ֔חַ
 AD HORAM MEDIAM v11: וּגְאָל֕ו → וּגְאָל֕וֹ
 AD HORAM MEDIAM v8: םִָ֑לָׁוְשָׁכְנ֖וּ → SIN REPARAR (0 candidatos)
 AD HORAM MEDIAM v8: יְרוּש → SIN REPARAR (0 candidatos)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v8: םִָ֑לָׁוְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּש → וְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּשָׁלִָ֑ם

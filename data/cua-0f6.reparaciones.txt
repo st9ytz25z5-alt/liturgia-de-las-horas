@@ -14,3 +14,6 @@ AD LAUDES MATUTINAS v: נַפְשׁ֔ו → נַפְשׁ֔וֹ
 AD HORAM MEDIAM v3: שִׁמְע֖ו → שִׁמְע֖וּ
 AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
 AD LAUDES MATUTINAS v: לַמָּ֨וֶת → לַמָּ֨וֶת֙ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃

@@ -31,3 +31,6 @@ AD HORAM MEDIAM v: יְצַרְתִּ֤יך → יְצַרְתִּ֤יךָ
 AD HORAM MEDIAM v22: פְּשָׁעֶ֔יך → פְּשָׁעֶ֔יךָ
 AD HORAM MEDIAM v22: חַטֹּאותֶ֑יך → חַטֹּאותֶ֑יךָ
 AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: כׇּל־אֹ֖ רַ ח שֶׁ֣קֶר שָׂנֵֽאתִי׃ → כָּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃

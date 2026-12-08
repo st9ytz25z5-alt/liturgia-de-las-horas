@@ -56,3 +56,10 @@ AD LAUDES MATUTINAS v: פָנַי → פָנַי֙ (acento)
 AD HORAM MEDIAM v9: מֶסֶךְ → מֶסֶךְ֮ (acento)
 AD HORAM MEDIAM v31: פִּשְׁעֵיכֶם → פִּשְׁעֵיכֶם֙ (acento)
 AD VESPERAS v: הָיִ֑ית → הָיִ֑יתָ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v9: אֱלֹהִ֑יםָֽה ה֣וּא → ה֣וּא הָֽאֱלֹהִ֑ים
+SIN RESOLVER AD HORAM MEDIAM v3: עַד־מָתַ֖ירְ שָׁעִ֥ים׀ יְהוָ֑ה
+AD HORAM MEDIAM v: עַד־מָ֝תַ֗ירְ שָׁעִ֥ים יַעֲלֹֽזוּ׃ → עַד־מָ֝תַ֗י רְשָׁעִ֥ים יַעֲלֹֽזוּ׃
+## a mano (Ps 94,3 según el WLC)
+AD HORAM MEDIAM v3: עַד־מָתַ֖ירְ שָׁעִ֥ים׀ יְהוָ֑ה → עַד־מָתַ֖י רְשָׁעִ֥ים׀ יְהוָ֑ה

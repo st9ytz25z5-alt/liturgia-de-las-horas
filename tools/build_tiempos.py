@@ -282,6 +282,8 @@ def build(U):
         for n in range(2,34): D[f'to-dom{n}']=dict(to_dom(n,P[n]),src=['to-ant','to-or'])
     return D
 
+A_MANO={'עַד־מָתַ֖ירְ שָׁעִ֥ים׀ יְהוָ֑ה':'עַד־מָתַ֖י רְשָׁעִ֥ים׀ יְהוָ֑ה'}   # Ps 94,3: rehaz.py no lo separa bien
+
 if __name__=='__main__':
     pdf=sys.argv[1];cache=sys.argv[2] if len(sys.argv)>2 else os.path.join(tempfile.gettempdir(),'tiempos')
     only=set(sys.argv[3:])
@@ -298,6 +300,17 @@ if __name__=='__main__':
         if log: open(rp,'w').write(log+'\n')
         keys.append(k)
         print(k,d['es'],[(h['name'].replace('AD ',''),len(h['b'])) for h in d['hours']])
+    # grupos hebreos desordenados: tools/rehaz.py los rehace con el WLC; lo que no resuelve va en A_MANO
+    subprocess.run([sys.executable,os.path.join(HERE,'rehaz.py')]+[os.path.join(ROOT,'data',k+'.json') for k in keys],check=True)
+    for k in keys:
+        fn=os.path.join(ROOT,'data',k+'.json');d=json.load(open(fn));n=0
+        for h in d['hours']:
+            for b in h['b']:
+                for e in b.get('c',[]):
+                    if e['o'] in A_MANO: e.setdefault('fix',[]).append(e['o']);e['o']=A_MANO[e['o']];n+=1
+        if n:
+            json.dump(d,open(fn,'w'),ensure_ascii=False,separators=(',',':'))
+            open(os.path.join(ROOT,'data',k+'.reparaciones.txt'),'a').write('## a mano (según el WLC)\n'+''.join(f'{a} → {b}\n' for a,b in A_MANO.items())) 
     js=os.path.join(ROOT,'data','tiempos.js')
     v1=[k for k in keys if any(h['name']=='AD I VESPERAS' for h in json.load(open(os.path.join(ROOT,'data',k+'.json')))['hours'])]
     open(js,'w').write('/* Claves del propio del tiempo (cualquier año) y las que tienen I Vísperas. Generado por tools/build_tiempos.py */\n'

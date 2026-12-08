@@ -17,3 +17,6 @@ AD LAUDES MATUTINAS v: שַׁ֝בְּח֗וּהו → שַׁ֝בְּח֗וּהו
 AD HORAM MEDIAM v: אֹ֖ → SIN REPARAR (0 candidatos)
 AD HORAM MEDIAM v: רַ → SIN REPARAR (0 candidatos)
 AD HORAM MEDIAM v: ח → SIN REPARAR (0 candidatos)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: כׇּל־אֹ֖ רַ ח שֶׁ֣קֶר שָׂנֵֽאתִי׃ → כָּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃
