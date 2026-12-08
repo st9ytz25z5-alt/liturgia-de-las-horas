@@ -18,3 +18,6 @@ AD II VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
 AD I VESPERAS v: חֲ֝סִידְךָ → חֲ֝סִידְךָ֗ (acento)
 AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
 AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: וּמְעוֹנָת֣וֹ → וּמְע֖וֹנָת֣וֹ (Ps.76.3)

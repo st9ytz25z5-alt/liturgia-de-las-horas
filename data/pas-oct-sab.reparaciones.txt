@@ -19,3 +19,7 @@ AD LAUDES MATUTINAS v3: שְׁמ֣ו → שְׁמ֣וֹ
 AD LAUDES MATUTINAS v: יְ֝רַנְּנ֗ו → יְ֝רַנְּנ֗וּ
 AD LAUDES MATUTINAS v: עֻ֝זְּךָ → עֻ֝זְּךָ֗ (acento)
 AD LAUDES MATUTINAS v: שִׁ֣ירו → שִׁ֣ירוּ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)
+AD HORAM MEDIAM v33: חֻקֶּ֑יךָ → חֻקֶּ֗יךָ (Ps.119.33)

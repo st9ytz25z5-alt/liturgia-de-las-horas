@@ -13,3 +13,9 @@ AD HORAM MEDIAM v: אֲ֝זַמֶּרְך → אֲ֝זַמֶּרְךָ
 AD HORAM MEDIAM v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (acento)
 ## ss-cena
 AD VESPERAS v: ב֑ו → ב֑וֹ
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: שָׁרָשֶׁ֗יהָ → שָׁ֝רָשֶׁ֗יהָ (Ps.80.10)
+AD LAUDES MATUTINAS v: אַפְּךָ → אַפְּךָ֖ (Isa.12.1)
+AD HORAM MEDIAM v3: שׁוֹרְרַ֣י → שׁ֭וֹרְרַי (Ps.56.3)
+AD VESPERAS v: שָׁ֗לוֹם → שָׁ֝ל֗וֹם (Ps.72.7)

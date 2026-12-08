@@ -17,3 +17,7 @@ AD LAUDES MATUTINAS v: שַׁ֝בְּח֗וּהו → שַׁ֝בְּח֗וּהו
 AD HORAM MEDIAM v: אֹ֖ → SIN REPARAR (0 candidatos)
 AD HORAM MEDIAM v: רַ → SIN REPARAR (0 candidatos)
 AD HORAM MEDIAM v: ח → SIN REPARAR (0 candidatos)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: הָאֶ֙בֶן֙ → הָאֶ֨בֶן֙ (Ezek.36.26)
+AD HORAM MEDIAM v: וְ֝ת֣וֹרָתְךָ֗ → וְ֝תֽוֹרָתְךָ֗ (Ps.119.174)

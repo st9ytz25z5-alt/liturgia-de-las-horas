@@ -82,3 +82,7 @@ AD HORAM MEDIAM v: עָרֹם → עָרֹם֙ (acento)
 AD HORAM MEDIAM v: וּמִבְּשָׂרְךָ → וּמִבְּשָׂרְךָ֖ (acento)
 AD HORAM MEDIAM v: אֲהַבְתִּ֔יך → אֲהַבְתִּ֔יךְ (acento)
 AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v6: אֱלֹהַי → אֱלֹהַי֮ (Ps.40.6)
+AD VESPERAS v16: תּ֖וּבַלְנָה → תּ֭וּבַלְנָה (Ps.45.16)

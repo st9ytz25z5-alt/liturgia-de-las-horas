@@ -36,3 +36,14 @@ cua-dom1 p4577 Ps.95.7: PDF «צֹ֣אן» → WLC «וְצֹ֣אן» (1 letra(s
 cua-dom1 p4577 Ps.95.7: PDF «יָד֑» → WLC «יָד֑וֹ» (1 letra(s) ausentes en el PDF)
 cua-dom1 p4577 Ps.95.10: PDF «יָדְּ» → WLC «יָדְע֥וּ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 cua-dom1 p4577 Ps.95.10: PDF «דְכָֽי» → WLC «דְרָכָֽי» (1 letra(s) ausentes en el PDF)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)
+AD HORAM MEDIAM v: וְשַׁבְתָּ → וְשַׁבְתָּ֙ (Deut.4.30)
+AD HORAM MEDIAM v31: יַרְפְּךָ → יַרְפְּךָ֖ (Deut.4.31)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)

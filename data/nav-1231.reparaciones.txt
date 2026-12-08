@@ -30,3 +30,6 @@ AD HORAM MEDIAM v: אִמְר֕ו → אִמְר֕וּ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁכָּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּש → כָּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)

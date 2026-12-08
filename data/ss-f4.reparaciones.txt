@@ -17,3 +17,8 @@ AD LAUDES MATUTINAS v: פָנַי → פָנַי֙ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD HORAM MEDIAM v: רַ כּ֖ וּדְבָרָ֥יו מִשֶּׁ֗מֶן → רַכּ֖וּ דְבָרָ֥יו מִשֶּׁ֗מֶן
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: שְׁנ֗וֹת → שְׁ֝נ֗וֹת (Ps.77.6)
+AD LAUDES MATUTINAS v: שְׁנ֗וֹת → שְׁ֝נ֗וֹת (Ps.77.11)
+AD LAUDES MATUTINAS v5: בַּלֶּ֙חֶם֙ → בַּלֶּ֨חֶם֙ (1Sam.2.5)

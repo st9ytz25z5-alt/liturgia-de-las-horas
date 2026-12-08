@@ -82,3 +82,6 @@ AD HORAM MEDIAM v: עָרֹם → עָרֹם֙ (acento)
 AD HORAM MEDIAM v: וּמִבְּשָׂרְךָ → וּמִבְּשָׂרְךָ֖ (acento)
 AD HORAM MEDIAM v: אֲהַבְתִּ֔יך → אֲהַבְתִּ֔יךְ (acento)
 AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: וְהַתִּפְאֶ֙רֶת֙ → וְהַתִּפְאֶ֨רֶת֙ (1Chr.29.11)

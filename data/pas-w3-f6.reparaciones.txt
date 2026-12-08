@@ -57,3 +57,6 @@ AD LAUDES MATUTINAS v: הִגִּידָ֗ה → הִגִּידָ֗הּ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: מַדּ֙וּעַ֙ → מַדּ֨וּעַ֙ (Jer.14.19)

@@ -17,3 +17,14 @@ AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
 AD LAUDES MATUTINAS v: גֵוְךָ → גֵוְךָ֖ (acento)
 AD LAUDES MATUTINAS v: כְּמִסְפֵּד → כְּמִסְפֵּד֙ (acento)
 AD LAUDES MATUTINAS v: הַמִּסְפֵּד → הַמִּסְפֵּד֙ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v11: אָמַ֙רְתִּי֙ → אָמַ֨רְתִּי֙ (Isa.38.11)
+AD LAUDES MATUTINAS v: חַיַּי → חַיַּי֙ (Isa.38.12)
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)

@@ -70,3 +70,12 @@ AD LAUDES MATUTINAS v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (
 AD HORAM MEDIAM v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (acento)
 AD HORAM MEDIAM v: שְׁבוּתְךָ → שְׁבוּתְךָ֖ (acento)
 AD VESPERAS v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)

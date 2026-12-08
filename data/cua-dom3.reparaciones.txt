@@ -29,3 +29,14 @@ AD HORAM MEDIAM v: וָנַ֨חַת → וָנַ֨חַת֙ (acento)
 AD HORAM MEDIAM v: יִשְׁכַּח → יִשְׁכַּח֙ (acento)
 AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
 AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)
+AD HORAM MEDIAM v: וְשַׁבְתָּ → וְשַׁבְתָּ֙ (Deut.4.30)
+AD HORAM MEDIAM v31: יַרְפְּךָ → יַרְפְּךָ֖ (Deut.4.31)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)

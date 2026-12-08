@@ -76,3 +76,15 @@ AD LAUDES MATUTINAS v10: םִַ֛לָׁשִׂמְח֧וּ אֶת־יְרוּש �
 AD LAUDES MATUTINAS v: ם תְּנֻחָֽמוּ׃ִַ֖לָׁוּבִירֽוּש → וּבִירֽוּשָׁלִַ֖ם תְּנֻחָֽמוּ׃
 AD LAUDES MATUTINAS v2: ם יְהוָ֑הִַ֣לָׁבּוֹנֵ֣ה יְרוּש → בּוֹנֵ֣ה יְרוּשָׁלִַ֣ם יְהוָ֑ה
 AD HORAM MEDIAM v5: םִָ֑לָׁוּ֭רְאֵה בְּט֣וּב יְרוּש → וּ֭רְאֵה בְּט֣וּב יְרוּשָׁלִָ֑ם
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: ת֝֗וֹרָתְךָ֗ → תֽ֝וֹרָתְךָ֗ (Ps.119.153)
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: ת֝֗וֹרָתְךָ֗ → תֽ֝וֹרָתְךָ֗ (Ps.119.153)
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: ת֝֗וֹרָתְךָ֗ → תֽ֝וֹרָתְךָ֗ (Ps.119.153)
+AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)

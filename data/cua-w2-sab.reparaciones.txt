@@ -31,3 +31,9 @@ AD HORAM MEDIAM v: יְצַרְתִּ֤יך → יְצַרְתִּ֤יךָ
 AD HORAM MEDIAM v22: פְּשָׁעֶ֔יך → פְּשָׁעֶ֔יךָ
 AD HORAM MEDIAM v22: חַטֹּאותֶ֑יך → חַטֹּאותֶ֑יךָ
 AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: אָבִ֙יךָ֙ → אָבִ֨יךָ֙ (Deut.32.7)
+AD LAUDES MATUTINAS v10: יִמְצָאֵ֙הוּ֙ → יִמְצָאֵ֨הוּ֙ (Deut.32.10)
+AD LAUDES MATUTINAS v: יְסֹֽבְבֶ֙נְהוּ֙ → יְסֹֽבְבֶ֨נְהוּ֙ (Deut.32.10)
+AD LAUDES MATUTINAS v11: כְּנֶ֙שֶׁר֙ → כְּנֶ֨שֶׁר֙ (Deut.32.11)

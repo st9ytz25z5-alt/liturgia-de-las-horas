@@ -11,3 +11,8 @@ AD LAUDES MATUTINAS v: מִירוּש → SIN REPARAR (0 candidatos)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁוּדְבַר־יְהוָ֖ה מִירוּש → וּדְבַר־יְהוָ֖ה מִירוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v4: לָה → לָהּ֮ (Ps.84.4)
+AD LAUDES MATUTINAS v: וְיֹרֵ֙נוּ֙ → וְיֹרֵ֨נוּ֙ (Isa.2.3)
+AD VESPERAS v: נַ֝֗חְלָה → נַ֗֜חְלָה (Ps.124.4)

@@ -20,6 +20,7 @@ sys.argv = _argv
 hc = R.hc
 ACC = re.compile(r'[֑-ֽ֯׀׃]')   # acentos, meteg, paseq, sof pasuq
 PASHTA = '֙'
+HEBW = '[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4-\u05C7\u05D0-\u05EA]'   # letra o marca (no maqaf, paseq ni sof pasuq)
 v1 = lambda w: hc['canon'](hc['norm'](w, False))
 v2 = lambda w: hc['canon'](hc['norm'](w))
 
@@ -86,7 +87,7 @@ def run(p, corrige):
                     if corrige and k in ('acento', 'mappiq'):
                         # el WLC sin qamats qatan: conserva el del PDF si lo hay
                         new = ref.replace('ָ', 'ׇ') if 'ׇ' in w and 'ׇ' not in ref and ref.count('ָ') == 1 else ref
-                        e['o'] = re.sub(r'(?<![֐-׿])' + re.escape(w) + r'(?![֐-׿])', new, e['o'], count=1)
+                        e['o'] = re.sub(r'(?<!' + HEBW + r')' + re.escape(w) + r'(?!' + HEBW + r')', new, e['o'], count=1)
                         e.setdefault('fix', []).append(w); changed += 1
     if changed:
         json.dump(d, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))

@@ -60,3 +60,14 @@ AD HORAM MEDIAM v6: בָטַחְתִּי → בָטַחְתִּי֮ (acento)
 AD VESPERAS v: יְ֝שַׂגֶּבְךָ → יְ֝שַׂגֶּבְךָ֗ (acento)
 AD VESPERAS v: וּ֝בִישׁ֥וּעָתְךָ → וּ֝בִישׁ֥וּעָתְךָ֗ (acento)
 AD VESPERAS v: שִׁ֝מְךָ → שִׁ֝מְךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v11: אָמַ֙רְתִּי֙ → אָמַ֨רְתִּי֙ (Isa.38.11)
+AD LAUDES MATUTINAS v: חַיַּי → חַיַּי֙ (Isa.38.12)
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)

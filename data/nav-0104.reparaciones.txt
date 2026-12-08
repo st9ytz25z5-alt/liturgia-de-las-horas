@@ -14,3 +14,12 @@ AD HORAM MEDIAM v8: יְרוּש → SIN REPARAR (0 candidatos)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD HORAM MEDIAM v8: םִָ֑לָׁוְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּש → וְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּשָׁלִָ֑ם
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: עַמְּךָ → עַמְּךָ֔ (Jer.31.7)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: עַמְּךָ → עַמְּךָ֔ (Jer.31.7)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: עַמְּךָ → עַמְּךָ֔ (Jer.31.7)

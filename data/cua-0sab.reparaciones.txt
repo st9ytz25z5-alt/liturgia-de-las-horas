@@ -17,3 +17,8 @@ AD HORAM MEDIAM v: יְצַרְתִּ֤יך → יְצַרְתִּ֤יךָ
 AD HORAM MEDIAM v22: פְּשָׁעֶ֔יך → פְּשָׁעֶ֔יךָ
 AD HORAM MEDIAM v22: חַטֹּאותֶ֑יך → חַטֹּאותֶ֑יךָ
 AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: הָאֶ֙בֶן֙ → הָאֶ֨בֶן֙ (Ezek.36.26)
+AD HORAM MEDIAM v: וְ֝ת֣וֹרָתְךָ֗ → וְ֝תֽוֹרָתְךָ֗ (Ps.119.174)
+AD HORAM MEDIAM v16: תּ֖וּבַלְנָה → תּ֭וּבַלְנָה (Ps.45.16)

@@ -31,3 +31,10 @@ AD HORAM MEDIAM v: יְצַרְתִּ֤יך → יְצַרְתִּ֤יךָ
 AD HORAM MEDIAM v22: פְּשָׁעֶ֔יך → פְּשָׁעֶ֔יךָ
 AD HORAM MEDIAM v22: חַטֹּאותֶ֑יך → חַטֹּאותֶ֑יךָ
 AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v8: אַפֶּ֙יךָ֙ → אַפֶּ֨יךָ֙ (Exod.15.8)
+AD LAUDES MATUTINAS v12: נָטִ֙יתָ֙ → נָטִ֨יתָ֙ (Exod.15.12)
+AD LAUDES MATUTINAS v: בְעׇזְּךָ → בְעָזְּךָ֖ (Exod.15.13)
+AD LAUDES MATUTINAS v17: וְתִטָּעֵ֙מוֹ֙ → וְתִטָּעֵ֨מוֹ֙ (Exod.15.17)
+AD HORAM MEDIAM v33: חֻקֶּ֑יךָ → חֻקֶּ֗יךָ (Ps.119.33)

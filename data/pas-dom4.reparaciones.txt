@@ -27,3 +27,6 @@ AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 AD I VESPERAS v: ם׃ִָֽלָׁבִּ֝שְׁעָרַ֗יִךְ יְרוּש → בִּ֝שְׁעָרַ֗יִךְ יְרוּשָׁלִָֽם׃
 AD I VESPERAS v3: ם הַבְּנוּיָ֑הִַ֥לָׁיְרוּש → יְרוּשָׁלִַ֥ם הַבְּנוּיָ֑ה
 AD I VESPERAS v6: םִָ֑לָׁשַׁ֭אֲלוּ שְׁל֣וֹם יְרוּש → שַׁ֭אֲלוּ שְׁל֣וֹם יְרוּשָׁלִָ֑ם
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: וּמְעוֹנָת֣וֹ → וּמְע֖וֹנָת֣וֹ (Ps.76.3)

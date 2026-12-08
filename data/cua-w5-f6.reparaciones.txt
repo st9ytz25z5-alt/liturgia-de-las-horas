@@ -86,3 +86,8 @@ AD HORAM MEDIAM v: שְׁלוֹמֵ֨נוּ → שְׁלוֹמֵ֨נוּ֙ (acen
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD VESPERAS v7: ג֖וֹיִם → ג֭וֹיִם (Ps.46.7)
+Is 53,2: ל֖ו → ל֖וֹ (revisión a mano)
+Is 52,15: שָׁמְע֖ו → שָׁמְע֖וּ (revisión a mano)

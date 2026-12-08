@@ -36,3 +36,7 @@ AD LAUDES MATUTINAS v: שִׁ֣ירו → שִׁ֣ירוּ (acento)
 AD LAUDES MATUTINAS v: שְׁלָחַ֨נִי → שְׁלָחַ֨נִי֙ (acento)
 AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
 AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)
+AD HORAM MEDIAM v: וּמְעוֹנָת֣וֹ → וּמְע֖וֹנָת֣וֹ (Ps.76.3)

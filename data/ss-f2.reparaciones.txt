@@ -41,3 +41,14 @@ AD HORAM MEDIAM v: וַ֝אֲמִתְּךָ → וַ֝אֲמִתְּךָ֗ (acen
 AD HORAM MEDIAM v: אֶחְפֹּץ → אֶחְפֹּץ֙ (acento)
 AD HORAM MEDIAM v: אֲהַבְתִּ֔יך → אֲהַבְתִּ֔יךְ (acento)
 AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v6: אֱלֹהַי → אֱלֹהַי֮ (Ps.40.6)
+AD HORAM MEDIAM v: חֲמָתְךָ → חֲמָתְךָ֖ (Jer.18.20)
+AD VESPERAS v16: תּ֖וּבַלְנָה → תּ֭וּבַלְנָה (Ps.45.16)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: חֲמָתְךָ → חֲמָתְךָ֖ (Jer.18.20)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD HORAM MEDIAM v: חֲמָתְךָ → חֲמָתְךָ֖ (Jer.18.20)

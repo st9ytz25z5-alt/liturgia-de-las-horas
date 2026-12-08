@@ -42,3 +42,8 @@ AD LAUDES MATUTINAS v: לִ֝בּ֗ו → לִ֝בּ֗וֹ (acento)
 AD VESPERAS v: שִׁ֝מְךָ → שִׁ֝מְךָ֗ (acento)
 AD VESPERAS v: יְ֝שַׂגֶּבְךָ → יְ֝שַׂגֶּבְךָ֗ (acento)
 AD VESPERAS v: וּ֝בִישׁ֥וּעָתְךָ → וּ֝בִישׁ֥וּעָתְךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v9: אִוִּיתִ֙יךָ֙ → אִוִּיתִ֨יךָ֙ (Isa.26.9)
+AD LAUDES MATUTINAS v: מִשְׁפָּטֶ֙יךָ֙ → מִשְׁפָּטֶ֨יךָ֙ (Isa.26.9)
+AD VESPERAS v3: יִ֝שְׂרָאֵל → יִ֭שְׂרָאֵל (Ps.131.3)

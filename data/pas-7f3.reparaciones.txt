@@ -7,3 +7,8 @@ AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
 AD LAUDES MATUTINAS v: אִתָּ֣נו → אִתָּ֣נוּ
 AD VESPERAS v: לְעַמּ֑ו → לְעַמּ֑וֹ
 AD VESPERAS v: אִמּ֑ו → אִמּ֑וֹ
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v9: אִוִּיתִ֙יךָ֙ → אִוִּיתִ֨יךָ֙ (Isa.26.9)
+AD LAUDES MATUTINAS v: מִשְׁפָּטֶ֙יךָ֙ → מִשְׁפָּטֶ֨יךָ֙ (Isa.26.9)
+AD VESPERAS v3: יִ֝שְׂרָאֵל → יִ֭שְׂרָאֵל (Ps.131.3)

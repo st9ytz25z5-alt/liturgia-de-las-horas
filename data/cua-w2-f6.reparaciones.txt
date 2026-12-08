@@ -86,3 +86,11 @@ AD HORAM MEDIAM v: שְׁלוֹמֵ֨נוּ → שְׁלוֹמֵ֨נוּ֙ (acen
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v3: אֱל֙וֹהַ֙ → אֱל֨וֹהַ֙ (Hab.3.3)
+AD LAUDES MATUTINAS v: שָׁמַ֙יִם֙ → שָׁמַ֨יִם֙ (Hab.3.3)
+AD LAUDES MATUTINAS v4: וְנֹ֙גַהּ֙ → וְנֹ֨גַהּ֙ (Hab.3.4)
+AD LAUDES MATUTINAS v13: יָצָ֙אתָ֙ → יָצָ֨אתָ֙ (Hab.3.13)
+AD LAUDES MATUTINAS v: אָנ֙וּחַ֙ → אָנ֨וּחַ֙ (Hab.3.16)
+Hab 3,2: בְּרֹ֖ גֶזרַ חֵ֥ם → בְּרֹ֖גֶז רַחֵ֥ם (revisión a mano)

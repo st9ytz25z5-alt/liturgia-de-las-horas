@@ -24,3 +24,15 @@ AD VESPERAS v: אֵ֝לֶיך → אֵ֝לֶיךָ
 AD LAUDES MATUTINAS v: גֵוְךָ → גֵוְךָ֖ (acento)
 AD HORAM MEDIAM v: הָיִ֑ית → הָיִ֑יתָ (acento)
 AD HORAM MEDIAM v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v11: אָמַ֙רְתִּי֙ → אָמַ֨רְתִּי֙ (Isa.38.11)
+AD LAUDES MATUTINAS v: חַיַּי → חַיַּי֙ (Isa.38.12)
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+AD HORAM MEDIAM v: וּמְעוֹנָת֣וֹ → וּמְע֖וֹנָת֣וֹ (Ps.76.3)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
