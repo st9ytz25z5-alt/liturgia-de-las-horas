@@ -137,6 +137,14 @@ def padrenuestro(bs):
     a=seccion(ref,'PATER NOSTER');b=seccion(bs,'PATER NOSTER')
     if not a or not b: return bs
     return bs[:b[0]]+copy.deepcopy(ref[a[0]:a[1]])+bs[b[1]:]
+def evangelico(bs):
+    """Benedictus, Magníficat y Nunc dimittis solo en griego con su interlineal (sin la traducción latina «alt»), como el resto de la app."""
+    out=[];ev=False
+    for b in bs:
+        if b['k']=='head': ev=txt(b).strip().upper().startswith('CANTICUM EVANGELICUM')
+        if ev and b['k']=='alt': continue
+        out.append(b)
+    return out
 def reusa(fn):
     """Toma el hebreo de los archivos ya revisados que traen el mismo texto; corrige «!a!a!a!» de la extracción."""
     k=os.path.basename(fn)[:-5];d=json.load(open(fn));n=0;g=0
@@ -144,7 +152,7 @@ def reusa(fn):
         for b in h['b']:
             for e in b.get('c',[]):
                 if e.get('g') and gnorm(e['g'])!=e['g']: e['g']=gnorm(e['g']);g+=1
-        h['b']=padrenuestro(h['b'])
+        h['b']=evangelico(padrenuestro(h['b']))
         for r in refs(k,h['name'])[:1]:   # la primera: el día de 2026; si no, el salterio
             h['b'],m=alinea(h['b'],r);n+=m
     json.dump(d,open(fn,'w'),ensure_ascii=False,separators=(',',':'))
