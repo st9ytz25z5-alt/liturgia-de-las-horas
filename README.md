@@ -19,3 +19,13 @@ python3 tools/extract.py dia.pdf /tmp/dia.json
 python3 tools/hebcheck.py /tmp/dia.json data/<id>.json   # escribe también <id>.json.log
 ```
 Luego registrar `<id>` en `DOCS` dentro de `index.html` (las fiestas de fecha fija llevan `fija:[mes0,día]`) y añadir el archivo a `sw.js`, subiendo la versión de la caché.
+
+## Diciembre de 2026
+```
+python3 tools/build_dic2026.py "Liturgia Horarum (...) December MMXXVI.pdf"
+```
+Genera `data/2026-12-DD.json` (un archivo por día, ya montado: semana de Adviento filtrada,
+salmodia de feria en el 17-23, memorias como hora `MEMORIA`, y al final las I Vísperas del día
+siguiente cuando tocan) y `data/dias.js` (`const DIAS={'2026-12-01':{f,es,c}}`), y los añade a `sw.js`.
+El 8 es `data/inmaculada.json`. Los tramos de páginas de cada día están en `UNITS`.
+
