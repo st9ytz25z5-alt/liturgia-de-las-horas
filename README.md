@@ -82,5 +82,8 @@ Judit, Eclesiástico, Sabiduría…). No hay errores de extracción; las diferen
 Latín: cotejado con la Nova Vulgata y revisada la coherencia de los acentos en todo el año (`latin_acentos.py`).
 
 Lagunas del PDF: al domingo I de Cuaresma le faltan las páginas del Invitatorio y del comienzo de Laudes (se avisa en la app
-y se toma la salmodia del domingo I del salterio). Las Horas intermedias de algunas solemnidades remiten a la salmodia
-complementaria, que aún no está cargada.
+y se toma la salmodia del domingo I del salterio).
+La salmodia complementaria (Sal 119-127, series I-III para Tercia, Sexta y Nona) está en `data/psal-compl.json`
+(tramo `psal-compl`, págs. 1452-1466). `index.html` la pone en toda Hora intermedia que remite a ella: como su salmodia
+si el día no trae salmos (Santa María Madre de Dios, San José, Anunciación, Sagrado Corazón…) o, si los trae, como
+salmodia para las otras Horas; se ve la serie de la Hora elegida.

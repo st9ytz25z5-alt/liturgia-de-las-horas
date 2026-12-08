@@ -228,6 +228,27 @@ def split_dom1(U):
     return [{'name':'AD I VESPERAS','b':vesp},{'name':'AD INVITATORIUM','b':inv},{'name':'AD LAUDES MATUTINAS','b':laud}]+[h for h in U['cua-dom1']['hours'][1:]]
 def b_head(b,pre): return b['k']=='head' and txt(b).strip().upper().startswith(pre)
 
+def psal_compl(U):
+    """Salmodia complementaria: un «hour» por serie (AD TERTIAM, AD SEXTAM, AD NONAM).
+    index.html la pone en la Hora intermedia de las solemnidades y de los días que remiten a ella."""
+    bs=U['psal-compl']['hours'][0]['b'];out=[];i=0
+    GL=lambda x:(x['k']=='rub' and re.match(r'^[a-záéíóúñ¿¡]',x['t'])) or (x['k']=='l' and not x.get('he') and len(x.get('c',[]))==1 and not x['c'][0].get('g') and re.match(r'^[a-záéíóúñ¿¡]',x['c'][0]['o']))
+    while i<len(bs):
+        b=bs[i]
+        if b['k']=='rub' and b['t'].strip() in('( )','()'): i+=1;continue
+        if b['k']=='l' and b.get('he') and len(b['c'])==1 and not b['c'][0].get('g'):
+            j=i+1;gl=[]
+            while j<len(bs) and GL(bs[j]): gl.append(bs[j].get('t') or bs[j]['c'][0]['o']);j+=1
+            if gl:   # glosa de una línea hebrea partida en dos renglones (de derecha a izquierda)
+                b=copy.deepcopy(b);b['c'][0]['g']=' '.join(reversed(gl));out.append(b);i=j;continue
+        out.append(b);i+=1
+    hs=[];cur=None
+    for b in out:
+        if b['k']=='head' and re.match(r'^SERIES (I|II|III) AD (TERTIAM|SEXTAM|NONAM)',b['t']):
+            cur={'name':'AD '+b['t'].split(' AD ')[1],'b':[]};hs.append(cur);continue
+        if cur: cur['b'].append(b)
+    return {'title':'PSALMODIA COMPLEMENTARIS','es':'Salmodia complementaria','hours':hs,'src':['psal-compl']}
+
 FES=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado']
 FERLAT=['DOMINICA','FERIA II','FERIA III','FERIA IV','FERIA V','FERIA VI','SABBATO']
 ORDN=['','primera','segunda','tercera','cuarta','quinta','sexta','séptima']
@@ -306,6 +327,7 @@ def build(U):
         else: wk,dow={'6':2,'7':3}[m.group(4)],FER.index(m.group(5))
         for h in d['hours']:
             if h['name']=='AD HORAM MEDIAM': h['b']=complete_hm(h['b'],wk,dow)
+    if 'psal-compl' in U: D['psal-compl']=psal_compl(U)
     # domingos del T.O.
     if 'to-ant' in U:
         P=propria_to(U)
