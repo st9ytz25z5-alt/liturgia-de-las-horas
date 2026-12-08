@@ -54,6 +54,8 @@ h2{color:var(--red);font-size:20px;font-weight:600;margin:30px 0 8px;text-align:
 .v{position:absolute;inset-inline-start:0;top:.35em;color:var(--red);font-size:12px;font-style:normal}
 .m{color:var(--red)}
 .ast{color:var(--red);margin-inline-start:.15em}
+.il.add,.w.add{background:light-dark(#ece2cf,#2a221b);border-radius:6px}
+.nota{font-size:14px;color:var(--mut);font-style:italic;margin:10px 0}.nota b{background:light-dark(#ece2cf,#2a221b);border-radius:4px;padding:0 6px;font-weight:normal}
 .il[lang=he]{direction:rtl;padding-inline-start:1.8em;column-gap:.7em}
 [lang=he] .wo{font-family:"Noto Serif Hebrew","SBL Hebrew","Ezra SIL",serif;font-size:1.3em;line-height:1.55}
 [lang=la],.lat{font-feature-settings:"locl" 0}
@@ -96,13 +98,15 @@ footer input{min-height:0;width:20px;height:20px}
 
 <script>
 {
-/* ---------- DÍAS DISPONIBLES: id → archivo de datos ---------- */
-const DOCS={
- 'adv-dom1':{f:'data/adv-dom1.json',es:'Domingo I de Adviento'},
- 'adv-dom2':{f:'data/adv-dom2.json',es:'Domingo II de Adviento'}
-};
-const HORAS=[['AD I VESPERAS','I Vísperas'],['AD INVITATORIUM','Invitatorio'],['AD LAUDES MATUTINAS','Laudes'],['AD HORAM MEDIAM','Hora intermedia'],['AD II VESPERAS','II Vísperas']];
+/* ---------- TEXTOS DISPONIBLES (data/<clave>.json, generados con tools/build.py) ---------- */
+/* días con archivo propio por fecha (data/dias.js: const DIAS={'2026-12-01':{f,es}}) tienen prioridad */
+let PD={};
+const KEYS=new Set(['adv-dom1','adv-dom2','adv-dom3','inmaculada',
+ 'comp-dom1','comp-dom2','comp-f2','comp-f3','comp-f4','comp-f5','comp-f6',
+ ...[1,2,3,4].flatMap(w=>['dom','f2','f3','f4','f5','f6','sab'].map(d=>`ps${w}-${d}`))]);
+const HN={'MEMORIA':'Memoria','AD I VESPERAS':'I Vísperas','AD INVITATORIUM':'Invitatorio','AD LAUDES MATUTINAS':'Laudes','AD HORAM MEDIAM':'Hora intermedia','AD VESPERAS':'Vísperas','AD II VESPERAS':'II Vísperas','AD COMPLETORIUM':'Completas'};
 const OPTS=[['t','Tercia'],['s','Sexta'],['n','Nona']];
+const DOW=['dom','f2','f3','f4','f5','f6','sab'],DIASEM=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 
 /* ---------- CALENDARIO LITÚRGICO ---------- */
 const D=(y,m,d)=>new Date(y,m,d);
@@ -115,38 +119,97 @@ const ROM=['','I','II','III','IV'],ps4=w=>((w-1)%4)+1;
 function ciclo(d){const y=diff(d,adviento(d.getFullYear()))>=0?d.getFullYear()+1:d.getFullYear();return ['C','A','B'][y%3]}
 function tiempo(d){
  const y=d.getFullYear(),P=pascua(y),A=adviento(y),B=bautismo(y),C=add(P,-46),r={};
- if(diff(d,D(y,11,25))>=0||diff(d,B)<=0){r.t='Tiempo de Navidad';r.c='#a07a22';return r}
- if(diff(d,A)>=0){const w=Math.floor(diff(d,A)/7)+1;r.t='Adviento';r.w=w;r.p=ps4(w);r.c=(w==3&&d.getDay()==0)?'#b5577a':'#5b2a86';r.key=d.getDay()==0?'adv-dom'+w:null;return r}
- if(diff(d,add(P,-3))>=0&&diff(d,P)<0){r.t='Triduo pascual';r.c='#9b1b1b';return r}
- if(diff(d,C)>=0&&diff(d,P)<0){const s=diff(d,add(C,4));if(s<0){r.t='Días después de Ceniza';r.p=4}else{const w=Math.floor(s/7)+1;r.t=w==6?'Semana Santa':'Cuaresma';r.w=w<6?w:null;r.p=ps4(w);if(w==4&&d.getDay()==0)r.rosa=1}r.c=r.rosa?'#b5577a':'#5b2a86';return r}
- if(diff(d,P)>=0&&diff(d,add(P,49))<=0){const w=Math.floor(diff(d,P)/7)+1;r.t='Tiempo pascual';r.w=w;r.p=ps4(w);r.c='#a07a22';return r}
+ if(diff(d,D(y,11,25))>=0||diff(d,B)<=0){r.t='Tiempo de Navidad';r.s='nav';r.c='#a07a22';return r}
+ if(diff(d,A)>=0){const w=Math.floor(diff(d,A)/7)+1;r.t='Adviento';r.s='adv';r.w=w;r.p=ps4(w);r.c=(w==3&&d.getDay()==0)?'#b5577a':'#5b2a86';return r}
+ if(diff(d,add(P,-3))>=0&&diff(d,P)<0){r.t='Triduo pascual';r.s='tri';r.c='#9b1b1b';return r}
+ if(diff(d,C)>=0&&diff(d,P)<0){const s=diff(d,add(C,4));r.s='cua';if(s<0){r.t='Días después de Ceniza';r.p=4}else{const w=Math.floor(s/7)+1;r.t=w==6?'Semana Santa':'Cuaresma';r.w=w<6?w:null;r.p=ps4(w);if(w==4&&d.getDay()==0)r.rosa=1}r.c=r.rosa?'#b5577a':'#5b2a86';return r}
+ if(diff(d,P)>=0&&diff(d,add(P,49))<=0){const w=Math.floor(diff(d,P)/7)+1;r.t='Tiempo pascual';r.s='pas';r.w=w;r.p=ps4(w);r.c='#a07a22';return r}
  const w=diff(d,C)<0?Math.floor(diff(d,B)/7)+1:34-Math.floor((diff(A,d)-1)/7);
- r.t='Tiempo ordinario';r.w=w;r.p=ps4(w);r.c='#2f6b3a';return r;
+ r.t='Tiempo ordinario';r.s='ord';r.w=w;r.p=ps4(w);r.c='#2f6b3a';return r;
 }
-/* el sábado ya se rezan las I Vísperas del domingo */
-function docFor(d){const r=tiempo(d);if(r.key&&DOCS[r.key])return {key:r.key,first:false};const t=tiempo(add(d,1));if(d.getDay()==6&&t.key&&DOCS[t.key])return {key:t.key,first:true};return null}
+/* solemnidades de fecha fija con texto propio (la Inmaculada pasa al lunes si cae en domingo de Adviento) */
+function solemne(d){
+ const m=d.getMonth(),dd=d.getDate();
+ if(m==11&&dd==8&&d.getDay()!=0)return {key:'inmaculada',es:'Inmaculada Concepción de la Virgen María',c:'#2f5f9e'};
+ if(m==11&&dd==9&&d.getDay()==1)return {key:'inmaculada',es:'Inmaculada Concepción de la Virgen María (trasladada)',c:'#2f5f9e'};
+ return null;
+}
+const ORD=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV'];
+/* oficio del día: clave del texto, semana del salterio y nombre */
+function oficio(d){
+ const r=tiempo(d),dow=d.getDay(),S=solemne(d);
+ if(S)return {key:S.key,es:S.es,c:S.c,rank:'S',wk:r.p};
+ if(r.s=='adv'){
+  const dd=d.getDate(),dec=d.getMonth()==11;
+  if(dow==0)return {key:'adv-dom'+r.w,es:`Domingo ${ROM[r.w]} de Adviento`,rank:'D',wk:r.p};
+  if(dec&&dd>=17)return {key:'adv-d'+dd,es:`${DIASEM[dow]}, ${dd} de diciembre`,wk:r.p};
+  return {key:dow==6?'adv-sab':'adv-'+DOW[dow],es:`${DIASEM[dow]} de la ${ROM[r.w]} semana de Adviento`,wk:r.p};
+ }
+ if(r.s=='ord'){
+  if(dow==0)return {key:`ps${r.p}-dom`,es:`Domingo ${ORD[r.w]} del Tiempo ordinario`,rank:'D',wk:r.p,salterio:1};
+  return {key:`ps${r.p}-${DOW[dow]}`,es:`${DIASEM[dow]} de la semana ${ORD[r.w]} del Tiempo ordinario`,wk:r.p,salterio:1};
+ }
+ return {key:null,es:r.t,wk:r.p};
+}
+/* ¿tiene el día siguiente I Vísperas propias (domingo o solemnidad)? */
+function primeras(d){
+ const m=add(d,1),o=oficio(m);
+ if(!o.key||!KEYS.has(o.key))return null;
+ if(o.rank=='S'||(o.rank=='D'))return o;
+ return null;
+}
+const MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+let SANTOS=null;
+async function santoDe(d){
+ try{if(!SANTOS)SANTOS=await load('santos')}catch(e){SANTOS={hours:[]}}
+ const k=`${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+ const h=SANTOS.hours.find(h=>h.name.startsWith(k+'|'));
+ if(!h)return null;
+ const name=h.name.split('|')[1].replace(/\s*\((Memoria|Festum)\)\s*$/,'').trim();
+ return {h,name,rank:/\(Festum\)/.test(h.name)?'Fiesta':'Memoria'};
+}
 
 /* ---------- RENDER ---------- */
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const langOf=t=>/[֐-׿]/.test(t)?'he':/[Ͱ-Ͽἀ-῿]/.test(t)?'grc':'la';
 function chunk(e){
+ const ADDT=' title="No está en el breviario: texto del Códice de Leningrado con glosa añadida"';
+ if(e.add)return chunk({...e,add:0}).replace('<span class="w','<span'+ADDT+' class="w add');
  const fix=e.fix?` fix" title="Reparada según el Códice de Leningrado (en el PDF: ${esc(e.fix.join(', '))})`:'';
  return `<span class="w${fix}"><span class="wo${e.m?' m':''}">${esc(e.o)}${e.a?'<span class="ast">*</span>':''}</span><span class="g" lang="es">${e.g?esc(e.g):'&nbsp;'}</span></span>`;
 }
-function line(b,showSingle){
+function line(b){
  const lg=b.he?'he':langOf(b.c.map(e=>e.o).join(' '));
  const ind=b.i&&b.k!='epi'?` style="padding-inline-start:${1.6+b.i*.7}em"`:'';
- return `<div class="il${b.k=='epi'?' epi':''}" lang="${lg}"${ind}>${b.n?`<span class="v">${esc(b.n)}</span>`:''}${b.c.map(chunk).join('')}</div>`;
+ return `<div class="il${b.k=='epi'?' epi':''}${b.add?' add" title="No está en el breviario: texto del Códice de Leningrado con glosa añadida':''}" lang="${lg}"${ind}>${b.n?`<span class="v">${esc(b.n)}</span>`:''}${b.c.map(chunk).join('')}</div>`;
 }
 const optKey=t=>{const m=/(TERTI|SEXT|NON)/i.exec(t);return m?{TERTI:'t',SEXT:'s',NON:'n'}[m[1].toUpperCase()]:null};
-function renderHour(h,cyc,opt){
- let year=null,o=null,out='';
+const romanSet=t=>new Set((t.match(/\b(IV|III|II|I)\b/g)||[]).map(r=>ROM.indexOf(r)));
+/* ¿se muestra una variante marcada (opt)? ctx: {wk, dd} */
+function optOK(t,ctx){
+ if(/Hebd\.?\s*[IV]/.test(t)&&ctx.wk)return romanSet(t.replace(/^.*?Hebd\.?/,'')).has(ctx.wk);
+ if(/Usque 16 dec/i.test(t))return !ctx.dd||ctx.dd<=16;
+ if(/(A|Ab) 17 dec|17.{1,3}24 dec/i.test(t))return ctx.dd>=17;
+ return true;
+}
+function renderHour(h,cyc,opt,ctx){
+ let year=null,o=null,hideOpt=false,hidePs=false,out='';
+ if(h.b.some(b=>b.add||(b.c&&b.c.some(e=>e.add))))out+='<p class="nota"><b>Sombreado</b>: títulos y versículos que el breviario omite, añadidos del Códice de Leningrado con glosa nueva.</p>';
  for(const b of h.b){
-  if(b.k=='head'){year=null;const k=/^AD (TERTIAM|SEXTAM|NONAM)/.test(b.t)?optKey(b.t):null;if(k)o=k;else if(!/^(LECTIO|VERSUS)/.test(b.t))o=null}
+  if(b.k=='head'){
+   year=null;hideOpt=false;
+   const k=/^(hymnus )?ad (tertiam|sextam|nonam)/i.test(b.t)?optKey(b.t):null;if(k)o=k;else if(!/^(lectio|versus)/i.test(b.t))o=null;
+   const m=/^PSALMODIA HEBD\.\s*([IV]+)/i.exec(b.t);
+   if(m)hidePs=ctx.wk&&ROM.indexOf(m[1])!=ctx.wk;
+   else if(!/^(PSALMUS|CANTICUM)/i.test(b.t))hidePs=false;
+   if(m&&ctx.wk)continue;
+  }
   if(b.k=='year')year=b.t;
-  if(b.k=='opt')o=optKey(b.t);
+  if(b.k=='opt'){const k=optKey(b.t);if(k&&/^Ad /i.test(b.t)){o=k;hideOpt=false}else{hideOpt=!optOK(b.t,ctx);if(ctx.wk&&/Hebd|dec\./.test(b.t))continue}}
   if(b.k=='rub'&&/^Repetir/.test(b.t))year=null;
-  const hidden=(year&&cyc!='*'&&year!=cyc)||(o&&opt!='*'&&o!=opt);
+  if(b.k=='rub'&&ctx.wk&&/^(Salmodia|Ant\.|Preces|Oratio|Psalmodia):\s*Hebd/.test(b.t))continue;
+  if(b.k=='rub'&&/^((III|IV)·(F\d|Sab)\s*▶\s*)+/.test(b.t))continue;
+  const hidden=(year&&cyc!='*'&&year!=cyc)||(o&&opt!='*'&&o!=opt)||hideOpt||hidePs;
   if(hidden)continue;
   switch(b.k){
    case 'head':out+=`<h2>${esc(b.t)}</h2>`;break;
@@ -154,52 +217,84 @@ function renderHour(h,cyc,opt){
    case 'alt':out+=`<p class="alt" lang="la">${esc(b.t)}</p>`;break;
    case 'rub':out+=`<p class="rub" lang="la">${esc(b.t)}</p>`;break;
    case 'year':out+=`<span class="badge">Año ${esc(b.t)}</span>`;break;
-   case 'opt':if(opt=='*')out+=`<span class="badge">${esc(b.t)}</span>`;break;
+   case 'opt':if(opt=='*'||!optKey(b.t))out+=`<span class="badge">${esc(b.t)}</span>`;break;
    default:out+=line(b);
   }
  }
  return out;
 }
-
 /* ---------- ESTADO ---------- */
 const $=id=>document.getElementById(id);
 const cache={};
-let cur=new Date(),size=18,mode='inter',hour=null,opt=null,allYears=false,rev=false;
+let cur=new Date(),size=18,mode='inter',tab=null,opt=null,allYears=false,rev=false;
 try{size=+localStorage.getItem('horas-size')||18;mode=localStorage.getItem('horas-mode2')||'inter';rev=localStorage.getItem('horas-rev')=='1'}catch(e){}
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const FMT=new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-function defaultHour(){const h=new Date().getHours();return h<9?2:h<15?3:4}
+function defaultTab(tabs){const h=new Date().getHours(),want=h<9?'Laudes':h<15?'Hora intermedia':h<21?'Vísperas':'Completas';const i=tabs.findIndex(t=>t.label.includes(want)||(want=='Vísperas'&&/Vísperas/.test(t.label)));return i>=0?i:0}
 function defaultOpt(){const h=new Date().getHours();return h<12?'t':h<15?'s':'n'}
-async function load(key){if(!cache[key]){const r=await fetch(DOCS[key].f);if(!r.ok)throw new Error(r.status);cache[key]=await r.json()}return cache[key]}
-function findDate(key){const now=new Date();for(const yy of [now.getFullYear()-1,now.getFullYear()]){const A=adviento(yy);for(let i=0;i<28;i+=7){const d=add(A,i);if(tiempo(d).key==key&&diff(now,d)<300&&diff(now,d)>=-60)return d}}return adviento(now.getFullYear())}
+async function load(key){if(!cache[key]){const r=await fetch(PD[key]?PD[key].f:`data/${key}.json`);if(!r.ok)throw new Error(r.status);cache[key]=await r.json()}return cache[key]}
 
-async function render(){
- const r=tiempo(cur),cyc=ciclo(cur),doc=docFor(cur);
- document.querySelector('header').style.background=r.c;
- $('day').textContent=FMT.format(cur).replace(/^./,c=>c.toUpperCase());
- $('meta').innerHTML=[r.t,r.w?`Semana ${r.w}`:'',r.p?`Salterio: semana ${ROM[r.p]}`:'',`Año ${cyc}`].filter(Boolean).map(c=>`<span class="chip">${esc(c)}</span>`).join('');
- $('date').value=iso(cur);
- if(!doc){
-  $('ttl').textContent='Liturgia Horarum';$('lat').textContent='';$('tabs').innerHTML='';$('opts').classList.add('hide');
-  const av=Object.entries(DOCS).map(([k,v])=>`<button data-k="${k}">${esc(v.es)}</button>`).join(' ');
-  $('hora').innerHTML=`<div class="empty"><p>Todavía no hay textos cargados para este día.</p><p>Días disponibles:</p>${av}</div>`;
-  $('hora').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{cur=findDate(b.dataset.k);hour=null;render()});
-  return;
+/* pestañas del día: horas del oficio + I Vísperas del día siguiente + Completas + santo */
+async function plan(d){
+ const dow=d.getDay(),tabs=[],k=iso(d);let doc=null;
+ if(PD[k]){
+  /* archivo por fecha: sus horas tal cual; unas I Vísperas tras otras horas son las del día siguiente */
+  const of=Object.assign(oficio(d),{key:k,es:PD[k].es||oficio(d).es},PD[k].c?{c:PD[k].c}:{},PD[k].rank?{rank:PD[k].rank}:{});
+  try{doc=await load(k)}catch(e){}
+  const pv=!!doc&&doc.hours.some((h,i)=>i>0&&h.name=='AD I VESPERAS');
+  if(doc)doc.hours.forEach((h,i)=>{
+   if(pv&&(h.name=='AD VESPERAS'||h.name=='AD II VESPERAS'))return;
+   if(h.name=='AD I VESPERAS'){if(i==0)return;tabs.push({label:'I Vísperas',key:k,name:h.name,next:1,note:h.es||null});return}
+   if(HN[h.name])tabs.push({label:HN[h.name],key:k,name:h.name,note:h.es&&h.name=='MEMORIA'?h.es:null});
+  });
+  const ck=pv?'comp-dom1':(of.rank=='S'||dow==0)?'comp-dom2':'comp-'+DOW[dow];
+  tabs.push({label:'Completas',key:ck,name:'AD COMPLETORIUM'});
+  return {of,doc,tabs,santo:null};
  }
- let d;
- try{d=await load(doc.key)}catch(e){$('hora').innerHTML='<div class="empty"><p>No se pudo cargar el texto de este día.</p></div>';return}
- $('ttl').textContent=DOCS[doc.key].es;$('lat').textContent=d.title;
- const hs=HORAS.map(([lat,es])=>[es,d.hours.find(h=>h.name==lat)]).filter(x=>x[1]);
- if(hour==null||hour>=hs.length)hour=doc.first?0:Math.min(defaultHour(),hs.length-1);
- $('tabs').innerHTML=hs.map(([es],i)=>`<button role="tab" aria-selected="${i==hour}" aria-pressed="${i==hour}" data-h="${i}">${es}</button>`).join('');
- $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{hour=+b.dataset.h;render();scrollTo(0,0)});
- const H=hs[hour][1],media=H.name=='AD HORAM MEDIAM';
+ const of=oficio(d);
+ if(of.key&&KEYS.has(of.key)){try{doc=await load(of.key)}catch(e){}}
+ const pv=primeras(d);
+ if(doc)for(const h of doc.hours){
+  if(h.name=='AD I VESPERAS')continue;
+  if(pv&&(h.name=='AD VESPERAS'||h.name=='AD II VESPERAS'))continue;
+  if(HN[h.name])tabs.push({label:HN[h.name],key:of.key,name:h.name});
+ }
+ if(pv)tabs.push({label:'I Vísperas',key:pv.key,name:'AD I VESPERAS',of:pv,note:pv.es});
+ const ck=pv?'comp-dom1':(of.rank=='S'||dow==0)?'comp-dom2':'comp-'+DOW[dow];
+ if(KEYS.has(ck))tabs.push({label:'Completas',key:ck,name:'AD COMPLETORIUM'});
+ let santo=null;
+ if(dow!=0&&of.rank!='S'&&!(of.key&&/^adv-d/.test(of.key))){santo=await santoDe(d);if(santo)tabs.push({label:santo.rank,santo})}
+ return {of,doc,tabs,santo};
+}
+async function render(){
+ const r=tiempo(cur),cyc=ciclo(cur),P=await plan(cur),{of,doc,tabs,santo}=P;
+ document.querySelector('header').style.background=of.c||r.c;
+ $('day').textContent=FMT.format(cur).replace(/^./,c=>c.toUpperCase());
+ $('meta').innerHTML=[r.t,r.w?`Semana ${r.w}`:'',r.p?`Salterio: semana ${ROM[r.p]}`:'',`Año ${cyc}`,santo?`${santo.rank}: ${santo.name}`:''].filter(Boolean).map(c=>`<span class="chip">${esc(c)}</span>`).join('');
+ $('date').value=iso(cur);
+ $('ttl').textContent=of.es||'Liturgia Horarum';$('lat').textContent=doc?doc.title:'';
+ if(tab==null||tab>=tabs.length)tab=defaultTab(tabs);
+ $('tabs').innerHTML=tabs.map((t,i)=>`<button role="tab" aria-selected="${i==tab}" aria-pressed="${i==tab}" data-h="${i}">${esc(t.label)}</button>`).join('');
+ $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{tab=+b.dataset.h;render();scrollTo(0,0)});
+ const T=tabs[tab];
+ const falta=!doc?`<div class="empty"><p>Todavía no hay textos cargados para ${esc(of.es.toLowerCase())}.</p><p>Por ahora están diciembre, el salterio de las cuatro semanas (Tiempo ordinario) y las Completas de cada día.</p></div>`:'';
+ if(!T){$('opts').classList.add('hide');$('hora').innerHTML=falta;return}
+ let H,ctx={wk:of.wk,dd:cur.getMonth()==11?cur.getDate():0};
+ try{
+  if(T.santo)H=T.santo.h;
+  else{const dd=await load(T.key);H=(T.next?dd.hours.filter(h=>h.name==T.name).pop():dd.hours.find(h=>h.name==T.name))||dd.hours[0];if(T.of)ctx={wk:T.of.wk,dd:add(cur,1).getDate()}}
+ }catch(e){$('hora').innerHTML='<div class="empty"><p>No se pudo cargar este texto.</p></div>';return}
+ const media=H.name=='AD HORAM MEDIAM';
  if(media&&!opt)opt=defaultOpt();
  $('opts').classList.toggle('hide',!media);
  $('opts').innerHTML=OPTS.map(([k,es])=>`<button data-o="${k}" aria-pressed="${opt==k}">${es}</button>`).join('')+`<button data-o="*" aria-pressed="${opt=='*'}">Todas</button>`;
  $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{opt=b.dataset.o;render()});
  const yr=H.b.some(b=>b.k=='year');
- $('hora').innerHTML=renderHour(H,allYears?'*':cyc,media?opt:'*')+(yr?`<p style="text-align:center;margin-top:24px"><button id="yrs">${allYears?`Ver solo el año ${cyc}`:'Ver las antífonas de los años A, B y C'}</button></p>`:'');
+ let pre='';
+ if(T.note)pre=`<p class="rub" style="text-align:center">${esc(T.note)}</p>`;
+ if(T.santo)pre=`<h2>${esc(T.santo.name)}</h2><p class="rub" style="text-align:center">${esc(T.santo.rank)}. Lo que no es propio se toma del oficio del día o del común.</p>`;
+ if(T.label=='Completas'&&!doc)pre=falta;
+ $('hora').innerHTML=pre+renderHour(H,allYears?'*':cyc,media?opt:'*',ctx)+(yr?`<p style="text-align:center;margin-top:24px"><button id="yrs">${allYears?`Ver solo el año ${cyc}`:'Ver las antífonas de los años A, B y C'}</button></p>`:'');
  if(yr)$('yrs').onclick=()=>{allYears=!allYears;render()};
  applyPrefs();
 }
@@ -211,15 +306,21 @@ function applyPrefs(){
  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==mode));
  try{localStorage.setItem('horas-size',size);localStorage.setItem('horas-mode2',mode);localStorage.setItem('horas-rev',rev?'1':'0')}catch(e){}
 }
-const go=n=>{cur=add(cur,n);hour=null;render()};
+const go=n=>{cur=add(cur,n);tab=null;render()};
 $('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
-$('hoy').onclick=()=>{cur=new Date();hour=null;render()};
-$('date').onchange=e=>{const [y,m,d]=e.target.value.split('-').map(Number);if(y){cur=D(y,m-1,d);hour=null;render()}};
+$('hoy').onclick=()=>{cur=new Date();tab=null;render()};
+$('date').onchange=e=>{const [y,m,d]=e.target.value.split('-').map(Number);if(y){cur=D(y,m-1,d);tab=null;render()}};
 document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;applyPrefs()});
 $('am').onclick=()=>{size=Math.max(14,size-1);applyPrefs()};
 $('ap').onclick=()=>{size=Math.min(28,size+1);applyPrefs()};
 $('rev').onchange=e=>{rev=e.target.checked;applyPrefs()};
-applyPrefs();render();
+/* a medianoche (o al volver a la app) pasa solo al día nuevo */
+let hoyIso=iso(new Date());
+const tick=()=>{const n=iso(new Date());if(n!=hoyIso){if(iso(cur)==hoyIso){cur=new Date();tab=null;render()}hoyIso=n}};
+setInterval(tick,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
+applyPrefs();
+new Promise(r=>{const sc=document.createElement('script');sc.src='data/dias.js';sc.onload=sc.onerror=r;document.head.appendChild(sc)})
+ .then(()=>{try{PD=Object.assign({},DIAS)}catch(e){}render()});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 }
 </script>

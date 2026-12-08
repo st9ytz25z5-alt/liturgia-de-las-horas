@@ -19,7 +19,7 @@ URL='https://raw.githubusercontent.com/openscriptures/morphhb/{rev}/wlc/{book}.x
 ap=argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
 ap.add_argument('entrada',help='JSON de un día (salida de extract.py)')
 ap.add_argument('salida',nargs='?',help='si se da, escribe aquí el JSON reparado y <salida>.log')
-ap.add_argument('--ref',default=os.environ.get('HEBCHECK_REF',os.path.join(ROOT,'ref')),
+ap.add_argument('--ref',default=os.environ.get('HEBCHECK_REF',os.environ.get('HEBREF',os.path.join(ROOT,'ref'))),
                 help='carpeta con los wlc/*.xml de morphhb (por defecto: $HEBCHECK_REF o ref/)')
 ap.add_argument('--no-download',action='store_true',help='no descargar el WLC si falta')
 args=ap.parse_args()
