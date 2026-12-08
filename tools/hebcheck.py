@@ -1,7 +1,7 @@
 """Compara cada palabra hebrea del JSON con el Códice de Leningrado (WLC, morphhb).
 Nivel 1 (consonantes+vocales) = probable error; nivel 2 (acentos) = aviso."""
 import json,sys,re,glob,unicodedata as u,pickle,os
-REF='/tmp/claude-0/s/675287640060/scratchpad/ref'
+REF=os.environ.get('HEBREF',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ref'))
 ACC=re.compile(r'[֑-ֽ֯׀׃ׅׄ׳״]')
 def norm(w,acc=True):
     w=u.normalize('NFD',w).replace('ׇ','ָ').replace('/','')

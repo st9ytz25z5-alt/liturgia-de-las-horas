@@ -1,4 +1,9 @@
-const C='horas-v8',F=['./','./index.html','./manifest.webmanifest','./icon.svg','./data/adv-dom1.json','./data/adv-dom2.json','./data/adv-dom3.json','./data/inmaculada.json','./data/dias.js','./data/2026-12-01.json','./data/2026-12-02.json','./data/2026-12-03.json','./data/2026-12-04.json','./data/2026-12-05.json','./data/2026-12-06.json','./data/2026-12-07.json','./data/2026-12-09.json','./data/2026-12-10.json','./data/2026-12-11.json','./data/2026-12-12.json','./data/2026-12-13.json','./data/2026-12-14.json','./data/2026-12-15.json','./data/2026-12-16.json','./data/2026-12-17.json','./data/2026-12-18.json','./data/2026-12-19.json','./data/2026-12-20.json','./data/2026-12-21.json','./data/2026-12-22.json','./data/2026-12-23.json','./data/2026-12-24.json','./data/2026-12-25.json','./data/2026-12-26.json','./data/2026-12-27.json','./data/2026-12-28.json','./data/2026-12-29.json','./data/2026-12-30.json','./data/2026-12-31.json'];
+const C='horas-v9',F=['./','./index.html','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
-self.addEventListener('fetch',e=>e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(e.request,cp));return res}))));
+/* la app, primero la red; los textos, de la caché y se refrescan por detrás */
+self.addEventListener('fetch',e=>{
+ const u=new URL(e.request.url),data=u.pathname.includes('/data/');
+ const net=()=>fetch(e.request).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(e.request,cp))}return res});
+ e.respondWith(data?caches.match(e.request).then(r=>{const n=net().catch(()=>r);return r||n}):net().catch(()=>caches.match(e.request)));
+});
