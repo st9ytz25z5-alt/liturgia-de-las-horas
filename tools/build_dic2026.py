@@ -209,7 +209,7 @@ def build(U):
     days={}
     def put(dd,doc): days[f'2026-12-{dd:02d}']=doc
     FES=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado']
-    dom2=old('adv-dom2.json');dom3=U['adv-dom3'];dom4=U['adv-dom4']
+    dom2=old('adv-dom2.json');dom3=old('adv-dom3.json');dom4=U['adv-dom4']
     for dd in range(1,17):
         dt=date(2026,12,dd);dow=(dt.weekday()+1)%7;wk=(dd+1)//7+1   # 29 nov = domingo I
         if dow==0 or dd==8: continue   # 8: Inmaculada (data/inmaculada.json)
@@ -218,7 +218,7 @@ def build(U):
         put(dd,adv_feria(U,dow,wk,title,es))
     # domingos (sin sus I Vísperas, que van al sábado)
     put(6,{'title':dom2['title'],'es':'Domingo II de Adviento','hours':[h for h in dom2['hours'] if h['name']!='AD I VESPERAS'],'src':['data/adv-dom2.json']})
-    put(13,drop(whole(U,'adv-dom3','DOMINICA III ADVENTUS','Domingo III de Adviento (Gaudete)'),'AD I VESPERAS'))
+    put(13,{'title':dom3['title'],'es':'Domingo III de Adviento (Gaudete)','hours':[h for h in dom3['hours'] if h['name']!='AD I VESPERAS'],'src':['data/adv-dom3.json']})
     put(20,drop(whole(U,'adv-dom4','DOMINICA IV ADVENTUS','Domingo IV de Adviento'),'AD I VESPERAS'))
     # sábados: I Vísperas del domingo
     days['2026-12-05']['hours'].append(first_vespers(dom2,'I Vísperas del Domingo II'))
