@@ -154,7 +154,7 @@ function line(b,showSingle){
 const optKey=t=>{const m=/(TERTI|SEXT|NON)/i.exec(t);return m?{TERTI:'t',SEXT:'s',NON:'n'}[m[1].toUpperCase()]:null};
 function renderHour(h,cyc,opt){
  let year=null,o=null,out='';
- if(h.b.some(b=>b.add||(b.c&&b.c.some(e=>e.add))))out+='<p class="nota"><b>Sombreado</b>: versículos que el breviario omite, añadidos del Códice de Leningrado con glosa nueva.</p>';
+ if(h.b.some(b=>b.add||(b.c&&b.c.some(e=>e.add))))out+='<p class="nota"><b>Sombreado</b>: títulos y versículos que el breviario omite, añadidos del Códice de Leningrado con glosa nueva.</p>';
  for(const b of h.b){
   if(b.k=='head'){year=null;const k=/^AD (TERTIAM|SEXTAM|NONAM)/.test(b.t)?optKey(b.t):null;if(k)o=k;else if(!/^(LECTIO|VERSUS)/.test(b.t))o=null}
   if(b.k=='year')year=b.t;

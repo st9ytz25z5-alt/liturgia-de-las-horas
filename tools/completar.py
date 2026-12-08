@@ -8,7 +8,9 @@ hebreo del Códice de Leningrado (WLC) y una glosa española escrita aparte
 app los muestra sombreados. Se puede ejecutar varias veces: lo que ya está
 no se vuelve a añadir.
 """
-import json, re, sys, copy
+import json, re, sys, copy, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import wlc
 
 cons = lambda t: re.sub(r'[^א-ת]', '', t)
 
@@ -114,10 +116,64 @@ def apply(doc_id, d):
     return n
 
 
+# Títulos de los salmos (v. 1 del texto hebreo), que el breviario no trae.
+# salmo: [(número de palabras del WLC, glosa), ...]; si cubren todo el v. 1, el título es el versículo entero.
+TITLES = {
+    '16': [(2, 'poema de David')],
+    '23': [(2, 'salmo de David')],
+    '63': [(2, 'salmo de David'), (3, 'cuando estaba en el desierto de Judá')],
+    '76': [(1, 'al maestro de coro'), (1, 'con instrumentos de cuerda'), (2, 'salmo de Asaf'), (1, 'cántico')],
+    '110': [(2, 'de David, salmo')],
+    '122': [(2, 'cántico de las subidas'), (1, 'de David')],
+    '127': [(2, 'cántico de las subidas'), (1, 'de Salomón')],
+    '141': [(2, 'salmo de David')],
+    '142': [(2, 'poema de David'), (2, 'cuando estaba en la cueva'), (1, 'oración')],
+}
+
+
+def wlc_words(ref):
+    """Palabras del versículo tal como las escribe la app (maqaf, paseq y sof pasuq pegados)."""
+    B = wlc.books(); bk = next(k for k in B if k.startswith('Ps') or 'Ps' in k)
+    out = []
+    for t, k, r in B[bk]['toks']:
+        if r != ref: continue
+        if k == 'w':
+            if out and out[-1].endswith('־'): out[-1] += t
+            else: out.append(t)
+        elif k == 'maqqef': out[-1] += '־'
+        elif k == 'paseq': out[-1] += '׀'
+        elif k == 'sof-pasuq': out[-1] += '׃'
+    return out
+
+
+def titles(doc_id, d):
+    n = 0
+    for H in d['hours']:
+        B = H['b']
+        for i, b in enumerate(B):
+            if b['k'] != 'head': continue
+            m = re.search(r'salmus\s*(\d+)\s*(?:[AB]\s*)?(?:\((\d+))?', b['t'], re.I)
+            if not m: continue
+            ps = m.group(2) or m.group(1)
+            if ps not in TITLES: continue
+            j = next((k for k in range(i + 1, len(B)) if B[k].get('he')), None)
+            if j is None or B[j].get('tit'): continue
+            words = wlc_words(f'Ps.{ps}.1')
+            whole = sum(c for c, _ in TITLES[ps]) == len(words)
+            if B[j].get('n') != ('2' if whole else '1'): continue   # solo al comienzo del salmo
+            line = {'k': 'l', 'c': [], 'he': 1, 'add': 1, 'tit': 1, 'n': '1'}
+            w = 0
+            for c, g in TITLES[ps]:
+                line['c'].append({'o': ' '.join(words[w:w + c]).replace('־ ', '־'), 'g': g}); w += c
+            if not whole: B[j].pop('n', None)
+            B.insert(j, line); n += 1
+    return n
+
+
 if __name__ == '__main__':
     for p in sys.argv[1:]:
         doc_id = re.sub(r'^.*/|\.json$', '', p)
         d = json.load(open(p))
-        n = apply(doc_id, d)
+        n = apply(doc_id, d) + titles(doc_id, d)
         json.dump(d, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
         print(p, n, 'pasajes añadidos')
