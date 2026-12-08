@@ -26,3 +26,13 @@ Luego registrar `<id>` en `DOCS` dentro de `index.html` (las fiestas de fecha fi
 
 ## Calendario
 `index.html` decide el texto de cada día: primero un archivo por fecha (`data/dias.js`), luego las solemnidades fijas, los domingos de Adviento y, en el Tiempo ordinario, el día del salterio que toca. El sábado y la víspera de una solemnidad ofrece las I Vísperas del día siguiente, y siempre añade las Completas (tras I Vísperas, las del domingo I; en domingo y solemnidad, las del domingo II). Las memorias y fiestas del santoral salen en una pestaña aparte.
+
+## Diciembre de 2026
+```
+python3 tools/build_dic2026.py "Liturgia Horarum (...) December MMXXVI.pdf"
+```
+Genera `data/2026-12-DD.json` (un archivo por día, ya montado: semana de Adviento filtrada,
+salmodia de feria en el 17-23, memorias como hora `MEMORIA`, y al final las I Vísperas del día
+siguiente cuando tocan) y `data/dias.js` (`const DIAS={'2026-12-01':{f,es,c}}`), y los añade a `sw.js`.
+El 8 es `data/inmaculada.json`. Los tramos de páginas de cada día están en `UNITS`.
+
