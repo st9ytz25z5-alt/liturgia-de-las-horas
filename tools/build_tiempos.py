@@ -179,6 +179,27 @@ def psalter_slot(name,bs):
     if k is None: return bs
     return bs[:k]+[{'k':'head','t':'PSALMODIA'},dict(PSM)]+bs[k:]
 
+PSH=re.compile(r'^(PSALMUS|CANTICUM(?! EVANGELICUM))',re.I)
+def complete_hm(bs,wk,dow):
+    """Tiempo pascual: el PDF da en la Hora intermedia solo el primer salmo («los demás, del salterio»).
+    Se añaden los que faltan de la Hora intermedia del salterio (semana wk, día dow), sin sus antífonas:
+    en Pascua toda la salmodia va con la antífona del tiempo."""
+    ps=json.load(open(os.path.join(ROOT,'data',f'ps{wk}-{FER[dow]}.json')))
+    hb=next(h for h in ps['hours'] if h['name']=='AD HORAM MEDIAM')['b']
+    a=next(k for k,b in enumerate(hb) if b['k']=='head' and txt(b).strip().lower()=='psalmodia')
+    z=next(k for k in range(a+1,len(hb)) if hb[k]['k']=='head' and re.match(r'^(ad tertiam|lectio brevis)',txt(hb[k]).strip(),re.I))
+    secs=[];cur=None
+    for b in hb[a+1:z]:
+        if b['k']=='head' and PSH.match(txt(b).strip()): cur=[b];secs.append(cur);continue
+        if cur is not None and not (b['k']=='l' and txt(b).startswith('Ant')): cur.append(b)
+    have=[k for k,b in enumerate(bs) if b['k']=='head' and PSH.match(txt(b).strip())]
+    if not have or len(have)>=len(secs): return bs
+    # tras el último salmo del propio, antes de la antífona final
+    end=next((k for k in range(have[-1]+1,len(bs)) if (bs[k]['k']=='l' and txt(bs[k]).startswith('Ant')) or bs[k]['k']=='head'),len(bs))
+    add=[{'k':'rub','t':f'Salmos siguientes del salterio (semana {ROM[wk]}), con la antífona del tiempo:'}]+[b for sec in secs[len(have):] for b in sec]
+    return bs[:end]+add+bs[end:]
+def ps4(w): return (w-1)%4+1
+
 def hours(U,key,skip=('AD COMPLETORIUM',)):
     return [{'name':h['name'],'b':h['b']} for h in U[key]['hours'] if h['name'] not in skip]
 def doc(title,es,hs,src):
@@ -276,6 +297,15 @@ def build(U):
             for w in range(2,7):
                 D[f'pas-w{w}-{FER[d]}']=doc(f'{FERLAT[d]} HEBDOMADÆ {ROM[w]} PASCHÆ',f'{FES[d]} de la {ORDN[w]} semana de Pascua',
                     [{'name':h['name'],'b':wfilter(h['b'],w)} for h in hours(U,src)],[src])
+    # Hora intermedia del Tiempo pascual: salmos que faltan, del salterio
+    for k,d in D.items():
+        m=re.match(r'^pas-(?:dom(\d)|w(\d)-(\w+)|([67])(\w+))$',k)
+        if not m: continue
+        if m.group(1): wk,dow=ps4(int(m.group(1))),0
+        elif m.group(2): wk,dow=ps4(int(m.group(2))),FER.index(m.group(3))
+        else: wk,dow={'6':2,'7':3}[m.group(4)],FER.index(m.group(5))
+        for h in d['hours']:
+            if h['name']=='AD HORAM MEDIAM': h['b']=complete_hm(h['b'],wk,dow)
     # domingos del T.O.
     if 'to-ant' in U:
         P=propria_to(U)
