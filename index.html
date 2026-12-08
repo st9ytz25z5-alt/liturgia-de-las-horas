@@ -133,8 +133,15 @@ function solemne(d){
  const m=d.getMonth(),dd=d.getDate();
  if(m==11&&dd==8&&d.getDay()!=0)return {key:'inmaculada',es:'Inmaculada Concepción de la Virgen María',c:'#2f5f9e'};
  if(m==11&&dd==9&&d.getDay()==1)return {key:'inmaculada',es:'Inmaculada Concepción de la Virgen María (trasladada)',c:'#2f5f9e'};
+ if(m==5&&dd==24)return {key:'juan-bautista',es:'Natividad de san Juan Bautista',c:'#a07a22'};
+ if(m==5&&dd==29)return {key:'pedro-pablo',es:'San Pedro y san Pablo, apóstoles',c:'#9b1b1b'};
+ if(CHILE&&m==6&&dd==16)return {key:'carmen',es:'Nuestra Señora del Carmen, Madre y Reina de Chile',c:'#2f5f9e'};
+ if(m==7&&dd==15)return {key:'asuncion',es:'Asunción de la Virgen María',c:'#2f5f9e'};
+ if(m==10&&dd==1)return {key:'todos-santos',es:'Todos los Santos',c:'#a07a22'};
  return null;
 }
+/* calendario de Chile: Nuestra Señora del Carmen (16 jul.) es solemnidad (el breviario trae su oficio completo) */
+const CHILE=true;
 const ORD=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV'];
 /* ---------- PROPIO DEL TIEMPO (data/tiempos.js, generado con tools/build_tiempos.py) ---------- */
 let TV=new Set(),TV1=new Set();
@@ -233,6 +240,52 @@ async function santoDe(d){
  return {h,name,rank:/\(Festum\)/.test(h.name)?'Fiesta':'Memoria'};
 }
 
+/* comunes (data/com-*.json): la memoria o fiesta toma del común lo que no es propio.
+ El oficio se arma sobre la hora del día: salmodia de la feria (en las fiestas, Laudes con la del domingo I),
+ y del propio o, si no, del común: himno, lectura breve, antífona del cántico evangélico, preces y oración. */
+const COMUN={'Doctorum Ecclesiæ':'com-doctores','Martyrum':'com-martires','Pastorum':'com-pastores','Sanctorum et Sanctarum':'com-santos',
+ 'Apostolorum':'com-apostoles','Virginum':'com-virgenes','Beatæ Mariæ Virginis':'com-maria','Dedicationis Ecclesiæ':'com-dedicacion'};
+const SOPTS=[['i','Invitatorio'],['l','Laudes'],['v','Vísperas'],['p','Solo el propio']];
+function comunDe(h){for(const b of h.b){const m=/de Commune (.+?)(?:[.,]|$)/.exec(TXT(b))||/^Commune (.+?) Psalmodia/.exec(TXT(b));if(m&&COMUN[m[1].trim()])return COMUN[m[1].trim()]}return null}
+function secKey(t){t=(t||'').trim().toUpperCase();
+ return /^HYMNUS AD LAUDES/.test(t)?'HYM-l':/^HYMNUS AD VESPERAS/.test(t)?'HYM-v':/^HYMNUS/.test(t)?'HYM':/^PSALMODIA/.test(t)?'PSAL':/^LECTIO/.test(t)?'LECT':
+ /^RESPONSORIUM/.test(t)?'RESP':/^AD BENEDICTUS/.test(t)?'CANT-l':/^AD MAGNIFICAT/.test(t)?'CANT-v':/^PRECES/.test(t)?'PREC':/^ORATIO/.test(t)?'ORAT':/^CONCLUSIO/.test(t)?'CONC':null}
+/* secciones de una hora en orden: [[clave,bloques]] (los salmos y el cántico evangélico siguen en su sección) */
+function secciones(bs){const out=[['PRE',[]]];for(const b of bs){const k=b.k=='head'?secKey(b.t):null;if(k)out.push([k,[b]]);else out[out.length-1][1].push(b)}return out}
+const isAnt=b=>b.k=='l'&&/^Ant\.?(\s|$)/.test(((b.c||[])[0]||{}).o||'');
+const latLine=b=>b.k=='l'&&!b.he&&!/[\u0590-\u05FF\u0370-\u03FF\u1F00-\u1FFF]/.test(TXT(b))&&!/^(Ant\.|Glória|Sicut erat)/.test(TXT(b));
+/* sustituye cada antífona (línea «Ant.» y sus continuaciones latinas) por ant */
+function cambiaAnt(bs,ant){const out=[];for(let i=0;i<bs.length;i++){if(isAnt(bs[i])){out.push(...ant);while(i+1<bs.length&&latLine(bs[i+1]))i++}else out.push(bs[i])}return out}
+function antDe(bs){const i=bs.findIndex(isAnt);if(i<0)return null;let j=i+1;while(j<bs.length&&latLine(bs[j]))j++;return bs.slice(i,j)}
+async function horaSanto(S,dayDoc,which,wk,dow){
+ const P=S.h,ck=comunDe(P),proper=secciones(P.b),pget=k=>(proper.find(x=>x[0]==k)||[])[1];
+ let C=null;if(ck&&KEYS.has(ck)){try{C=await load(ck)}catch(e){}}
+ const name=which=='i'?'AD INVITATORIUM':which=='l'?'AD LAUDES MATUTINAS':'AD VESPERAS';
+ const ch=C&&C.hours.find(h=>h.name==name);
+ let F=dayDoc&&(dayDoc.hours.find(h=>h.name==name)||(which=='v'&&dayDoc.hours.find(h=>h.name=='AD II VESPERAS')));
+ if(!F){try{const ps=await load(`ps${wk||1}-${DOW[dow]}`);F=ps.hours.find(h=>h.name==name)}catch(e){}}
+ const nota=[{k:'rub',t:`${S.rank} de ${S.name}. `+(C?`Lo que no es propio, del ${C.es.toLowerCase()}`:'Lo que no es propio, del común')+'; la salmodia, '+(S.rank=='Fiesta'&&which=='l'?'la del domingo I del salterio.':'la del día.')}];
+ if(!F&&!ch)return null;
+ if(which=='i'){
+  const ant=ch?antDe(ch.b):null;
+  return {name,b:[...nota,...(F&&ant?cambiaAnt(F.b,ant):(F||ch).b)]};
+ }
+ F=F?await conSalterio(F,wk,dow):{name,b:[]};
+ const fs=secciones(F.b),cs=ch?secciones(ch.b):[],cget=k=>(cs.find(x=>x[0]==k)||[])[1];
+ if(S.rank=='Fiesta'&&which=='l'){try{const d1=await load('ps1-dom'),l1=secciones(d1.hours.find(h=>h.name==name).b).find(x=>x[0]=='PSAL');if(l1){const i=fs.findIndex(x=>x[0]=='PSAL');if(i>=0)fs[i]=l1}}catch(e){}}
+ const out=[];
+ for(const [k,bs] of fs){
+  let rep=null;
+  if(k=='HYM')rep=pget('HYM-'+which)||cget('HYM');
+  else if(k=='LECT'||k=='PREC')rep=cget(k);
+  else if(k=='ORAT')rep=pget('ORAT')||cget('ORAT');
+  else if(k=='CANT-'+which){const a=antDe(pget(k)||[])||antDe(cget(k)||[]);if(a){out.push(...cambiaAnt(bs,a));continue}}
+  out.push(...(rep&&rep.length>1?rep:bs));
+ }
+ if(!fs.some(x=>x[0]=='ORAT')){const r=pget('ORAT')||cget('ORAT');if(r)out.push(...r)}
+ return {name,b:[...nota,...out]};
+}
+
 /* ---------- RENDER ---------- */
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const langOf=t=>/[֐-׿]/.test(t)?'he':/[Ͱ-Ͽἀ-῿]/.test(t)?'grc':'la';
@@ -290,7 +343,7 @@ function renderHour(h,cyc,opt,ctx){
 /* ---------- ESTADO ---------- */
 const $=id=>document.getElementById(id);
 const cache={};
-let cur=new Date(),size=18,mode='inter',tab=null,opt=null,allYears=false,rev=false;
+let cur=new Date(),size=18,mode='inter',tab=null,opt=null,sopt=null,allYears=false,rev=false;
 try{size=+localStorage.getItem('horas-size')||18;mode=localStorage.getItem('horas-mode2')||'inter';rev=localStorage.getItem('horas-rev')=='1'}catch(e){}
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const FMT=new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
@@ -358,7 +411,7 @@ async function plan(d){
  const ck=pv?'comp-dom1':(of.rank=='S'||dow==0)?'comp-dom2':'comp-'+DOW[dow];
  if(KEYS.has(ck))tabs.push({label:'Completas',key:ck,name:'AD COMPLETORIUM'});
  let santo=null;
- if(dow!=0&&of.rank!='S'&&of.rank!='F'&&!(of.key&&/^(adv-d|ss-|cua-ceniza)/.test(of.key))){santo=await santoDe(d);if(santo)tabs.push({label:santo.rank,santo})}
+ if(dow!=0&&of.rank!='S'&&of.rank!='F'&&!(of.key&&/^(adv-d|ss-|cua-ceniza)/.test(of.key))){santo=await santoDe(d);if(santo){santo.sinV=!!pv;tabs.push({label:santo.rank,santo})}}
  return {of,doc,tabs,santo};
 }
 async function render(){
@@ -376,18 +429,20 @@ async function render(){
  if(!T){$('opts').classList.add('hide');$('hora').innerHTML=falta;return}
  let H,ctx={wk:of.wk,dd:cur.getMonth()==11?cur.getDate():0};
  try{
-  if(T.santo)H=T.santo.h;
+  if(T.santo){if(!sopt)sopt=new Date().getHours()<15?'l':'v';if(T.santo.sinV&&sopt=='v')sopt='l';H=sopt=='p'?T.santo.h:(await horaSanto(T.santo,doc,sopt,of.wk,cur.getDay()))||T.santo.h}
   else{const dd=await load(T.key);H=(T.next?dd.hours.filter(h=>h.name==T.name).pop():dd.hours.find(h=>h.name==T.name))||dd.hours[0];if(T.of)ctx={wk:T.of.wk,dd:add(cur,1).getDate()};H=await conComplementaria(await conSalterio(H,T.of?T.of.wk:of.wk,T.of?add(cur,1).getDay():cur.getDay()))}
  }catch(e){$('hora').innerHTML='<div class="empty"><p>No se pudo cargar este texto.</p></div>';return}
  const media=H.name=='AD HORAM MEDIAM';
  if(media&&!opt)opt=defaultOpt();
- $('opts').classList.toggle('hide',!media);
- $('opts').innerHTML=OPTS.map(([k,es])=>`<button data-o="${k}" aria-pressed="${opt==k}">${es}</button>`).join('')+`<button data-o="*" aria-pressed="${opt=='*'}">Todas</button>`;
- $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{opt=b.dataset.o;render()});
+ $('opts').classList.toggle('hide',!media&&!T.santo);
+ if(T.santo){if(T.santo.sinV&&sopt=='v')sopt='l';$('opts').innerHTML=SOPTS.filter(([k])=>!(T.santo.sinV&&k=='v')).map(([k,es])=>`<button data-s="${k}" aria-pressed="${sopt==k}">${es}</button>`).join('');
+  $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{sopt=b.dataset.s;render()})}
+ else{$('opts').innerHTML=OPTS.map(([k,es])=>`<button data-o="${k}" aria-pressed="${opt==k}">${es}</button>`).join('')+`<button data-o="*" aria-pressed="${opt=='*'}">Todas</button>`;
+ $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{opt=b.dataset.o;render()});}
  const yr=H.b.some(b=>b.k=='year');
  let pre='';
  if(T.note)pre=`<p class="rub" style="text-align:center">${esc(T.note)}</p>`;
- if(T.santo)pre=`<h2>${esc(T.santo.name)}</h2><p class="rub" style="text-align:center">${esc(T.santo.rank)}. Lo que no es propio se toma del oficio del día o del común.</p>`;
+ if(T.santo)pre=`<h2>${esc(T.santo.name)}</h2>`+(sopt=='p'?`<p class="rub" style="text-align:center">${esc(T.santo.rank)}. Lo que no es propio se toma del oficio del día o del común.</p>`:'');
  if(T.label=='Completas'&&!doc)pre=falta;
  $('hora').innerHTML=pre+renderHour(H,allYears?'*':cyc,media?opt:'*',ctx)+(yr?`<p style="text-align:center;margin-top:24px"><button id="yrs">${allYears?`Ver solo el año ${cyc}`:'Ver las antífonas de los años A, B y C'}</button></p>`:'');
  if(yr)$('yrs').onclick=()=>{allYears=!allYears;render()};

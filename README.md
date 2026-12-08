@@ -46,6 +46,32 @@ siguiente cuando tocan) y `data/dias.js` (`const DIAS={'2026-12-01':{f,es,c}}`),
 El 8 es `data/inmaculada.json`. Los tramos de páginas de cada día están en `UNITS`.
 
 
+## Santoral (cualquier año)
+```
+python3 tools/build_santoral.py "Liturgia Horarum (...) December MMXXVI.pdf" [carpeta-caché]
+```
+Genera, con los tramos de `tools/units_santoral.py`, las solemnidades de fecha fija que el breviario trae completas
+(`juan-bautista` 24 jun., `pedro-pablo` 29 jun., `carmen` 16 jul., `asuncion` 15 ago., `todos-santos` 1 nov.) y los
+ocho comunes (`com-dedicacion`, `com-maria`, `com-apostoles`, `com-martires`, `com-pastores`, `com-doctores`,
+`com-virgenes`, `com-santos`: Invitatorio, Laudes y Vísperas). Añade las claves a `data/tiempos.js` sin tocar las demás
+y les pasa `rehaz`, `huecos`, `acentos`, `glosas`, `latin_acentos` y `glosas_faltan`.
+
+`index.html`: `solemne()` pone las solemnidades (el Carmen solo con `CHILE=true`, como el propio de Chile que trae el PDF);
+la pestaña Memoria/Fiesta arma Invitatorio, Laudes y Vísperas sobre la hora del día: salmodia de la feria (en las fiestas,
+Laudes con la del domingo I), y del propio o, si no, del común al que remite («Cetera de Commune …») el himno, la lectura
+breve, la antífona del Benedictus/Magníficat, las preces y la oración. «Solo el propio» muestra lo que trae el santoral.
+
+Lo que el PDF no trae (no se inventa): memorias obligatorias de san Juan Bautista de la Salle (7 abr.), María Madre de la
+Iglesia (lunes después de Pentecostés) e Inmaculado Corazón de María (sábado después del Sagrado Corazón); Guadalupe
+(12 dic.); las memorias libres; el Oficio de lectura; la salmodia propia de las II Vísperas de las fiestas (se usa la de la
+feria, como indica el breviario) y el responsorio breve de los comunes.
+
+## Glosas que faltaban
+`python3 tools/glosas_faltan.py [--corrige] data/*.json`: Padre nuestro (griego y latín, con la traducción litúrgica
+española, que el PDF no glosa), glosas que quedaron en una línea aparte («allelúia.» / «aleluya»), glosas corridas una
+posición y una lista de casos revisados a mano. Lo que queda sin glosa son rótulos («Ad Tertiam», «Vel Ant.»),
+citas y palabras cuya glosa va en la del grupo vecino.
+
 ## Propio del tiempo (cualquier año)
 ```
 python3 tools/build_tiempos.py "Liturgia Horarum (...) December MMXXVI.pdf" [carpeta-caché]
