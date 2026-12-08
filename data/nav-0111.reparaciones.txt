@@ -1,0 +1,33 @@
+## nav-0111
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: תּוֹדִ֑יע → תּוֹדִ֑יעַ
+AD LAUDES MATUTINAS v: בְּרֹ֖ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: גֶזרַ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: חֵ֥ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: הוֹד֔ו → SIN REPARAR (9 candidatos)
+AD LAUDES MATUTINAS v: מְשִׁיחֶ֑ך → מְשִׁיחֶ֑ךָ
+AD LAUDES MATUTINAS v: קָּנֶ֔ך → קָּנֶ֔ךָ
+AD LAUDES MATUTINAS v: וְיַגֵּ֔דְך → וְיַגֵּ֔דְךָ
+AD LAUDES MATUTINAS v: יְב֣וֹנְנֵ֔הו → יְב֣וֹנְנֵ֔הוּ
+AD LAUDES MATUTINAS v: יִקָּחֵ֔הו → יִקָּחֵ֔הוּ
+AD LAUDES MATUTINAS v: בֶּ֔רֶך → בֶּ֔רֶךְ
+AD HORAM MEDIAM v: מִּֽמִּתְקוֹמְמַ֥י → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: כְּנָפֶ֣יך → כְּנָפֶ֣יךָ
+AD HORAM MEDIAM v: וְאִמְר֔ו → וְאִמְר֔וּ
+AD HORAM MEDIAM v: עַמְּך → עַמְּךָ
+AD HORAM MEDIAM v: וּפִסֵּ֔ח → וּפִסֵּ֔חַ
+AD HORAM MEDIAM v11: וּגְאָל֕ו → וּגְאָל֕וֹ
+AD HORAM MEDIAM v8: םִָ֑לָׁוְשָׁכְנ֖וּ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v8: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: הוֹד֔ו → הוֹד֔וֹ (acento)

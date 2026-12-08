@@ -135,10 +135,72 @@ function solemne(d){
  return null;
 }
 const ORD=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV'];
+/* ---------- PROPIO DEL TIEMPO (data/tiempos.js, generado con tools/build_tiempos.py) ---------- */
+let TV=new Set(),TV1=new Set();
+/* Ascensión y Corpus: jueves (calendario general, como el breviario) o domingo (España y otros países) */
+const ASC_DOMINGO=false,CORPUS_DOMINGO=false;
+const pad=n=>String(n).padStart(2,'0');
+function sagradaFamilia(y){const n=D(y,11,25),w=n.getDay();return w==0?D(y,11,30):add(n,7-w)}
+/* semana del salterio en Navidad: I desde la Sagrada Familia (o el 25 si cae en domingo), II desde el domingo siguiente */
+function semNav(d){const y=d.getMonth()==11?d.getFullYear():d.getFullYear()-1;let n=0;for(let x=D(y,11,25);diff(x,d)<=0;x=add(x,1))if(x.getDay()==0)n++;return Math.min(Math.max(n,1),2)}
+/* San José y la Anunciación se trasladan si caen en domingo, Semana Santa u octava de Pascua */
+function sanJose(y){const d=D(y,2,19),P=pascua(y),x=diff(d,P);if(x>=-7&&x<=7)return add(P,-8);return d.getDay()==0?D(y,2,20):d}
+function anunciacion(y){const d=D(y,2,25),P=pascua(y),x=diff(d,P);if(x>=-7&&x<=7)return add(P,8);return d.getDay()==0?D(y,2,26):d}
+const BL='#a07a22',RJ='#9b1b1b',MO='#5b2a86',VE='#2f6b3a',RO='#b5577a';
+const NAV12={26:['San Esteban, protomártir',RJ,'F'],27:['San Juan, apóstol y evangelista',BL,'F'],28:['Santos Inocentes, mártires',RJ,'F'],29:['29 de diciembre, V día de la octava de Navidad',BL],30:['30 de diciembre, VI día de la octava de Navidad',BL],31:['31 de diciembre, VII día de la octava de Navidad',BL]};
+const ORDF=['','primera','segunda','tercera','cuarta','quinta','sexta','séptima'];
+function propio(d,r){
+ const y=d.getFullYear(),m=d.getMonth(),dd=d.getDate(),dow=d.getDay(),P=pascua(y),A=adviento(y),x=diff(d,P),C=add(P,-46);
+ const K=(key,es,o={})=>TV.has(key)?Object.assign({key,es,wk:r.p},o):null;
+ if(m==0&&dd==1)return K('nav-0101','Santa María, Madre de Dios',{rank:'S',c:BL});
+ if(m==0&&dd==6)return K('epifania','Epifanía del Señor',{rank:'S',c:BL});
+ if(m==11&&dd==25)return K('navidad','Natividad del Señor',{rank:'S',c:BL});
+ if(!diff(d,sanJose(y)))return K('san-jose','San José, esposo de la Virgen María',{rank:'S',c:BL});
+ if(!diff(d,anunciacion(y)))return K('anunciacion','Anunciación del Señor',{rank:'S',c:BL});
+ if(x==(ASC_DOMINGO?42:39))return K('ascension','Ascensión del Señor',{rank:'S',c:BL});
+ if(x==49)return K('pentecostes','Domingo de Pentecostés',{rank:'S',c:RJ});
+ if(x==56)return K('trinidad','Santísima Trinidad',{rank:'S',c:BL});
+ if(x==(CORPUS_DOMINGO?63:60))return K('corpus','Santísimo Cuerpo y Sangre de Cristo',{rank:'S',c:BL});
+ if(x==68)return K('sagrado-corazon','Sagrado Corazón de Jesús',{rank:'S',c:BL});
+ if(!diff(d,add(A,-7)))return K('cristo-rey','Jesucristo, Rey del universo',{rank:'S',c:BL});
+ if(r.s=='nav'){
+  if(!diff(d,sagradaFamilia(m==11?y:y-1)))return K('sagrada-familia','Sagrada Familia de Jesús, María y José',{rank:'D',c:BL});
+  if(m==11&&NAV12[dd]){const [es,c,rk]=NAV12[dd];return K('nav-12'+dd,es,{c,rank:rk,wk:semNav(d)})}
+  if(m==0){
+   if(!diff(d,bautismo(y)))return K('bautismo','Bautismo del Señor',{rank:'D',c:BL});
+   if(dow==0&&dd>=2&&dd<=5)return K('nav-dom2','Domingo II después de Navidad',{rank:'D',c:BL});
+   if(dd>=2&&dd<=12)return K('nav-01'+pad(dd),`${DIASEM[dow]}, ${dd} de enero (Tiempo de Navidad)`,{c:BL,wk:semNav(d)});
+  }
+  return null;
+ }
+ if(r.s=='cua'||r.s=='tri'){
+  const s=diff(d,C);
+  if(s==0)return K('cua-ceniza','Miércoles de Ceniza',{c:MO,rank:'F'});
+  if(s>=1&&s<=3)return K('cua-0'+DOW[dow],`${DIASEM[dow]} después de Ceniza`,{c:MO});
+  if(x==-3)return K('ss-f5','Jueves Santo',{c:MO,rank:'F'});
+  if(x==-2)return K('viernes-santo','Viernes Santo de la Pasión del Señor',{c:RJ,rank:'S'});
+  if(x==-1)return K('sabado-santo','Sábado Santo',{c:MO,rank:'F'});
+  const w=Math.floor((s-4)/7)+1;
+  if(w==6)return dow==0?K('ramos','Domingo de Ramos en la Pasión del Señor',{rank:'D',c:RJ}):K('ss-'+DOW[dow],`${DIASEM[dow]} Santo`,{c:MO,rank:'F'});
+  if(dow==0)return K('cua-dom'+w,`Domingo ${ROM[w]||'V'} de Cuaresma`,{rank:'D',c:w==4?RO:MO});
+  return K(`cua-w${w}-${DOW[dow]}`,`${DIASEM[dow]} de la ${ORDF[w]} semana de Cuaresma`,{c:MO});
+ }
+ if(r.s=='pas'){
+  const w=Math.floor(x/7)+1,asc=ASC_DOMINGO?42:39;
+  if(x==0)return K('pascua','Domingo de Pascua de la Resurrección del Señor',{rank:'S',c:BL});
+  if(w==1)return K('pas-oct-'+DOW[dow],`${DIASEM[dow]} de la octava de Pascua`,{rank:'S',c:BL});
+  if(dow==0)return K('pas-dom'+w,`Domingo ${['','','II','III','IV','V','VI','VII'][w]} de Pascua`,{rank:'D',c:BL});
+  if(x>asc&&(w==6||w==7))return K(`pas-${w}${DOW[dow]}`,`${DIASEM[dow]} de la ${ORDF[w]} semana de Pascua`,{c:BL});
+  return K(`pas-w${w}-${DOW[dow]}`,`${DIASEM[dow]} de la ${ORDF[w]} semana de Pascua`,{c:BL});
+ }
+ if(r.s=='ord'&&dow==0&&r.w>=2&&r.w<=33)return K('to-dom'+r.w,`Domingo ${ORD[r.w]} del Tiempo ordinario`,{rank:'D',c:VE});
+ return null;
+}
 /* oficio del día: clave del texto, semana del salterio y nombre */
 function oficio(d){
  const r=tiempo(d),dow=d.getDay(),S=solemne(d);
  if(S)return {key:S.key,es:S.es,c:S.c,rank:'S',wk:r.p};
+ const Q=propio(d,r);if(Q)return Q;
  if(r.s=='adv'){
   const dd=d.getDate(),dec=d.getMonth()==11;
   if(dow==0)return {key:'adv-dom'+r.w,es:`Domingo ${ROM[r.w]} de Adviento`,rank:'D',wk:r.p};
@@ -155,6 +217,7 @@ function oficio(d){
 function primeras(d){
  const m=add(d,1),o=oficio(m);
  if(!o.key||!KEYS.has(o.key))return null;
+ if(TV.has(o.key)&&!TV1.has(o.key))return null;
  if(o.rank=='S'||(o.rank=='D'))return o;
  return null;
 }
@@ -232,6 +295,19 @@ const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${Str
 const FMT=new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 function defaultTab(tabs){const h=new Date().getHours(),want=h<9?'Laudes':h<15?'Hora intermedia':h<21?'Vísperas':'Completas';const i=tabs.findIndex(t=>t.label.includes(want)||(want=='Vísperas'&&/Vísperas/.test(t.label)));return i>=0?i:0}
 function defaultOpt(){const h=new Date().getHours();return h<12?'t':h<15?'s':'n'}
+/* ferias de Navidad: el propio deja un hueco {k:'ps'} para la salmodia del salterio (semana wk, feria del día) */
+async function conSalterio(H,wk,dow){
+ if(!H.b.some(b=>b.k=='ps'))return H;
+ let ins=[{k:'rub',t:'Salmodia: la de la feria en el salterio (no está cargada).'}];
+ try{
+  const P=await load(`ps${wk||1}-${DOW[dow]}`),alt=H.name=='AD VESPERAS'?'AD II VESPERAS':H.name;
+  const h=P.hours.find(x=>x.name==H.name)||P.hours.find(x=>x.name==alt);
+  if(h){const i=h.b.findIndex(b=>b.k=='head'&&/^psalmodia$/i.test(b.t.trim()));
+   const j=h.b.findIndex((b,k)=>k>i&&b.k=='head'&&/^(lectio brevis|ad tertiam)/i.test(b.t.trim()));
+   if(i>=0)ins=[{k:'rub',t:`Salmodia de la feria (salterio, semana ${ROM[wk||1]}).`},...h.b.slice(i+1,j>0?j:undefined)]}
+ }catch(e){}
+ return Object.assign({},H,{b:H.b.flatMap(b=>b.k=='ps'?ins:[b])});
+}
 async function load(key){if(!cache[key]){const r=await fetch(PD[key]?PD[key].f:`data/${key}.json`);if(!r.ok)throw new Error(r.status);cache[key]=await r.json()}return cache[key]}
 
 /* pestañas del día: horas del oficio + I Vísperas del día siguiente + Completas + santo */
@@ -253,7 +329,9 @@ async function plan(d){
  }
  const of=oficio(d);
  if(of.key&&KEYS.has(of.key)){try{doc=await load(of.key)}catch(e){}}
- const pv=primeras(d);
+ /* las I Vísperas del día siguiente no desplazan a un domingo de Adviento, Cuaresma o Pascua ni a una solemnidad */
+ const r0=tiempo(d),fuerte=(of.rank=='S'&&!/^pas-oct/.test(of.key||''))||(dow==0&&['adv','cua','pas'].includes(r0.s));
+ const pv=fuerte?null:primeras(d);
  if(doc)for(const h of doc.hours){
   if(h.name=='AD I VESPERAS')continue;
   if(pv&&(h.name=='AD VESPERAS'||h.name=='AD II VESPERAS'))continue;
@@ -263,7 +341,7 @@ async function plan(d){
  const ck=pv?'comp-dom1':(of.rank=='S'||dow==0)?'comp-dom2':'comp-'+DOW[dow];
  if(KEYS.has(ck))tabs.push({label:'Completas',key:ck,name:'AD COMPLETORIUM'});
  let santo=null;
- if(dow!=0&&of.rank!='S'&&!(of.key&&/^adv-d/.test(of.key))){santo=await santoDe(d);if(santo)tabs.push({label:santo.rank,santo})}
+ if(dow!=0&&of.rank!='S'&&of.rank!='F'&&!(of.key&&/^(adv-d|ss-|cua-ceniza)/.test(of.key))){santo=await santoDe(d);if(santo)tabs.push({label:santo.rank,santo})}
  return {of,doc,tabs,santo};
 }
 async function render(){
@@ -277,12 +355,12 @@ async function render(){
  $('tabs').innerHTML=tabs.map((t,i)=>`<button role="tab" aria-selected="${i==tab}" aria-pressed="${i==tab}" data-h="${i}">${esc(t.label)}</button>`).join('');
  $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{tab=+b.dataset.h;render();scrollTo(0,0)});
  const T=tabs[tab];
- const falta=!doc?`<div class="empty"><p>Todavía no hay textos cargados para ${esc(of.es.toLowerCase())}.</p><p>Por ahora están diciembre, el salterio de las cuatro semanas (Tiempo ordinario) y las Completas de cada día.</p></div>`:'';
+ const falta=!doc?`<div class="empty"><p>Todavía no hay textos cargados para ${esc(of.es.toLowerCase())}.</p><p>Por ahora están el Adviento y la Navidad, la Cuaresma, la Semana Santa, el Tiempo pascual, los domingos y solemnidades del Tiempo ordinario, el salterio de las cuatro semanas y las Completas de cada día.</p></div>`:'';
  if(!T){$('opts').classList.add('hide');$('hora').innerHTML=falta;return}
  let H,ctx={wk:of.wk,dd:cur.getMonth()==11?cur.getDate():0};
  try{
   if(T.santo)H=T.santo.h;
-  else{const dd=await load(T.key);H=(T.next?dd.hours.filter(h=>h.name==T.name).pop():dd.hours.find(h=>h.name==T.name))||dd.hours[0];if(T.of)ctx={wk:T.of.wk,dd:add(cur,1).getDate()}}
+  else{const dd=await load(T.key);H=(T.next?dd.hours.filter(h=>h.name==T.name).pop():dd.hours.find(h=>h.name==T.name))||dd.hours[0];if(T.of)ctx={wk:T.of.wk,dd:add(cur,1).getDate()};H=await conSalterio(H,T.of?T.of.wk:of.wk,T.of?add(cur,1).getDay():cur.getDay())}
  }catch(e){$('hora').innerHTML='<div class="empty"><p>No se pudo cargar este texto.</p></div>';return}
  const media=H.name=='AD HORAM MEDIAM';
  if(media&&!opt)opt=defaultOpt();
@@ -319,8 +397,9 @@ let hoyIso=iso(new Date());
 const tick=()=>{const n=iso(new Date());if(n!=hoyIso){if(iso(cur)==hoyIso){cur=new Date();tab=null;render()}hoyIso=n}};
 setInterval(tick,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 applyPrefs();
-new Promise(r=>{const sc=document.createElement('script');sc.src='data/dias.js';sc.onload=sc.onerror=r;document.head.appendChild(sc)})
- .then(()=>{try{PD=Object.assign({},DIAS)}catch(e){}render()});
+const script=f=>new Promise(r=>{const sc=document.createElement('script');sc.src=f;sc.onload=sc.onerror=r;document.head.appendChild(sc)});
+Promise.all([script('data/dias.js'),script('data/tiempos.js')])
+ .then(()=>{try{PD=Object.assign({},DIAS)}catch(e){}try{TV=new Set(TIEMPOS);TV1=new Set(TIEMPOS_V1);TIEMPOS.forEach(k=>KEYS.add(k))}catch(e){}render()});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 }
 </script>

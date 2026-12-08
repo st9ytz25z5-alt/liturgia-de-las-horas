@@ -1,0 +1,44 @@
+## pas-f3
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: אֶתְהַלֵּ֗ך → אֶתְהַלֵּ֗ךְ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: אוֹדֶ֑נּו → אוֹדֶ֑נּוּ
+AD LAUDES MATUTINAS v: גֵוְך → גֵוְךָ
+AD LAUDES MATUTINAS v: חַיֵּ֖ינו → חַיֵּ֖ינוּ
+AD LAUDES MATUTINAS v: בֵּיתֶ֑ך → בֵּיתֶ֑ךָ
+AD LAUDES MATUTINAS v: אִתָּ֣נו → אִתָּ֣נוּ
+AD LAUDES MATUTINAS v: עַבְדּ֗ו → עַבְדּ֗וֹ
+AD LAUDES MATUTINAS v: פָנֶ֖יך → פָנֶ֖יךָ
+AD LAUDES MATUTINAS v: מַ֝עֲשֵׂ֗הו → מַ֝עֲשֵׂ֗הוּ
+AD LAUDES MATUTINAS v: יָ֝ג֗וּרו → יָ֝ג֗וּרוּ
+AD LAUDES MATUTINAS v: חֵ֝יל֗ו → חֵ֝יל֗וֹ
+AD LAUDES MATUTINAS v: וּמָגִנֵּ֣נו → וּמָגִנֵּ֣נוּ
+AD LAUDES MATUTINAS v: קׇדְשׁ֣ו → קׇדְשׁ֣וֹ
+AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → SIN REPARAR (0 candidatos)
+AD VESPERAS v: יִרְצ֣ו → יִרְצ֣וּ
+AD VESPERAS v: לְעַמּ֑ו → לְעַמּ֑וֹ
+AD VESPERAS v: םִַ֑לָׁאִם → SIN REPARAR (0 candidatos)
+AD VESPERAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD VESPERAS v: שְׁמֶ֗ך → שְׁמֶ֗ךָ
+AD VESPERAS v: שִׁ֝מְך → שִׁ֝מְךָ
+AD VESPERAS v: יְ֝שַׂגֶּבְך → יְ֝שַׂגֶּבְךָ
+AD VESPERAS v7: מְשִׁ֫יח֥ו → מְשִׁ֫יח֥וֹ
+AD VESPERAS v: אֱלֹהֵ֣ינו → אֱלֹהֵ֣ינוּ
+AD VESPERAS v: קַּ֝֗מְנו → קַּ֝֗מְנוּ
+AD VESPERAS v: יַעֲנֵ֥נו → יַעֲנֵ֥נוּ
+AD VESPERAS v: וּ֝בִישׁ֥וּעָתְך → וּ֝בִישׁ֥וּעָתְךָ
+AD VESPERAS v: יָּ֥גֶיל → SIN REPARAR (0 candidatos)
+AD VESPERAS v: מָנַ֥עְת → מָנַ֥עְתָּ
+AD VESPERAS v: לְ֝רֹאשׁ֗ו → לְ֝רֹאשׁ֗וֹ
+AD VESPERAS v5: מִ֭מְּך → מִ֭מְּךָ
+AD VESPERAS v14: בְעֻזֶּ֑ךָ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: גֵוְךָ → גֵוְךָ֖ (acento)
+AD LAUDES MATUTINAS v: לִ֝בּ֗ו → לִ֝בּ֗וֹ (acento)
+AD VESPERAS v: שִׁ֝מְךָ → שִׁ֝מְךָ֗ (acento)
+AD VESPERAS v: יְ֝שַׂגֶּבְךָ → יְ֝שַׂגֶּבְךָ֗ (acento)
+AD VESPERAS v: וּ֝בִישׁ֥וּעָתְךָ → וּ֝בִישׁ֥וּעָתְךָ֗ (acento)

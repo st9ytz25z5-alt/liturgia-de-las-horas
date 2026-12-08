@@ -1,0 +1,36 @@
+## cua-ceniza
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: תּוֹדִ֑יע → תּוֹדִ֑יעַ
+AD LAUDES MATUTINAS v: בְּרֹ֖ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: גֶזרַ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: חֵ֥ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: הוֹד֔ו → SIN REPARAR (9 candidatos)
+AD LAUDES MATUTINAS v: מְשִׁיחֶ֑ך → מְשִׁיחֶ֑ךָ
+AD LAUDES MATUTINAS v: צִדְקָ֔ה → צִדְקָ֔הּ
+AD LAUDES MATUTINAS v: חָדָ֔ש → חָדָ֔שׁ
+AD LAUDES MATUTINAS v: בָ֔ה → בָ֔הּ
+AD LAUDES MATUTINAS v: בָּ֔ך → בָּ֔ךְ
+AD LAUDES MATUTINAS v: אֱלֹהֶ֗יך → אֱלֹהֶ֗יךָ
+AD LAUDES MATUTINAS v: וַֽיִּפְדְּך → וַֽיִּפְדְּךָ
+AD LAUDES MATUTINAS v9: אֱלֹהֶ֖יך → אֱלֹהֶ֖יךָ
+AD LAUDES MATUTINAS v9: אֱלֹהִ֑יםָֽה → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v3: מָתַ֖ירְ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v3: שָׁעִ֥ים → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: מָ֝תַ֗ירְ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: שָׁעִ֥ים → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: חָדָ֖ש → חָדָ֖שׁ
+AD HORAM MEDIAM v: תָמֻ֖תו → תָמֻ֖תוּ
+AD VESPERAS v: יֻצָּ֑רו → יֻצָּ֑רוּ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: הוֹד֔ו → הוֹד֔וֹ (acento)
+AD HORAM MEDIAM v31: פִּשְׁעֵיכֶם → פִּשְׁעֵיכֶם֙ (acento)

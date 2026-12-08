@@ -292,8 +292,12 @@ def blocks(L):
             bt=' '.join(c['t'] for c in ch if c['r']=='badge').strip();m=re.search(r'Anno ([ABC])',bt)
             B.append({'k':'year','t':m.group(1)} if m else {'k':'opt','t':bt})
             rest=[c for c in ch if c['r']!='badge']
-            if rest: B.append({'k':'rub','t':' '.join(c['t'] for c in rest)})
-            continue
+            if not rest: continue
+            if not any(c['g'] for c in rest):
+                B.append({'k':'rub','t':' '.join(c['t'] for c in rest)});continue
+            # el rótulo de semana comparte línea con la primera línea glosada (p. ej. la oración): se sigue tratando
+            ch=rest;rs=[c['r'] for c in ch];txt=' '.join(c['t'] for c in ch)
+            top=next((r for r in rs if r in('title','hour','head','sub','epi','alt','rub','rubr','badge')),None)
         if 'alt' in rs and all(r=='alt' or (r=='mk' and c['t'].strip()=='*') for r,c in zip(rs,ch)): B.append({'k':'alt','t':re.sub(r'\s*\*$','',' '.join(c['t'] for c,r in zip(ch,rs) if r=='alt')).strip()+(' *' if rs[-1]=='mk' or rs[0]=='mk' else '')});continue
         if all(r in('rub','rubr','nav') for r in rs) and not any(c['g'] for c in ch):
             B.append({'k':'rub','t':re.sub(r'\s+',' ',' '.join(c['t'] for c in ch if c['r']!='nav' or 'Anno' in c['t']).replace('▸','').strip())});continue

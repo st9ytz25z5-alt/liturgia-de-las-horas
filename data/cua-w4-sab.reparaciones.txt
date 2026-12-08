@@ -1,0 +1,33 @@
+## cua-sab
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: וְרֹכְב֖ו → וְרֹכְב֖וֹ
+AD LAUDES MATUTINAS v: בַּקֹּ֑דֶש → בַּקֹּ֑דֶשׁ
+AD LAUDES MATUTINAS v: בְעׇזְּך → בְעׇזְּךָ
+AD LAUDES MATUTINAS v: שַׁ֝בְּח֗וּהו → שַׁ֝בְּח֗וּהוּ
+AD LAUDES MATUTINAS v: קָּנֶ֔ך → קָּנֶ֔ךָ
+AD LAUDES MATUTINAS v: וְיַגֵּ֔דְך → וְיַגֵּ֔דְךָ
+AD LAUDES MATUTINAS v: יְב֣וֹנְנֵ֔הו → יְב֣וֹנְנֵ֔הוּ
+AD LAUDES MATUTINAS v: יִקָּחֵ֔הו → יִקָּחֵ֔הוּ
+AD LAUDES MATUTINAS v: תֵּלֵ֔כו → תֵּלֵ֔כוּ
+AD LAUDES MATUTINAS v16: רֹ֥ע → רֹ֥עַ
+AD LAUDES MATUTINAS v: יַלְבִּ֔ינו → יַלְבִּ֔ינוּ
+AD HORAM MEDIAM v: יֶ֝אְשְׁמ֗ו → יֶ֝אְשְׁמ֗וּ
+AD HORAM MEDIAM v: כְּנָפֶ֣יך → כְּנָפֶ֣יךָ
+AD HORAM MEDIAM v: אֹ֖ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: רַ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: ח → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: יֶ֝אְשְׁמ֗ו → יֶ֝אְשְׁמ֗וּ
+AD HORAM MEDIAM v: אֱ֭לֹהֶיך → אֱ֭לֹהֶיךָ
+AD HORAM MEDIAM v: עַ֝מֵּ֗ך → עַ֝מֵּ֗ךְ
+AD HORAM MEDIAM v: אֲ֝דֹנַ֗יִך → אֲ֝דֹנַ֗יִךְ
+AD HORAM MEDIAM v: יְחַלּ֗ו → יְחַלּ֗וּ
+AD HORAM MEDIAM v: רֵעוֹתֶ֑יה → רֵעוֹתֶ֑יהָ
+AD HORAM MEDIAM v: יְ֝הוֹדֻ֗ך → יְ֝הוֹדֻ֗ךָ
+AD HORAM MEDIAM v: יְצַרְתִּ֤יך → יְצַרְתִּ֤יךָ
+AD HORAM MEDIAM v22: פְּשָׁעֶ֔יך → פְּשָׁעֶ֔יךָ
+AD HORAM MEDIAM v22: חַטֹּאותֶ֑יך → חַטֹּאותֶ֑יךָ
+AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acento)

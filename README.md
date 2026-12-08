@@ -36,3 +36,29 @@ salmodia de feria en el 17-23, memorias como hora `MEMORIA`, y al final las I V�
 siguiente cuando tocan) y `data/dias.js` (`const DIAS={'2026-12-01':{f,es,c}}`), y los añade a `sw.js`.
 El 8 es `data/inmaculada.json`. Los tramos de páginas de cada día están en `UNITS`.
 
+
+## Propio del tiempo (cualquier año)
+```
+python3 tools/build_tiempos.py "Liturgia Horarum (...) December MMXXVI.pdf" [carpeta-caché]
+```
+Genera un archivo por oficio con claves que valen para cualquier año, y `data/tiempos.js`
+(`TIEMPOS`: claves disponibles; `TIEMPOS_V1`: las que tienen I Vísperas). `index.html` (función `propio()`)
+decide la clave de cada fecha a partir de la Pascua, el Adviento y el Bautismo:
+
+- Navidad: `navidad`, `nav-1226` … `nav-1231`, `sagrada-familia`, `nav-0101`, `nav-dom2`, `nav-0102` … `nav-0112`, `epifania`, `bautismo`.
+  En las ferias de enero la salmodia es la del salterio: el JSON deja un hueco `{"k":"ps"}` y la app pone la de la feria
+  (semana I desde la Sagrada Familia, II desde el domingo siguiente).
+- Cuaresma: `cua-ceniza`, `cua-0f5`/`0f6`/`0sab`, `cua-dom1` … `cua-dom5`, `cua-w{1-5}-{f2…sab}` (el PDF da cada feria
+  para las cinco semanas a la vez; el script deja solo la semana que toca), `san-jose`, `anunciacion` (con su traslado).
+- Semana Santa y Triduo: `ramos`, `ss-f2` … `ss-f5` (Jueves Santo con las Vísperas de la Cena), `viernes-santo`, `sabado-santo`.
+- Pascua: `pascua`, `pas-oct-{f2…sab}`, `pas-dom2` … `pas-dom7`, `pas-w{2-6}-{f2…sab}`, `ascension`, `pas-6f6`, `pas-6sab`,
+  `pas-7{f2…sab}`, `pentecostes`.
+- Tiempo ordinario: `to-dom2` … `to-dom33` (domingo del salterio con las antífonas del Benedictus y del Magníficat de los
+  años A, B y C y la oración propia), `trinidad`, `corpus`, `sagrado-corazon`, `cristo-rey`.
+
+Ascensión y Corpus van en jueves, como en el breviario; `ASC_DOMINGO` y `CORPUS_DOMINGO` en `index.html` los pasan al domingo.
+Los tramos de páginas están en `tools/units_tiempos.py`.
+
+Lagunas del PDF: al domingo I de Cuaresma le faltan las páginas del Invitatorio y del comienzo de Laudes (se avisa en la app
+y se toma la salmodia del domingo I del salterio). Las Horas intermedias de algunas solemnidades remiten a la salmodia
+complementaria, que aún no está cargada.

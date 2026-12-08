@@ -72,12 +72,8 @@ def zw(x):   # espacios de ancho cero que el PDF usa como relleno (igual que ext
     return x
 
 def hebcheck(raw,fn):
-    """tools/hebcheck.py con el WLC de ref/ (en main su ruta aún apunta a una carpeta temporal antigua)."""
-    src=open(os.path.join(HERE,'hebcheck.py')).read()
-    src=re.sub(r"^REF='[^']*'$","REF=%r"%os.path.join(ROOT,'ref'),src,flags=re.M)
-    argv=sys.argv;sys.argv=['hebcheck.py',raw,fn];out=sys.stdout;sys.stdout=open(os.devnull,'w')
-    try: exec(compile(src,'hebcheck.py','exec'),{'__name__':'__main__'})
-    finally: sys.stdout.close();sys.stdout=out;sys.argv=argv
+    """tools/hebcheck.py con el WLC de ref/ (o $HEBREF)."""
+    subprocess.run([sys.executable,os.path.join(HERE,'hebcheck.py'),raw,fn],check=True,stdout=subprocess.DEVNULL)
 
 def extract_all(pdf,cache):
     os.makedirs(cache,exist_ok=True)

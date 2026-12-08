@@ -1,0 +1,33 @@
+## pas-f4
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: לְמַלְכּ֔ו → לְמַלְכּ֔וֹ
+AD LAUDES MATUTINAS v: יְ֝מִינ֗ו → יְ֝מִינ֗וֹ
+AD LAUDES MATUTINAS v: צִדְקָ֔ה → צִדְקָ֔הּ
+AD LAUDES MATUTINAS v: חָדָ֔ש → חָדָ֔שׁ
+AD LAUDES MATUTINAS v: בָ֔ה → בָ֔הּ
+AD LAUDES MATUTINAS v: בָּ֔ך → בָּ֔ךְ
+AD LAUDES MATUTINAS v5: מִשְׁכָּ֫ב֥ו → מִשְׁכָּ֫ב֥וֹ
+AD LAUDES MATUTINAS v: אֱ֝מֽוּנָתְך → אֱ֝מֽוּנָתְךָ
+AD LAUDES MATUTINAS v: כְּ֝נָפֶ֗יך → כְּ֝נָפֶ֗יךָ
+AD LAUDES MATUTINAS v: עֲדָנֶ֣יך → עֲדָנֶ֣יךָ
+AD LAUDES MATUTINAS v: בְּ֝אוֹרְך → בְּ֝אוֹרְךָ
+AD LAUDES MATUTINAS v: וְ֝צִדְקָֽתְך → וְ֝צִדְקָֽתְךָ
+AD LAUDES MATUTINAS v: דֹּ֝ח֗ו → דֹּ֝ח֗וּ
+AD LAUDES MATUTINAS v: לְמַלְכֵּ֣נו → לְמַלְכֵּ֣נוּ
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v14: עֵדְוֹתֶ֥יךָ → SIN REPARAR (0 candidatos)
+AD VESPERAS v: יְבָרֵ֑כו → יְבָרֵ֑כוּ
+AD VESPERAS v: לָּ֣נו → לָּ֣נוּ
+AD VESPERAS v: אִתָּ֣נו → אִתָּ֣נוּ
+AD VESPERAS v: יֵבֹ֑שׁו → יֵבֹ֑שׁוּ
+AD VESPERAS v: יֻצָּ֑רו → יֻצָּ֑רוּ
+AD VESPERAS v: אׇהֳל֑ו → אׇהֳל֑וֹ
+AD VESPERAS v: בְ֭אׇהֳלו → בְ֭אׇהֳלוֹ
+AD LAUDES MATUTINAS v: אֱ֝מֽוּנָתְךָ → אֱ֝מֽוּנָתְךָ֗ (acento)
+AD LAUDES MATUTINAS v: בְּ֝אוֹרְךָ → בְּ֝אוֹרְךָ֗ (acento)
+AD LAUDES MATUTINAS v: וְ֝צִדְקָֽתְךָ → וְ֝צִדְקָֽתְךָ֗ (acento)
+AD VESPERAS v: הָיִ֑ית → הָיִ֑יתָ (acento)

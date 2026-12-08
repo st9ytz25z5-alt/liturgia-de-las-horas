@@ -1,0 +1,19 @@
+## ss-f3
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: אֶתְהַלֵּ֗ך → אֶתְהַלֵּ֗ךְ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: אוֹדֶ֑נּו → אוֹדֶ֑נּוּ
+AD LAUDES MATUTINAS v: גֵוְך → גֵוְךָ
+AD LAUDES MATUTINAS v: חַיֵּ֖ינו → חַיֵּ֖ינוּ
+AD LAUDES MATUTINAS v: בֵּיתֶ֑ך → בֵּיתֶ֑ךָ
+AD LAUDES MATUTINAS v: דָּקָ֑רו → דָּקָ֑רוּ
+AD HORAM MEDIAM v: עַמּ֑ו → עַמּ֑וֹ
+AD VESPERAS v: יִרְצ֣ו → יִרְצ֣וּ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: גֵוְךָ → גֵוְךָ֖ (acento)
+AD LAUDES MATUTINAS v: כְּמִסְפֵּד → כְּמִסְפֵּד֙ (acento)
+AD LAUDES MATUTINAS v: הַמִּסְפֵּד → הַמִּסְפֵּד֙ (acento)

@@ -1,0 +1,85 @@
+## cua-f6
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: תִכָּלְמ֖ו → תִכָּלְמ֖וּ
+AD LAUDES MATUTINAS v: וְעֹשָׂה → וְעֹשָׂהּ
+AD LAUDES MATUTINAS v: כֽוֹנְנָ֔ה → כֽוֹנְנָ֔הּ
+AD LAUDES MATUTINAS v: בְרָאָ֖ה → בְרָאָ֖הּ
+AD LAUDES MATUTINAS v: חֹ֔שֶׁך → חֹ֔שֶׁךְ
+AD LAUDES MATUTINAS v: יָדְע֗ו → יָדְע֗וּ
+AD LAUDES MATUTINAS v: וּמוֹשִׁ֔יע → וּמוֹשִׁ֔יעַ
+AD LAUDES MATUTINAS v: וְיֵבֹ֔שׁו → וְיֵבֹ֔שׁוּ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: בְּרֹ֖ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: גֶזרַ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: חֵ֥ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: הוֹד֔ו → SIN REPARAR (9 candidatos)
+AD LAUDES MATUTINAS v: מְשִׁיחֶ֑ך → מְשִׁיחֶ֑ךָ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: נַפְשֶׁ֔ך → נַפְשֶׁ֔ךָ
+AD LAUDES MATUTINAS v: הִכִּיתָ֔נו → הִכִּיתָ֔נוּ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: נַפְשׁ֔ו → נַפְשׁ֔וֹ
+AD LAUDES MATUTINAS v: מֵאִ֖יש → מֵאִ֖ישׁ
+AD LAUDES MATUTINAS v: מַרְאֵ֑הו → מַרְאֵ֑הוּ
+AD LAUDES MATUTINAS v: וְתֹאֲר֖ו → וְתֹאֲר֖וֹ
+AD LAUDES MATUTINAS v15: יִקְפְּצ֥ו → יִקְפְּצ֥וּ
+AD LAUDES MATUTINAS v: רָא֔ו → SIN REPARAR (17 candidatos)
+AD LAUDES MATUTINAS v: שָׁמְע֖ו → SIN REPARAR (18 candidatos)
+AD HORAM MEDIAM v: מִּֽמִּתְקוֹמְמַ֥י → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: לְ֝פָנֶ֗יך → לְ֝פָנֶ֗יךָ
+AD HORAM MEDIAM v3: שִׁמְע֖ו → שִׁמְע֖וּ
+AD HORAM MEDIAM v2: וְכַשֹּׁ֨רֶש → וְכַשֹּׁ֨רֶשׁ
+AD HORAM MEDIAM v: וְנִרְאֵ֥הו → וְנִרְאֵ֥הוּ
+AD HORAM MEDIAM v: מִמֶּ֔נּו → מִמֶּ֔נּוּ
+AD HORAM MEDIAM v: חֲשַׁבְנֻ֔הו → חֲשַׁבְנֻ֔הוּ
+AD HORAM MEDIAM v: נָג֛וּע → נָג֛וּעַ
+AD HORAM MEDIAM v5: מִפְּשָׁעֵ֔נו → מִפְּשָׁעֵ֔נוּ
+AD HORAM MEDIAM v: מֵעֲוֺנֹתֵ֑ינו → מֵעֲוֺנֹתֵ֑ינוּ
+AD HORAM MEDIAM v: שְׁלוֹמֵ֨נו → שְׁלוֹמֵ֨נוּ
+AD HORAM MEDIAM v: וּבַחֲבֻרָת֖ו → וּבַחֲבֻרָת֖וֹ
+AD HORAM MEDIAM v6: תָּעִ֔ינו → תָּעִ֔ינוּ
+AD HORAM MEDIAM v6: לְדַרְכּ֖ו → לְדַרְכּ֖וֹ
+AD HORAM MEDIAM v: פָּנִ֑ינו → פָּנִ֑ינוּ
+AD HORAM MEDIAM v: בּ֔ו → בּ֔וֹ
+AD HORAM MEDIAM v: גֹזְזֶ֖יה → גֹזְזֶ֖יהָ
+AD VESPERAS v: תִּ֝תְּנֵ֗הו → תִּ֝תְּנֵ֗הוּ
+AD VESPERAS v: מִ֝שְׁכָּב֗ו → מִ֝שְׁכָּב֗וֹ
+AD VESPERAS v10: ב֖ו → ב֖וֹ
+AD VESPERAS v: בְּגַאֲוָת֣ו → בְּגַאֲוָת֣וֹ
+AD VESPERAS v: בְּ֝קוֹל֗ו → בְּ֝קוֹל֗וֹ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: וְעֹשָׂהּ → וְעֹשָׂהּ֙ (acento)
+AD LAUDES MATUTINAS v: הִגִּידָ֗ה → הִגִּידָ֗הּ (acento)
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: הוֹד֔ו → הוֹד֔וֹ (acento)
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: לַמָּ֨וֶת → לַמָּ֨וֶת֙ (acento)
+AD LAUDES MATUTINAS v: רָא֔ו → רָא֔וּ (acento)
+AD HORAM MEDIAM v2: וְכַשֹּׁ֨רֶשׁ → וְכַשֹּׁ֨רֶשׁ֙ (acento)
+AD HORAM MEDIAM v: שְׁלוֹמֵ֨נוּ → שְׁלוֹמֵ֨נוּ֙ (acento)
