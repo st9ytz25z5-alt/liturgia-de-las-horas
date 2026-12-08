@@ -140,8 +140,9 @@ function solemne(d){
  if(m==10&&dd==1)return {key:'todos-santos',es:'Todos los Santos',c:'#a07a22'};
  return null;
 }
-/* calendario de Chile: Nuestra Señora del Carmen (16 jul.) es solemnidad (el breviario trae su oficio completo) */
-const CHILE=true;
+/* calendario de Chile (false = España): con true, Nuestra Señora del Carmen (16 jul.) es solemnidad y salen
+ las memorias propias de Chile del santoral (santa Teresa de los Andes, san Alberto Hurtado) */
+const CHILE=false;
 const ORD=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV'];
 /* ---------- PROPIO DEL TIEMPO (data/tiempos.js, generado con tools/build_tiempos.py) ---------- */
 let TV=new Set(),TV1=new Set();
@@ -234,7 +235,7 @@ let SANTOS=null;
 async function santoDe(d){
  try{if(!SANTOS)SANTOS=await load('santos')}catch(e){SANTOS={hours:[]}}
  const k=`${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
- const h=SANTOS.hours.find(h=>h.name.startsWith(k+'|'));
+ const h=SANTOS.hours.find(h=>h.name.startsWith(k+'|')&&(CHILE||!/in Chilia/.test(h.name)));
  if(!h)return null;
  const name=h.name.split('|')[1].replace(/\s*\((Memoria|Festum)\)\s*$/,'').trim();
  return {h,name,rank:/\(Festum\)/.test(h.name)?'Fiesta':'Memoria'};

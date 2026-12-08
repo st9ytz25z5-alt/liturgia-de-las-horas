@@ -56,7 +56,7 @@ ocho comunes (`com-dedicacion`, `com-maria`, `com-apostoles`, `com-martires`, `c
 `com-virgenes`, `com-santos`: Invitatorio, Laudes y Vísperas). Añade las claves a `data/tiempos.js` sin tocar las demás
 y les pasa `rehaz`, `huecos`, `acentos`, `glosas`, `latin_acentos` y `glosas_faltan`.
 
-`index.html`: `solemne()` pone las solemnidades (el Carmen solo con `CHILE=true`, como el propio de Chile que trae el PDF);
+`index.html`: `solemne()` pone las solemnidades (calendario de España: `CHILE=false`; con `true`, el Carmen es solemnidad y salen las memorias propias de Chile);
 la pestaña Memoria/Fiesta arma Invitatorio, Laudes y Vísperas sobre la hora del día: salmodia de la feria (en las fiestas,
 Laudes con la del domingo I), y del propio o, si no, del común al que remite («Cetera de Commune …») el himno, la lectura
 breve, la antífona del Benedictus/Magníficat, las preces y la oración. «Solo el propio» muestra lo que trae el santoral.
