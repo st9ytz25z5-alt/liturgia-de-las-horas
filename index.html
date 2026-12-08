@@ -320,7 +320,7 @@ async function conComplementaria(H){
  const SER=[['t','AD TERTIAM','Serie I · Tercia'],['s','AD SEXTAM','Serie II · Sexta'],['n','AD NONAM','Serie III · Nona']];
  const series=SER.flatMap(([k,n,es])=>{const h=C.hours.find(x=>x.name==n);return h?[{k:'sub',t:es,hm:k},...h.b.map(b=>Object.assign({},b,{hm:k}))]:[]});
  const tiene=H.b.some(b=>b.k=='head'&&/^(psalmus|canticum)/i.test(b.t||''));
- if(!tiene)return Object.assign({},H,{b:[...H.b.slice(0,i),{k:'rub',t:'Salmodia complementaria, con la antífona de la Hora.'},...series,...H.b.slice(i+1)]});
+ if(!tiene)return Object.assign({},H,{b:[...H.b.slice(0,i+1),...series,...H.b.slice(i+1)]});
  let L=-1;H.b.forEach((b,k)=>{if(b.k=='head'&&/^(psalmus|canticum)/i.test(b.t||''))L=k});
  let j=H.b.findIndex((b,k)=>k>L&&b.k=='head'&&/^(ad (tertiam|sextam|nonam)|lectio|versus|oratio)/i.test(b.t||''));if(j<0)j=H.b.length;
  return Object.assign({},H,{b:[...H.b.slice(0,j),{k:'head',t:'Psalmodia complementaris'},{k:'rub',t:'Para las otras Horas, si se reza más de una: se dice con la antífona de la Hora.'},...series,...H.b.slice(j)]});
