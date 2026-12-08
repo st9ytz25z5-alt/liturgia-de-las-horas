@@ -106,3 +106,4 @@ AD VESPERAS — Ps.135.7: repuesta la línea que faltaba «בְּרָקִ֣ים 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD LAUDES MATUTINAS — Jer.14.21: repuesta la línea que faltaba «אַל־תְּנַבֵּ֖ל כִּסֵּ֣א כְבוֹדֶ֑ךָ» (copiada de ps3-f6.json)
 AD HORAM MEDIAM — Ps.22.24: repuesta la línea que faltaba «כָּל־זֶ֣רַע יַעֲקֹ֣ב כַּבְּד֑וּהוּ» (copiada de pas-7f6.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

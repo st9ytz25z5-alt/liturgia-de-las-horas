@@ -76,3 +76,4 @@ AD HORAM MEDIAM v: וּֽצְפוּנְךָ֮ → וּֽצְפֻינְךָ֮ (ke
 AD LAUDES MATUTINAS — Ps.36.7: repuesta la línea que faltaba «מִ֭שְׁפָּטֶךָ תְּה֣וֹם רַבָּ֑ה» (copiada de ps1-f4.json)
 AD LAUDES MATUTINAS — Ps.36.5: repuesta la línea que faltaba «יִ֭תְיַצֵּב עַל־דֶּ֣רֶךְ לֹא־ט֑וֹב» (copiada de ps1-f4.json)
 AD HORAM MEDIAM — Ps.17.14: repuesta la línea que faltaba «חֶלְקָ֥ם בַּֽחַיִּים֮» (copiada de pas-w5-f4.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

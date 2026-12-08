@@ -52,3 +52,4 @@ AD LAUDES MATUTINAS — Ps.93.1: repuesta la línea que faltaba «לָבֵ֣שׁ
 AD HORAM MEDIAM — Ps.118.27: repuesta la línea que faltaba «אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים» (copiada de 2026-12-06.json)
 AD II VESPERAS — Ps.111.10: repuesta la línea que faltaba «שֵׂ֣כֶל ט֭וֹב לְכָל־עֹשֵׂיהֶ֑ם» (copiada de 2026-12-13.json)
 AD II VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

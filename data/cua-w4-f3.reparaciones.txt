@@ -73,3 +73,4 @@ AD LAUDES MATUTINAS — Ps.101.3: repuesta la línea que faltaba «עֲשֹֽׂ�
 AD VESPERAS — Ps.138.7: repuesta la línea que faltaba «עַ֤ל אַ֣ף אֹ֭יְבַי תִּשְׁלַ֣ח יָדֶ֑ךָ» (copiada de ps4-f3.json)
 AD VESPERAS — Ps.138.2: repuesta la línea que faltaba «עַל־חַסְדְּךָ֥ וְעַל־אֲמִתֶּ֑ךָ» (copiada de ps4-f3.json)
 AD VESPERAS — Ps.137.3: repuesta la línea que faltaba «וְתוֹלָלֵ֣ינוּ שִׂמְחָ֑ה» (copiada de ps4-f3.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

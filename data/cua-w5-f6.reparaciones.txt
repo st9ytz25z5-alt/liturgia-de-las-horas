@@ -106,3 +106,4 @@ AD LAUDES MATUTINAS — Isa.45.21: repuesta la línea que faltaba «וְאֵֽי
 AD LAUDES MATUTINAS — Isa.45.18: repuesta la línea que faltaba «ה֣וּא הָאֱלֹהִ֗ים» (copiada de ps1-f6.json)
 AD VESPERAS — Ps.41.10: repuesta la línea que faltaba «אוֹכֵ֣ל לַחְמִ֑י» (copiada de ps1-f6.json)
 AD VESPERAS — Ps.41.7: repuesta la línea que faltaba «לִבּ֗וֹ יִקְבָּץ־אָ֥וֶן ל֑וֹ» (copiada de ps1-f6.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

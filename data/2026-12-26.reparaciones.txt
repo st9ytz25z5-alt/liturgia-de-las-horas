@@ -44,3 +44,4 @@ stephan p3493 Ps.149.7: PDF «תּֽ֝וֹת» → WLC «תּֽ֝וֹכֵחֹ֗�
 
 == Acentos latinos corregidos (tools/latin_acentos.py) ==
 AD LAUDES MATUTINAS: confessí → conféssi
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

@@ -41,3 +41,4 @@ AD HORAM MEDIAM v33: חֻקֶּ֑יךָ → חֻקֶּ֗יךָ (Ps.119.33)
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD LAUDES MATUTINAS — Exod.15.2: repuesta la línea que faltaba «זֶ֤ה אֵלִי֙ וְאַנְוֵ֔הוּ» (copiada de ps1-sab.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

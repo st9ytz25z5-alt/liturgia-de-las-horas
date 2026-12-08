@@ -98,3 +98,4 @@ AD VESPERAS v: וּגְדוּלָּתְךָ֥ → וּגְדוּלָּתְיךָ
 AD HORAM MEDIAM — Ps.140.6: repuesta la línea que faltaba «וַחֲבָלִ֗ים פָּ֣רְשׂוּ רֶ֭שֶׁת לְיַד־מַעְגָּ֑ל» (copiada de pas-w4-f6.json)
 AD HORAM MEDIAM — Ps.140.5: repuesta la línea que faltaba «מֵאִ֣ישׁ חֲמָסִ֣ים תִּנְצְרֵ֑נִי» (copiada de cua-0f6.json)
 AD HORAM MEDIAM — Ps.133.2: repuesta la línea que faltaba «יֹרֵ֗ד עַֽל־הַזָּקָ֥ן זְקַֽן־אַהֲרֹ֑ן» (copiada de pas-w4-f6.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

@@ -107,3 +107,4 @@ AD VESPERAS — Ps.132.12: repuesta la línea que faltaba «וְעֵדֹתִ֥י
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD LAUDES MATUTINAS — Isa.40.10: repuesta la línea que faltaba «וּזְרֹע֖וֹ מֹ֣שְׁלָה ל֑וֹ» (copiada de ps3-f5.json)
 AD HORAM MEDIAM — Ps.79.1: repuesta la línea que faltaba «טִ֭מְּאוּ אֶת־הֵיכַ֣ל קָדְשֶׁ֑ךָ» (copiada de pas-7f5.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

@@ -46,3 +46,4 @@ AD LAUDES MATUTINAS — Ps.8.3: repuesta la línea que faltaba «לְמַ֥עַ�
 AD LAUDES MATUTINAS — Ps.92.10: repuesta la línea que faltaba «כִּֽי־הִנֵּ֣ה אֹיְבֶ֣יךָ יֹאבֵ֑דוּ» (copiada de ps2-sab.json)
 AD LAUDES MATUTINAS — Ps.92.8: repuesta la línea que faltaba «וַ֭יָּצִיצוּ כָּל־פֹּ֣עֲלֵי אָ֑וֶן» (copiada de ps2-sab.json)
 AD HORAM MEDIAM — Ps.64.6: repuesta la línea que faltaba «יְֽ֭סַפְּרוּ לִטְמ֣וֹן מוֹקְשִׁ֑ים» (copiada de pas-6sab.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

@@ -55,3 +55,4 @@ AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
 
 == Acentos latinos corregidos (tools/latin_acentos.py) ==
 AD LAUDES MATUTINAS: libéra → líbera
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).

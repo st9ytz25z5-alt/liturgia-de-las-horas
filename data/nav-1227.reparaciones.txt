@@ -46,3 +46,4 @@ nav-1227 p3536 Ps.149.7: PDF «תּֽ֝וֹת» → WLC «תּֽ֝וֹכֵחֹ֗
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)
+- Revisión del español (2026-12-08): glosas castellanas corregidas (concordancia, tiempos verbales, posesivos, marcas R/. V/. * retiradas de la glosa).
