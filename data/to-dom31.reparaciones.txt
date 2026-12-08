@@ -10,3 +10,8 @@ AD LAUDES MATUTINAS v: עֵ֥ץ פְּ֝רִ֗י וְכׇל־אֲרָזִֽים�
 AD II VESPERAS v1: נְאֻ֤ם יְהוָ֨ה ׀ לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י ← «oráculo de YHWH | a mi Señor | siéntate a mi derecha» (como en otros días)
 AD II VESPERAS v: דְּ֝רוּשִׁ֗ים לְכׇל־חֶפְצֵיהֶֽם׃ ← «dignas de estudio para los que las aman» (como en otros días)
 AD II VESPERAS v: קָד֖וֹשׁ וְנוֹרָ֣א שְׁמֽוֹ׃ ← «su nombre es santo y temible» (como en otros días)
+
+# Enlaces del PDF que salían como texto
+AD I VESPERAS: el enlace «Ant. ut supra» sustituido por la antífona repetida
+AD LAUDES MATUTINAS: el enlace «Ant. ut supra» sustituido por la antífona repetida
+AD II VESPERAS: el enlace «Ant. ut supra» sustituido por la antífona repetida

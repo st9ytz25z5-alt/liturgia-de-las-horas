@@ -6,3 +6,8 @@ AD II VESPERAS v: בְּֽהַדְרֵי־קֹ֭דֶשׁ מֵרֶ֣חֶם מִש
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD I VESPERAS — Ps.130.3: añadida al final de la línea la palabra que faltaba «יָ֑הּ»
+
+# Enlaces del PDF que salían como texto
+AD I VESPERAS: el enlace «Ant. ut supra» sustituido por la antífona repetida
+AD LAUDES MATUTINAS: el enlace «Ant. ut supra» sustituido por la antífona repetida
+AD II VESPERAS: el enlace «Ant. ut supra» sustituido por la antífona repetida

@@ -79,3 +79,6 @@ AD I VESPERAS: glosa del responsorio devuelta a su línea; «En tiempo pascual�
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD II VESPERAS — Ps.130.3: añadida al final de la línea la palabra que faltaba «יָ֑הּ»
+
+# Enlaces del PDF que salían como texto
+AD HORAM MEDIAM: enlace a la salmodia complementaria sustituido por los salmos 119-127 (120-128)

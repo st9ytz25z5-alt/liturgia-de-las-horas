@@ -72,3 +72,6 @@ AD HORAM MEDIAM v8: חסידו → חֲסִידָ֣ו (Prov.2.8)
 AD LAUDES MATUTINAS v7: אִם־זְכַרְתִּ֥יךָ עַל־יְצוּעָ֑י ← «cuando te recuerdo | en mi lecho» (como en otros días)
 AD LAUDES MATUTINAS v: לִהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ ← «para que permanezca siempre ante ti»
 
+
+# Enlaces del PDF que salían como texto
+AD HORAM MEDIAM: enlace a la salmodia complementaria sustituido por los salmos 119-127 (120-128)

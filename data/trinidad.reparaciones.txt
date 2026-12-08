@@ -88,3 +88,6 @@ AD LAUDES MATUTINAS v7: אִם־זְכַרְתִּ֥יךָ עַל־יְצוּע�
 AD HORAM MEDIAM v: כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃ ← «porque su amor fiel es eterno» (como en otros días)
 AD HORAM MEDIAM v28: אֵלִ֣י אַתָּ֣ה וְאוֹדֶ֑ךָּ ← «tú eres mi Dios | y te daré gracias» (como en otros días)
 
+
+# Enlaces del PDF que salían como texto
+AD HORAM MEDIAM: añadida la salmodia complementaria (salmos 119-127 / 120-128)
