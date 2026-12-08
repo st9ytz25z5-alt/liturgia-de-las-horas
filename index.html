@@ -205,8 +205,9 @@ function oficio(d){
  if(r.s=='adv'){
   const dd=d.getDate(),dec=d.getMonth()==11;
   if(dow==0)return {key:'adv-dom'+r.w,es:`Domingo ${ROM[r.w]} de Adviento`,rank:'D',wk:r.p};
-  if(dec&&dd>=17)return {key:'adv-d'+dd,es:`${DIASEM[dow]}, ${dd} de diciembre`,wk:r.p};
-  return {key:dow==6?'adv-sab':'adv-'+DOW[dow],es:`${DIASEM[dow]} de la ${ROM[r.w]} semana de Adviento`,wk:r.p};
+  /* 17-24 dic.: propio por fecha (la salmodia la pone conSalterio según la semana y la feria); antes, la feria de la semana I-III */
+  if(dec&&dd>=17)return {key:'adv-d'+dd,es:`${DIASEM[dow]}, ${dd} de diciembre (feria mayor de Adviento)`,wk:r.p};
+  return {key:`adv-w${r.w}-${DOW[dow]}`,es:`${DIASEM[dow]} de la ${ROM[r.w]} semana de Adviento`,wk:r.p};
  }
  if(r.s=='ord'){
   if(dow==0)return {key:`ps${r.p}-dom`,es:`Domingo ${ORD[r.w]} del Tiempo ordinario`,rank:'D',wk:r.p,salterio:1};
@@ -296,16 +297,24 @@ const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${Str
 const FMT=new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 function defaultTab(tabs){const h=new Date().getHours(),want=h<9?'Laudes':h<15?'Hora intermedia':h<21?'Vísperas':'Completas';const i=tabs.findIndex(t=>t.label.includes(want)||(want=='Vísperas'&&/Vísperas/.test(t.label)));return i>=0?i:0}
 function defaultOpt(){const h=new Date().getHours();return h<12?'t':h<15?'s':'n'}
-/* ferias de Navidad: el propio deja un hueco {k:'ps'} para la salmodia del salterio (semana wk, feria del día) */
+/* ferias de Navidad y del 17-24 dic.: el propio deja un hueco {k:'ps'} para la salmodia del salterio (semana wk, feria del día).
+ {k:'ps',adv:'LAUDES'|'VESP.'}: salmodia de feria del 17-23 dic. (data/adv-ps1723.json, semana III o IV);
+ {k:'ps',propria:1}: salmos del salterio sin sus antífonas, porque el propio da la de cada Hora. */
+const sinAntifonas=bs=>{let a=0;return bs.filter(b=>{const t=TXT(b).trim();if(b.k!='l'||b.he||/^Gl[óo]ria Patri/.test(t))a=0;if(b.k=='l'&&!b.he&&/^Ant\b/.test(t))a=1;return !a})};
 async function conSalterio(H,wk,dow){
- if(!H.b.some(b=>b.k=='ps'))return H;
+ const ph=H.b.find(b=>b.k=='ps');
+ if(!ph)return H;
  let ins=[{k:'rub',t:'Salmodia: la de la feria en el salterio (no está cargada).'}];
+ if(ph.adv){
+  try{const P=await load('adv-ps1723'),h=P.hours.find(x=>x.name==`${ROM[wk]}|${DOW[dow]}|${ph.adv}`);if(h)ins=h.b}catch(e){}
+  return Object.assign({},H,{b:H.b.flatMap(b=>b.k=='ps'?ins:[b])});
+ }
  try{
   const P=await load(`ps${wk||1}-${DOW[dow]}`),alt=H.name=='AD VESPERAS'?'AD II VESPERAS':H.name;
   const h=P.hours.find(x=>x.name==H.name)||P.hours.find(x=>x.name==alt);
   if(h){const i=h.b.findIndex(b=>b.k=='head'&&/^psalmodia$/i.test(b.t.trim()));
    const j=h.b.findIndex((b,k)=>k>i&&b.k=='head'&&/^(lectio brevis|ad tertiam)/i.test(b.t.trim()));
-   if(i>=0)ins=[{k:'rub',t:`Salmodia de la feria (salterio, semana ${ROM[wk||1]}).`},...h.b.slice(i+1,j>0?j:undefined)]}
+   if(i>=0){const s=h.b.slice(i+1,j>0?j:undefined);ins=[{k:'rub',t:ph.propria?`Salmos de la feria (salterio, semana ${ROM[wk||1]}), con la antífona propia de cada Hora.`:`Salmodia de la feria (salterio, semana ${ROM[wk||1]}).`},...(ph.propria?sinAntifonas(s):s)]}}
  }catch(e){}
  return Object.assign({},H,{b:H.b.flatMap(b=>b.k=='ps'?ins:[b])});
 }
@@ -348,7 +357,8 @@ async function plan(d){
  if(of.key&&KEYS.has(of.key)){try{doc=await load(of.key)}catch(e){}}
  /* las I Vísperas del día siguiente no desplazan a un domingo de Adviento, Cuaresma o Pascua ni a una solemnidad */
  const r0=tiempo(d),fuerte=(of.rank=='S'&&!/^pas-oct/.test(of.key||''))||(dow==0&&['adv','cua','pas'].includes(r0.s));
- const pv=fuerte?null:primeras(d);
+ /* salvo Navidad: si el 24 es domingo IV de Adviento, por la tarde son ya las I Vísperas de Navidad */
+ const pv=fuerte&&!(d.getMonth()==11&&d.getDate()==24)?null:primeras(d);
  if(doc)for(const h of doc.hours){
   if(h.name=='AD I VESPERAS')continue;
   if(pv&&(h.name=='AD VESPERAS'||h.name=='AD II VESPERAS'))continue;
@@ -415,8 +425,8 @@ const tick=()=>{const n=iso(new Date());if(n!=hoyIso){if(iso(cur)==hoyIso){cur=n
 setInterval(tick,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 applyPrefs();
 const script=f=>new Promise(r=>{const sc=document.createElement('script');sc.src=f;sc.onload=sc.onerror=r;document.head.appendChild(sc)});
-Promise.all([script('data/dias.js'),script('data/tiempos.js')])
- .then(()=>{try{PD=Object.assign({},DIAS)}catch(e){}try{TV=new Set(TIEMPOS);TV1=new Set(TIEMPOS_V1);TIEMPOS.forEach(k=>KEYS.add(k))}catch(e){}render()});
+Promise.all([script('data/dias.js'),script('data/tiempos.js'),script('data/adviento.js')])
+ .then(()=>{try{PD=Object.assign({},DIAS)}catch(e){}try{ADVIENTO.forEach(k=>KEYS.add(k))}catch(e){}try{TV=new Set(TIEMPOS);TV1=new Set(TIEMPOS_V1);TIEMPOS.forEach(k=>KEYS.add(k))}catch(e){}render()});
 try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 }
 </script>

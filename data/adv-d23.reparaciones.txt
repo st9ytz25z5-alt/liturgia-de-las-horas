@@ -1,0 +1,9 @@
+## d23
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ (acento)
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ (acento)
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ (acento)
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ (acento)
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ (acento)
+AD LAUDES MATUTINAS v: מִמֶּ֗נּו → מִמֶּ֗נּוּ (acento)
+AD LAUDES MATUTINAS v: וּמֹֽשְׁלו → וּמֹֽשְׁלוֹ֙ (acento)
+## 1 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación

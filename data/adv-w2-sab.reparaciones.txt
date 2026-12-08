@@ -1,0 +1,26 @@
+## adv-sab
+AD LAUDES MATUTINAS v: בַּקֹּ֑דֶש → בַּקֹּ֑דֶשׁ
+AD HORAM MEDIAM v: קָד֖וֹש → קָד֖וֹשׁ
+AD HORAM MEDIAM v: ם → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: ִָֽלָׁבִּירוּש → SIN REPARAR (0 candidatos)
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ (acento)
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ (acento)
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ (acento)
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ (acento)
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ (acento)
+AD LAUDES MATUTINAS v: וְרֹכְב֖ו → וְרֹכְב֖וֹ (acento)
+AD LAUDES MATUTINAS v: שַׁ֝בְּח֗וּהו → שַׁ֝בְּח֗וּהוּ (acento)
+AD LAUDES MATUTINAS v: קָּנֶ֔ך → קָּנֶ֔ךָ (acento)
+AD LAUDES MATUTINAS v: וְיַגֵּ֔דְך → וְיַגֵּ֔דְךָ (acento)
+AD LAUDES MATUTINAS v: יְב֣וֹנְנֵ֔הו → יְב֣וֹנְנֵ֔הוּ (acento)
+AD LAUDES MATUTINAS v: יִקָּחֵ֔הו → יִקָּחֵ֔הוּ (acento)
+AD HORAM MEDIAM v: יֶ֝אְשְׁמ֗ו → יֶ֝אְשְׁמ֗וּ (acento)
+AD HORAM MEDIAM v: כְּנָפֶ֣יך → כְּנָפֶ֣יךָ (acento)
+AD HORAM MEDIAM v: ל֑ו → ל֑וֹ (acento)
+AD HORAM MEDIAM v11: צִמְחָ֔ה → צִמְחָ֔הּ (acento)
+AD HORAM MEDIAM v: תַצְמִ֑יח → תַצְמִ֑יחַ (acento)
+AD HORAM MEDIAM v: יַצְמִ֤יח → יַצְמִ֤יחַ (acento)
+## 9 líneas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: ם׃ִָֽלָׁבִּירוּש → בִּירוּשָׁלִָֽם׃
