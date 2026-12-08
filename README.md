@@ -9,6 +9,8 @@ con traducción interlineal al español.
 - `data/*.reparaciones.txt`: palabras hebreas reparadas con el Códice de Leningrado.
 - `tools/extract.py`: PDF → JSON (requiere `pymupdf`).
 - `tools/hebcheck.py`: verifica y repara el hebreo con el WLC (morphhb, `ref/*.xml`).
+- `tools/wlc.py`: carga el WLC y localiza una línea hebrea por aproximación. Lo usa `extract.py` cuando el hebreo del PDF viene en FreeSerif sin capa de texto fiable: el texto se reconstruye del WLC y se anota en `<salida>.geo.log`.
+- `tools/hebcover.py`: comprueba que cada salmo del JSON cubre seguido su pasaje del WLC.
 - `sw.js`, `manifest.webmanifest`, `icon.svg`: instalación y uso sin conexión.
 
 ## Añadir un día
@@ -16,4 +18,4 @@ con traducción interlineal al español.
 python3 tools/extract.py dia.pdf /tmp/dia.json
 python3 tools/hebcheck.py /tmp/dia.json data/<id>.json   # escribe también <id>.json.log
 ```
-Luego registrar `<id>` en `DOCS` dentro de `index.html` y añadir el archivo a `sw.js`.
+Luego registrar `<id>` en `DOCS` dentro de `index.html` (las fiestas de fecha fija llevan `fija:[mes0,día]`) y añadir el archivo a `sw.js`, subiendo la versión de la caché.

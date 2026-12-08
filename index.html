@@ -99,7 +99,8 @@ footer input{min-height:0;width:20px;height:20px}
 /* ---------- DÍAS DISPONIBLES: id → archivo de datos ---------- */
 const DOCS={
  'adv-dom1':{f:'data/adv-dom1.json',es:'Domingo I de Adviento'},
- 'adv-dom2':{f:'data/adv-dom2.json',es:'Domingo II de Adviento'}
+ 'adv-dom2':{f:'data/adv-dom2.json',es:'Domingo II de Adviento'},
+ 'inmaculada':{f:'data/inmaculada.json',es:'Inmaculada Concepción de la Virgen María',fija:[11,8],c:'#a07a22',rango:'Solemnidad'}
 };
 const HORAS=[['AD I VESPERAS','I Vísperas'],['AD INVITATORIUM','Invitatorio'],['AD LAUDES MATUTINAS','Laudes'],['AD HORAM MEDIAM','Hora intermedia'],['AD II VESPERAS','II Vísperas']];
 const OPTS=[['t','Tercia'],['s','Sexta'],['n','Nona']];
@@ -123,8 +124,15 @@ function tiempo(d){
  const w=diff(d,C)<0?Math.floor(diff(d,B)/7)+1:34-Math.floor((diff(A,d)-1)/7);
  r.t='Tiempo ordinario';r.w=w;r.p=ps4(w);r.c='#2f6b3a';return r;
 }
-/* el sábado ya se rezan las I Vísperas del domingo */
-function docFor(d){const r=tiempo(d);if(r.key&&DOCS[r.key])return {key:r.key,first:false};const t=tiempo(add(d,1));if(d.getDay()==6&&t.key&&DOCS[t.key])return {key:t.key,first:true};return null}
+/* solemnidades de fecha fija: si caen en domingo de Adviento pasan al lunes */
+function fechaFija(k,y){const [m,dd]=DOCS[k].fija,f=D(y,m,dd);return f.getDay()==0&&tiempo(f).t=='Adviento'?add(f,1):f}
+function fiesta(d){return Object.keys(DOCS).find(k=>DOCS[k].fija&&diff(d,fechaFija(k,d.getFullYear()))==0)||null}
+/* la víspera (y el sábado para el domingo) ya se rezan las I Vísperas */
+function docFor(d){
+ const f=fiesta(d);if(f)return {key:f,first:false};
+ const r=tiempo(d);if(r.key&&DOCS[r.key])return {key:r.key,first:false};
+ const f1=fiesta(add(d,1));if(f1)return {key:f1,first:true};
+ const t=tiempo(add(d,1));if(d.getDay()==6&&t.key&&DOCS[t.key])return {key:t.key,first:true};return null}
 
 /* ---------- RENDER ---------- */
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -171,13 +179,13 @@ const FMT=new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long
 function defaultHour(){const h=new Date().getHours();return h<9?2:h<15?3:4}
 function defaultOpt(){const h=new Date().getHours();return h<12?'t':h<15?'s':'n'}
 async function load(key){if(!cache[key]){const r=await fetch(DOCS[key].f);if(!r.ok)throw new Error(r.status);cache[key]=await r.json()}return cache[key]}
-function findDate(key){const now=new Date();for(const yy of [now.getFullYear()-1,now.getFullYear()]){const A=adviento(yy);for(let i=0;i<28;i+=7){const d=add(A,i);if(tiempo(d).key==key&&diff(now,d)<300&&diff(now,d)>=-60)return d}}return adviento(now.getFullYear())}
+function findDate(key){const now=new Date();if(DOCS[key].fija){const y=now.getFullYear(),a=fechaFija(key,y);return diff(now,a)>60?fechaFija(key,y+1):a}for(const yy of [now.getFullYear()-1,now.getFullYear()]){const A=adviento(yy);for(let i=0;i<28;i+=7){const d=add(A,i);if(tiempo(d).key==key&&diff(now,d)<300&&diff(now,d)>=-60)return d}}return adviento(now.getFullYear())}
 
 async function render(){
- const r=tiempo(cur),cyc=ciclo(cur),doc=docFor(cur);
- document.querySelector('header').style.background=r.c;
+ const r=tiempo(cur),cyc=ciclo(cur),doc=docFor(cur),fs=doc&&!doc.first&&DOCS[doc.key].fija?DOCS[doc.key]:null;
+ document.querySelector('header').style.background=fs?fs.c:r.c;
  $('day').textContent=FMT.format(cur).replace(/^./,c=>c.toUpperCase());
- $('meta').innerHTML=[r.t,r.w?`Semana ${r.w}`:'',r.p?`Salterio: semana ${ROM[r.p]}`:'',`Año ${cyc}`].filter(Boolean).map(c=>`<span class="chip">${esc(c)}</span>`).join('');
+ $('meta').innerHTML=[fs?fs.rango:'',r.t,r.w?`Semana ${r.w}`:'',r.p?`Salterio: semana ${ROM[r.p]}`:'',`Año ${cyc}`].filter(Boolean).map(c=>`<span class="chip">${esc(c)}</span>`).join('');
  $('date').value=iso(cur);
  if(!doc){
   $('ttl').textContent='Liturgia Horarum';$('lat').textContent='';$('tabs').innerHTML='';$('opts').classList.add('hide');
