@@ -53,3 +53,9 @@ AD VESPERAS v: וּ֝בִישׁ֥וּעָתְךָ → וּ֝בִישׁ֥וּעָ
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD HORAM MEDIAM v: שָׂרְ פ֖ וּכׇל־מוֹעֲדֵי־אֵ֣ל בָּאָֽרֶץ׃ → שָׂרְפ֖וּ כָל־מוֹעֲדֵי־אֵ֣ל בָּאָֽרֶץ׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v9: אִוִּיתִ֙יךָ֙ → אִוִּיתִ֨יךָ֙ (Isa.26.9)
+AD LAUDES MATUTINAS v: מִשְׁפָּטֶ֙יךָ֙ → מִשְׁפָּטֶ֨יךָ֙ (Isa.26.9)
+AD VESPERAS v3: יִ֝שְׂרָאֵל → יִ֭שְׂרָאֵל (Ps.131.3)
+Jer 23,5: מֶ֨לֶך → מֶ֨לֶךְ֙ (revisión a mano)

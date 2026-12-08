@@ -64,3 +64,9 @@ _ v: תֵּלֵ֔כו → תֵּלֵ֔כוּ
 _ v: שִׁ֝מְךָ → שִׁ֝מְךָ֗ (acento)
 _ v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
 _ v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: הִלְבִּישַׁ֙נִי֙ → הִלְבִּישַׁ֨נִי֙ (Isa.61.10)
+AD LAUDES MATUTINAS v11: כָאָ֙רֶץ֙ → כָאָ֨רֶץ֙ (Isa.61.11)
+AD LAUDES MATUTINAS v: כַנֹּ֙גַהּ֙ → כַנֹּ֨גַהּ֙ (Isa.62.1)
+AD VESPERAS v14: א֥וֹדְךָ֗ → אֽוֹדְךָ֗ (Ps.139.14)

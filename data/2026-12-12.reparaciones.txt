@@ -24,3 +24,9 @@ AD HORAM MEDIAM v: ל֑ו → ל֑וֹ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD HORAM MEDIAM v: ם׃ִָֽלָׁבִּירוּש → בִּירוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: אָבִ֙יךָ֙ → אָבִ֨יךָ֙ (Deut.32.7)
+AD LAUDES MATUTINAS v10: יִמְצָאֵ֙הוּ֙ → יִמְצָאֵ֨הוּ֙ (Deut.32.10)
+AD LAUDES MATUTINAS v: יְסֹֽבְבֶ֙נְהוּ֙ → יְסֹֽבְבֶ֨נְהוּ֙ (Deut.32.10)
+AD LAUDES MATUTINAS v11: כְּנֶ֙שֶׁר֙ → כְּנֶ֨שֶׁר֙ (Deut.32.11)

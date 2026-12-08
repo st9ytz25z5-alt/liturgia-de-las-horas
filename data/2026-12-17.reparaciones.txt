@@ -72,3 +72,12 @@ _ v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD HORAM MEDIAM v: ם לְעִיִּֽים׃ִַ֣לָׁשָׂ֖מוּ אֶת־יְרוּש → שָׂ֖מוּ אֶת־יְרוּשָׁלִַ֣ם לְעִיִּֽים׃
 AD HORAM MEDIAM v: ם׃ִָֽלָׁבִּירוּש → בִּירוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v12: וְשָׁמַ֙יִם֙ → וְשָׁמַ֨יִם֙ (Isa.40.12)
+AD LAUDES MATUTINAS v: בַּפֶּ֙לֶס֙ → בַּפֶּ֨לֶס֙ (Isa.40.12)
+AD HORAM MEDIAM v119: סִ֭גִים → סִגִ֗ים (Ps.119.119)
+AD HORAM MEDIAM v119: הִשְׁבַּ֣תָּ → הִשְׁבַּ֥תָּ (Ps.119.119)
+AD HORAM MEDIAM v: זְרוֹעֲךָ → זְרוֹעֲךָ֑ (Ps.79.11)
+AD HORAM MEDIAM v: שָׁרָשֶׁ֗יהָ → שָׁ֝רָשֶׁ֗יהָ (Ps.80.10)
+AD VESPERAS v: בִטְנְךָ → בִטְנְךָ֑ (Ps.132.11)

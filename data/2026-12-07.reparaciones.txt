@@ -70,3 +70,7 @@ AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁמִירוּש → מִירוּשָׁלִָֽם׃
+
+== Acentos restaurados según el WLC (tools/acentos.py) ==
+AD LAUDES MATUTINAS v: מִצִּיּוֹן → מִצִּיּוֹן֙ (Isa.2.3)
+AD HORAM MEDIAM v6: אֱלֹהַי → אֱלֹהַי֮ (Ps.40.6)
