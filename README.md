@@ -34,7 +34,7 @@ Si el día trae salmos abreviados, añadir los pasajes a `tools/completar.py` y 
 Luego registrar `<id>` en `DOCS` dentro de `index.html` (las fiestas de fecha fija llevan `fija:[mes0,día]`) y añadir el archivo a `sw.js`, subiendo la versión de la caché.
 
 ## Calendario
-`index.html` decide el texto de cada día: primero un archivo por fecha (`data/dias.js`), luego las solemnidades fijas, los domingos de Adviento y, en el Tiempo ordinario, el día del salterio que toca. El sábado y la víspera de una solemnidad ofrece las I Vísperas del día siguiente, y siempre añade las Completas (tras I Vísperas, las del domingo I; en domingo y solemnidad, las del domingo II). Las memorias y fiestas del santoral salen en una pestaña aparte.
+`index.html` decide el texto de cada día: primero un archivo por fecha (`data/dias.js`), luego las solemnidades fijas, el Adviento (domingos, ferias y 17-24 de diciembre) y, en el Tiempo ordinario, el día del salterio que toca. El sábado y la víspera de una solemnidad ofrece las I Vísperas del día siguiente, y siempre añade las Completas (tras I Vísperas, las del domingo I; en domingo y solemnidad, las del domingo II). Las memorias y fiestas del santoral salen en una pestaña aparte.
 
 ## Diciembre de 2026
 ```
@@ -45,6 +45,18 @@ salmodia de feria en el 17-23, memorias como hora `MEMORIA`, y al final las I V�
 siguiente cuando tocan) y `data/dias.js` (`const DIAS={'2026-12-01':{f,es,c}}`), y los añade a `sw.js`.
 El 8 es `data/inmaculada.json`. Los tramos de páginas de cada día están en `UNITS`.
 
+## Ferias de Adviento (cualquier año)
+```
+python3 tools/build_adviento.py "Liturgia Horarum (...) December MMXXVI.pdf" [carpeta-caché] [clave …]
+```
+Genera `adv-w{1-3}-{f2…sab}` (ferias hasta el 16 de diciembre; el sábado de la III semana cae siempre después),
+`adv-d17` … `adv-d24` (propio de cada fecha), `adv-ps1723` (salmodia de Laudes y Vísperas del 17 al 23, semanas III y IV,
+horas `III|f5|LAUDES`…), `adv-dom4` (de los archivos de 2026) y `data/adviento.js`. En `adv-dNN` la salmodia es un hueco
+que la app llena según el año: `{"k":"ps","adv":"LAUDES"}` con `adv-ps1723`, y en la Hora intermedia `{"k":"ps","propria":1}`
+con los salmos del salterio de la feria sin sus antífonas (el propio da la de cada Hora). Las Laudes del 24 vienen completas
+en el PDF. Tras extraer, cada hora se alinea con la misma hora ya revisada (el día de 2026 o, si no lo hay, el salterio) y toma
+su hebreo y los versos añadidos; luego pasan `completar`, `rehaz`, `acentos --exacto`, `huecos`, `glosas` y `latin_acentos`.
+`index.html` usa estas claves en cualquier año; en 2026 siguen mandando los archivos por fecha (`data/dias.js`).
 
 ## Propio del tiempo (cualquier año)
 ```

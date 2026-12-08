@@ -1,0 +1,13 @@
+## d21
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ (acento)
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ (acento)
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ (acento)
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ (acento)
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ (acento)
+AD LAUDES MATUTINAS v: הָרָה → הָרָה֙ (acento)
+AD LAUDES MATUTINAS v: שְׁמ֖ו → שְׁמ֖וֹ (acento)
+AD LAUDES MATUTINAS v15: לְדַעְתּ֛ו → לְדַעְתּ֛וֹ (acento)
+AD HORAM MEDIAM v: לְבַדּ֖ו → לְבַדּ֖וֹ (acento)
+AD HORAM MEDIAM v: וְזִמְרָת → וְזִמְרָת֙ (acento)
+AD HORAM MEDIAM v: עִירְך → עִירְךָ֖ (acento)
+## 1 líneas hebreas tomadas de los archivos ya revisados (2026-12-DD, salterio) por alineación

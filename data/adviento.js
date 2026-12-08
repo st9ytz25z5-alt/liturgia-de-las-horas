@@ -1,0 +1,2 @@
+/* Ferias de Adviento para cualquier año. Generado por tools/build_adviento.py */
+const ADVIENTO=["adv-d17", "adv-d18", "adv-d19", "adv-d20", "adv-d21", "adv-d22", "adv-d23", "adv-d24", "adv-dom4", "adv-ps1723", "adv-w1-f2", "adv-w1-f3", "adv-w1-f4", "adv-w1-f5", "adv-w1-f6", "adv-w1-sab", "adv-w2-f2", "adv-w2-f3", "adv-w2-f4", "adv-w2-f5", "adv-w2-f6", "adv-w2-sab", "adv-w3-f2", "adv-w3-f3", "adv-w3-f4", "adv-w3-f5", "adv-w3-f6"];
