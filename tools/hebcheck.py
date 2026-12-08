@@ -47,6 +47,22 @@ def clusters(w):
         elif out and '֑'<=c<='ׇ': out[-1][1].add(c)
     return out
 if len(sys.argv)>2:
+    # 0) palabras partidas por espacios espurios del PDF: une trozos contiguos si juntos forman una palabra del WLC
+    def ok(w): return canon(norm(w,False)) in V1
+    for h in d['hours']:
+        for b in h['b']:
+            for e in b.get('c',[]):
+                if not re.search(r'[\u05D0-\u05EA]',e['o']): continue
+                toks=e['o'].split(' ');i=0;changed=False
+                while i<len(toks):
+                    done=False
+                    for n in (3,2):
+                        if i+n<=len(toks):
+                            j=''.join(toks[i:i+n])
+                            if not ok(words(toks[i])[0] if words(toks[i]) else toks[i]) and all(words(x) for x in toks[i:i+n]) and all(ok(w) for w in words(j)):
+                                e.setdefault('fix',[]).append(' '.join(toks[i:i+n]));toks[i:i+n]=[j];changed=done=True;break
+                    i+=1
+                if changed: e['o']=' '.join(toks)
     idx={}
     for fn in glob.glob(REF+'/*.xml'):
         for w in re.findall(r'<w [^>]*>([^<]+)</w>',open(fn,encoding='utf-8').read()):

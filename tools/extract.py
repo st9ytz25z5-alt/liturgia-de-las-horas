@@ -176,12 +176,14 @@ def tidy(B):
     out=[]
     for b in B:
         p=out[-1] if out else None
-        if p and p['k']=='head' and b['k']=='head' and (p['t'].endswith((',','&')) or re.match(r'\d',b['t'])):
+        if p and p['k']=='head' and b['k']=='head' and (p['t'].endswith((',','&','—')) or re.match(r'\d',b['t'])):
             p['t']+=' '+b['t'];continue
         if p and p['k']=='rub' and b['k']=='head' and '—' in p['t'] and re.match(r'\d',b['t']):
             p['k']='head';p['t']+=' '+b['t'];continue
         if p and p['k']=='rub' and b['k']=='rub' and not re.search(r'[.:;!?]$',p['t']):
             p['t']+=' '+b['t'];continue
+        if b['k']=='rub' and b['t'].startswith('Repetir Ant'):
+            out.append({'k':'rub','t':'Repetir la antífona.'});continue
         if p and p['k']=='alt' and b['k']=='alt':
             p['t']=(p['t']+' '+b['t']).replace('* ,','*,').replace('* :','*:');continue
         if b['k']=='l' and all(not e.get('g') for e in b['c']):
