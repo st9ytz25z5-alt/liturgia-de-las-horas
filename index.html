@@ -273,7 +273,7 @@ function renderHour(h,cyc,opt,ctx){
   if(b.k=='rub'&&/^Repetir/.test(b.t))year=null;
   if(b.k=='rub'&&ctx.wk&&/^(Salmodia|Ant\.|Preces|Oratio|Psalmodia):\s*Hebd/.test(b.t))continue;
   if(b.k=='rub'&&/^((III|IV)·(F\d|Sab)\s*▶\s*)+/.test(b.t))continue;
-  const hidden=(year&&cyc!='*'&&year!=cyc)||(o&&opt!='*'&&o!=opt)||hideOpt||hidePs;
+  const hidden=(b.hm&&opt!='*'&&b.hm!=opt)||(year&&cyc!='*'&&year!=cyc)||(o&&opt!='*'&&o!=opt)||hideOpt||hidePs;
   if(hidden)continue;
   switch(b.k){
    case 'head':out+=`<h2>${esc(b.t)}</h2>`;break;
@@ -308,6 +308,22 @@ async function conSalterio(H,wk,dow){
    if(i>=0)ins=[{k:'rub',t:`Salmodia de la feria (salterio, semana ${ROM[wk||1]}).`},...h.b.slice(i+1,j>0?j:undefined)]}
  }catch(e){}
  return Object.assign({},H,{b:H.b.flatMap(b=>b.k=='ps'?ins:[b])});
+}
+/* salmodia complementaria (data/psal-compl.json): series I, II y III para Tercia, Sexta y Nona.
+ Si la Hora intermedia remite a ella y no trae salmos, es su salmodia; si los trae, sirve para las otras Horas. */
+const TXT=b=>b.t||(b.c||[]).map(e=>e.o).join(' ');
+async function conComplementaria(H){
+ if(H.name!='AD HORAM MEDIAM')return H;
+ const i=H.b.findIndex(b=>/complementari/i.test(TXT(b)));
+ if(i<0)return H;
+ let C;try{C=await load('psal-compl')}catch(e){return H}
+ const SER=[['t','AD TERTIAM','Serie I · Tercia'],['s','AD SEXTAM','Serie II · Sexta'],['n','AD NONAM','Serie III · Nona']];
+ const series=SER.flatMap(([k,n,es])=>{const h=C.hours.find(x=>x.name==n);return h?[{k:'sub',t:es,hm:k},...h.b.map(b=>Object.assign({},b,{hm:k}))]:[]});
+ const tiene=H.b.some(b=>b.k=='head'&&/^(psalmus|canticum)/i.test(b.t||''));
+ if(!tiene)return Object.assign({},H,{b:[...H.b.slice(0,i+1),...series,...H.b.slice(i+1)]});
+ let L=-1;H.b.forEach((b,k)=>{if(b.k=='head'&&/^(psalmus|canticum)/i.test(b.t||''))L=k});
+ let j=H.b.findIndex((b,k)=>k>L&&b.k=='head'&&/^(ad (tertiam|sextam|nonam)|lectio|versus|oratio)/i.test(b.t||''));if(j<0)j=H.b.length;
+ return Object.assign({},H,{b:[...H.b.slice(0,j),{k:'head',t:'Psalmodia complementaris'},{k:'rub',t:'Para las otras Horas, si se reza más de una: se dice con la antífona de la Hora.'},...series,...H.b.slice(j)]});
 }
 async function load(key){if(!cache[key]){const r=await fetch(PD[key]?PD[key].f:`data/${key}.json`);if(!r.ok)throw new Error(r.status);cache[key]=await r.json()}return cache[key]}
 
@@ -361,7 +377,7 @@ async function render(){
  let H,ctx={wk:of.wk,dd:cur.getMonth()==11?cur.getDate():0};
  try{
   if(T.santo)H=T.santo.h;
-  else{const dd=await load(T.key);H=(T.next?dd.hours.filter(h=>h.name==T.name).pop():dd.hours.find(h=>h.name==T.name))||dd.hours[0];if(T.of)ctx={wk:T.of.wk,dd:add(cur,1).getDate()};H=await conSalterio(H,T.of?T.of.wk:of.wk,T.of?add(cur,1).getDay():cur.getDay())}
+  else{const dd=await load(T.key);H=(T.next?dd.hours.filter(h=>h.name==T.name).pop():dd.hours.find(h=>h.name==T.name))||dd.hours[0];if(T.of)ctx={wk:T.of.wk,dd:add(cur,1).getDate()};H=await conComplementaria(await conSalterio(H,T.of?T.of.wk:of.wk,T.of?add(cur,1).getDay():cur.getDay()))}
  }catch(e){$('hora').innerHTML='<div class="empty"><p>No se pudo cargar este texto.</p></div>';return}
  const media=H.name=='AD HORAM MEDIAM';
  if(media&&!opt)opt=defaultOpt();

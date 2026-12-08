@@ -2,6 +2,8 @@
 Pascua) y las solemnidades del Señor movibles. (página del visor, y inicial, página final, y final):
 la y es la del título del día menos 3 puntos, sacada de los rótulos de 12,6 pt (14,9 pt en el Propio de solemnidades)."""
 UNITS={
+ # --- Salmodia complementaria de la Hora intermedia (series I-III: Tercia, Sexta, Nona) ---
+ 'psal-compl':(1452,379,1467,19),
  # --- Tiempo de Navidad (25 dic.-Bautismo) ---
  'navidad':(1467,19,1533,61),'nav-0101':(1533,61,1597,19),'epifania':(1597,19,1659,438),
  'nav-1226':(3477,28,3518,28),'nav-1227':(3518,28,3561,28),'nav-1228':(3561,28,3603,24),
