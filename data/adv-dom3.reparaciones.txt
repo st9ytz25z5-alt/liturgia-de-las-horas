@@ -1,0 +1,18 @@
+AD I VESPERAS v: אֲמָתֶ֑ך → אֲמָתֶ֑ךָ
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v1: לָ֫בֵ֥ש → לָ֫בֵ֥שׁ
+AD LAUDES MATUTINAS v: קְרֹב֗ו → קְרֹב֗וֹ
+AD HORAM MEDIAM v27: לָ֥נו → לָ֥נוּ
+AD II VESPERAS v: אֹ֝יְבֶ֗יך → אֹ֝יְבֶ֗יךָ
+AD II VESPERAS v3: חֵ֫ילֶ֥ך → חֵ֫ילֶ֥ךָ
+AD II VESPERAS v: קֹ֖דֶש → קֹ֖דֶשׁ
+AD II VESPERAS v: לְ֝ך → לְ֝ךָ
+AD II VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
+AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
+AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+Nota: en el PDF la Conclusión de las I Vísperas (pág. 15) aparece maquetada dentro del Salmo 95 del Invitatorio; se ha devuelto al final de las I Vísperas.
+Nota: las Conclusiones de la Hora intermedia (pág. 35) y de Laudes (pág. 47) también están maquetadas fuera de su hora; se han devuelto al final de cada una.
