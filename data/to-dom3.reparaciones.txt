@@ -13,3 +13,8 @@ AD II VESPERAS v: קָד֖וֹשׁ וְנוֹרָ֣א שְׁמֽוֹ׃ ← «su 
 
 == Revisión del latín y del griego (a mano) ==
 AD LAUDES MATUTINAS: retes → rete (Mt 4,18: «mittentes rete in mare»)
+
+# Enlaces del PDF que salían como texto
+AD I VESPERAS: el enlace «Ant. ut supra» sustituido por la antífona repetida
+AD LAUDES MATUTINAS: el enlace «Ant. ut supra» sustituido por la antífona repetida
+AD II VESPERAS: el enlace «Ant. ut supra» sustituido por la antífona repetida

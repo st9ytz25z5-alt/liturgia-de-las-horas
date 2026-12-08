@@ -76,3 +76,6 @@ AD LAUDES MATUTINAS: וְיֶ֣תֶר אֶחָ֔יו יְשׁוּב֖וּן עַ
 
 == Glosa del título devuelta a su sitio ==
 AD II VESPERAS: DE DEO SALVATÓRE ← «Dios salvador»
+
+# Enlaces del PDF que salían como texto
+AD HORAM MEDIAM: enlace a la salmodia complementaria sustituido por los salmos 119-127 (120-128)

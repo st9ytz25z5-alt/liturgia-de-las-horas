@@ -73,3 +73,6 @@ sagrado-corazon p2137 Ps.111.10: PDF «ט֖וֹב» → WLC «ט֭וֹב» (1 le
 AD LAUDES MATUTINAS v4: כִּי־ט֣וֹב חַ֭סְדְּךָ מֵֽחַיִּ֗ים ← «porque | tu amor fiel es mejor que la vida» (como en otros días)
 AD II VESPERAS v: עַל־דִּ֝בְרָתִ֗י מַלְכִּי־צֶֽדֶק׃ ← «según el orden de Melquisedec» (como en otros días)
 
+
+# Enlaces del PDF que salían como texto
+AD HORAM MEDIAM: enlace a la salmodia complementaria sustituido por los salmos 119-127 (120-128)

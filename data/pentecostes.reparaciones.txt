@@ -92,3 +92,6 @@ AD II VESPERAS v: עַל־דִּ֝בְרָתִ֗י מַלְכִּי־צֶֽדֶ�
 
 # Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
 AD I VESPERAS — Ps.147.5: añadida al final de la línea la palabra que faltaba «כֹּ֑חַ»
+
+# Enlaces del PDF que salían como texto
+AD HORAM MEDIAM: añadida la salmodia complementaria (salmos 119-127 / 120-128)
