@@ -54,3 +54,6 @@ AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
 AD LAUDES MATUTINAS v: הוֹד֔ו → הוֹד֔וֹ (acento)
 AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
 AD LAUDES MATUTINAS v: וּמֹֽשְׁלוֹ → וּמֹֽשְׁלוֹ֙ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃

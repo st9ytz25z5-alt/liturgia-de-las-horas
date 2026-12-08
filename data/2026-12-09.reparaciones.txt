@@ -45,3 +45,6 @@ AD HORAM MEDIAM v9: מֶסֶךְ → מֶסֶךְ֮ (acento)
 AD HORAM MEDIAM v: וְזִמְרָת → וְזִמְרָת֙ (acento)
 AD HORAM MEDIAM v: עִירְךָ → עִירְךָ֖ (acento)
 AD VESPERAS v: הָיִ֑ית → הָיִ֑יתָ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: רַ כּ֖ וּדְבָרָ֥יו מִשֶּׁ֗מֶן → רַכּ֖וּ דְבָרָ֥יו מִשֶּׁ֗מֶן
