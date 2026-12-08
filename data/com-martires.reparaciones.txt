@@ -1,0 +1,3 @@
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD LAUDES MATUTINAS: confessí → conféssi
