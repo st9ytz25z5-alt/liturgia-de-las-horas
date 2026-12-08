@@ -1,0 +1,47 @@
+## adv-f4
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v5: מִשְׁכָּ֫ב֥ו → מִשְׁכָּ֫ב֥וֹ
+AD LAUDES MATUTINAS v: אֱ֝מֽוּנָתְך → אֱ֝מֽוּנָתְךָ
+AD LAUDES MATUTINAS v: כְּ֝נָפֶ֗יך → כְּ֝נָפֶ֗יךָ
+AD LAUDES MATUTINAS v: עֲדָנֶ֣יך → עֲדָנֶ֣יךָ
+AD LAUDES MATUTINAS v: בְּ֝אוֹרְך → בְּ֝אוֹרְךָ
+AD LAUDES MATUTINAS v: וְ֝צִדְקָֽתְך → וְ֝צִדְקָֽתְךָ
+AD LAUDES MATUTINAS v: דֹּ֝ח֗ו → דֹּ֝ח֗וּ
+AD LAUDES MATUTINAS v: לְמַלְכֵּ֣נו → לְמַלְכֵּ֣נוּ
+AD LAUDES MATUTINAS v: לְמַלְכּ֔ו → לְמַלְכּ֔וֹ
+AD LAUDES MATUTINAS v: יְ֝מִינ֗ו → יְ֝מִינ֗וֹ
+AD LAUDES MATUTINAS v: שְׁמ֖ו → שְׁמ֖וֹ
+AD LAUDES MATUTINAS v15: לְדַעְתּ֛ו → לְדַעְתּ֛וֹ
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v14: עֵדְוֹתֶ֥יךָ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: כְּ֝נָפֶ֗יך → כְּ֝נָפֶ֗יךָ
+AD HORAM MEDIAM v: בְּ֝נֶ֗פֶש → בְּ֝נֶ֗פֶשׁ
+AD HORAM MEDIAM v: יָ֝שִׁ֗יתו → יָ֝שִׁ֗יתוּ
+AD HORAM MEDIAM v: מֵ֝רְחֹבָ֗ה → מֵ֝רְחֹבָ֗הּ
+AD HORAM MEDIAM v: לָ֑מו → לָ֑מוֹ
+AD HORAM MEDIAM v: רַ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: כּ֖ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: וְיִכָּלְמ֑ו → וְיִכָּלְמ֑וּ
+AD HORAM MEDIAM v: עַמּוּדֶ֣יה → עַמּוּדֶ֣יהָ
+AD HORAM MEDIAM v9: מֶסֶך → מֶסֶךְ
+AD HORAM MEDIAM v: יִשְׁתּ֑ו → יִשְׁתּ֑וּ
+AD HORAM MEDIAM v: לְבַדּ֖ו → לְבַדּ֖וֹ
+AD HORAM MEDIAM v: עִירְך → עִירְךָ
+AD VESPERAS v: אׇהֳל֑ו → אׇהֳל֑וֹ
+AD VESPERAS v: בְ֭אׇהֳלו → בְ֭אׇהֳלוֹ
+AD VESPERAS v: יְבָרֵ֑כו → יְבָרֵ֑כוּ
+AD VESPERAS v: לָּ֣נו → לָּ֣נוּ
+AD VESPERAS v: אִתָּ֣נו → אִתָּ֣נוּ
+AD VESPERAS v: יֵבֹ֑שׁו → יֵבֹ֑שׁוּ
+AD LAUDES MATUTINAS v: אֱ֝מֽוּנָתְךָ → אֱ֝מֽוּנָתְךָ֗ (acento)
+AD LAUDES MATUTINAS v: בְּ֝אוֹרְךָ → בְּ֝אוֹרְךָ֗ (acento)
+AD LAUDES MATUTINAS v: וְ֝צִדְקָֽתְךָ → וְ֝צִדְקָֽתְךָ֗ (acento)
+AD LAUDES MATUTINAS v: הָרָה → הָרָה֙ (acento)
+AD HORAM MEDIAM v9: מֶסֶךְ → מֶסֶךְ֮ (acento)
+AD HORAM MEDIAM v: וְזִמְרָת → וְזִמְרָת֙ (acento)
+AD HORAM MEDIAM v: עִירְךָ → עִירְךָ֖ (acento)
+AD VESPERAS v: הָיִ֑ית → הָיִ֑יתָ (acento)

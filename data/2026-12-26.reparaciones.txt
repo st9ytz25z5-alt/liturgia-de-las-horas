@@ -1,0 +1,43 @@
+## stephan
+AD VESPERAS v: אֹ֝יְבֶ֗יך → אֹ֝יְבֶ֗יךָ
+AD VESPERAS v3: חֵ֫ילֶ֥ך → חֵ֫ילֶ֥ךָ
+AD VESPERAS v: קֹ֖דֶש → קֹ֖דֶשׁ
+AD VESPERAS v: לְ֝ך → לְ֝ךָ
+AD VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
+AD VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
+AD VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+# Hebreo FreeSerif reconstruido con el WLC
+stephan p3478 Ps.95.1: PDF «לְ֭כ» → WLC «לְ֭כוּ» (1 letra(s) ausentes en el PDF)
+stephan p3479 Ps.95.4: PDF «בְּ֭יָד» → WLC «בְּ֭יָדוֹ» (1 letra(s) ausentes en el PDF)
+stephan p3479 Ps.95.5: PDF «עָשָׂ֑הּ» → WLC «עָשָׂ֑הוּ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+stephan p3479 Ps.95.7: PDF «אֱלֹהֵ֗ינּ» → WLC «אֱלֹהֵ֗ינוּ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+stephan p3479 Ps.95.7: PDF «וַאֲנַ֤חְנ» → WLC «וַאֲנַ֤חְנוּ» (1 letra(s) ausentes en el PDF)
+stephan p3479 Ps.95.7: PDF «עַּ֣ם» → WLC «עַ֣ם» (1 letra(s) con marcas distintas)
+stephan p3479 Ps.95.7: PDF «מַ֭רְעִיתוְֹ» → WLC «מַ֭רְעִיתוֹ» (1 letra(s) con marcas distintas)
+stephan p3479 Ps.95.7: PDF «צֹ֣אן» → WLC «וְצֹ֣אן» (1 letra(s) ausentes en el PDF)
+stephan p3479 Ps.95.7: PDF «יָד֑» → WLC «יָד֑וֹ» (1 letra(s) ausentes en el PDF)
+stephan p3479 Ps.95.10: PDF «יָדְּ» → WLC «יָדְע֥וּ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+stephan p3479 Ps.95.10: PDF «דְכָֽי» → WLC «דְרָכָֽי» (1 letra(s) ausentes en el PDF)
+stephan p3483 Ps.63.2: PDF «אֲֽשַׁחֲ֫» → WLC «אֲֽשַׁחֲ֫רֶ֥ךָּ» (2 letra(s) ausentes en el PDF)
+stephan p3483 Ps.63.2: PDF «כָּ» → WLC «כָּמַ֣הּ» (2 letra(s) ausentes en el PDF)
+stephan p3483 Ps.63.2: PDF «לְךָ» → WLC «לְךָ֣» (1 letra(s) con marcas distintas)
+stephan p3483 Ps.63.3: PDF «בַּקֹּ֣» → WLC «בַּקֹּ֣דֶשׁ» (2 letra(s) ausentes en el PDF)
+stephan p3483 Ps.63.3: PDF «חֲזִיתִ֑יָ» → WLC «חֲזִיתִ֑יךָ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+stephan p3483 Ps.63.3: PDF «עֻ֝זְּךָ» → WLC «עֻ֝זְּךָ֗» (1 letra(s) con marcas distintas)
+stephan p3483 Ps.63.5: PDF «אֲבָרֶכְךָ» → WLC «אֲבָרֶכְךָ֣» (1 letra(s) con marcas distintas)
+stephan p3483 Ps.63.5: PDF «בְּ֝שִׁ» → WLC «בְּ֝שִׁמְךָ» (2 letra(s) ausentes en el PDF)
+stephan p3484 Ps.63.7: PDF «זְכַרְתִּ֥י» → WLC «זְכַרְתִּ֥יךָ» (1 letra(s) ausentes en el PDF)
+stephan p3484 Ps.63.8: PDF «הָיִ֣י» → WLC «הָיִ֣יתָ» (1 letra(s) ausentes en el PDF)
+stephan p3484 Ps.63.8: PDF «כְּנָפֶ֣י» → WLC «כְּנָפֶ֣יךָ» (1 letra(s) ausentes en el PDF)
+stephan p3484 Ps.63.9: PDF «אַחֲרֶ֑יָ» → WLC «אַחֲרֶ֑יךָ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+stephan p3492 Ps.149.1: PDF «שִׁ֣יר» → WLC «שִׁ֣ירוּ» (1 letra(s) ausentes en el PDF)
+stephan p3492 Ps.149.1: PDF «חָׁ» → WLC «חָדָ֑שׁ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+stephan p3492 Ps.149.1: PDF «תְּ֝הִלָּ» → WLC «תְּ֝הִלָּת֗וֹ» (2 letra(s) ausentes en el PDF)
+stephan p3492 Ps.149.2: PDF «יִשְׂאֵ֣ל» → WLC «יִשְׂרָאֵ֣ל» (1 letra(s) ausentes en el PDF)
+stephan p3492 Ps.149.2: PDF «יָגִ֥יל» → WLC «יָגִ֥ילוּ» (1 letra(s) ausentes en el PDF)
+stephan p3492 Ps.149.3: PDF «יְהַֽלְ» → WLC «יְהַֽלְל֣וּ» (2 letra(s) ausentes en el PDF)
+stephan p3492 Ps.149.3: PDF «שְׁ» → WLC «שְׁמ֣וֹ» (2 letra(s) ausentes en el PDF)
+stephan p3492 Ps.149.4: PDF «בְּעַֹ» → WLC «בְּעַמּ֑וֹ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+stephan p3492 Ps.149.5: PDF «יַעְלְ» → WLC «יַעְלְז֣וּ» (2 letra(s) ausentes en el PDF)
+stephan p3492 Ps.149.5: PDF «יְ֝רַנְּנ֗» → WLC «יְ֝רַנְּנ֗וּ» (1 letra(s) ausentes en el PDF)
+stephan p3493 Ps.149.7: PDF «תּֽ֝וֹת» → WLC «תּֽ֝וֹכֵחֹ֗ת» (2 letra(s) ausentes en el PDF)
