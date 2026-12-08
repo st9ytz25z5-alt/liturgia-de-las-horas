@@ -51,3 +51,6 @@ AD LAUDES MATUTINAS v: שָׁרָשֶׁ֗יהָ → שָׁ֝רָשֶׁ֗יהָ (
 AD LAUDES MATUTINAS v: אַפְּךָ → אַפְּךָ֖ (Isa.12.1)
 AD HORAM MEDIAM v3: שׁוֹרְרַ֣י → שׁ֭וֹרְרַי (Ps.56.3)
 AD VESPERAS v: שָׁ֗לוֹם → שָׁ֝ל֗וֹם (Ps.72.7)
+
+== Ortografía igualada al WLC (a mano) ==
+AD LAUDES MATUTINAS v14: מִיָּ֑עַר → ayin suspendida, como en el códice (Ps.80.14)

@@ -39,3 +39,7 @@ AD VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → מִצְוֺתֶֽיךָ (Ps.119.19)
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.21)

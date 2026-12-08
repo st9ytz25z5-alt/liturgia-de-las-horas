@@ -81,3 +81,6 @@ AD HORAM MEDIAM v119: הִשְׁבַּ֣תָּ → הִשְׁבַּ֥תָּ (Ps.
 AD HORAM MEDIAM v: זְרוֹעֲךָ → זְרוֹעֲךָ֑ (Ps.79.11)
 AD HORAM MEDIAM v: שָׁרָשֶׁ֗יהָ → שָׁ֝רָשֶׁ֗יהָ (Ps.80.10)
 AD VESPERAS v: בִטְנְךָ → בִטְנְךָ֑ (Ps.132.11)
+
+== Ortografía igualada al WLC (a mano) ==
+AD HORAM MEDIAM v14: מִיָּ֑עַר → ayin suspendida, como en el códice (Ps.80.14)

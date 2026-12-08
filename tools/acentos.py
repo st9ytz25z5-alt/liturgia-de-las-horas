@@ -71,7 +71,7 @@ def to_wlc(pdf, ref):
     return u.normalize('NFC', ''.join(out))
 
 
-def run(p, corrige):
+def run(p, corrige, exacto=False):
     d = json.load(open(p)); rows = []; changed = 0
     for H in d['hours']:
         L = [b for b in H['b'] if b.get('he')]
@@ -83,22 +83,24 @@ def run(p, corrige):
                     if not m: rows.append((H['name'], b.get('n', ''), w, '?', '?', 'sin-localizar')); continue
                     ref, vref = m
                     k = classify(w, ref)
+                    if k == 'ortografia' and exacto and re.search('[\u05B0-\u05BB\u05C7]', ref):   # no la ketiv sin vocales
+                        k = 'exacto'
                     rows.append((H['name'], b.get('n', ''), w, ref, vref, k))
-                    if corrige and k in ('acento', 'mappiq'):
+                    if corrige and k in ('acento', 'mappiq', 'exacto'):
                         # el WLC sin qamats qatan: conserva el del PDF si lo hay
-                        new = ref.replace('ָ', 'ׇ') if 'ׇ' in w and 'ׇ' not in ref and ref.count('ָ') == 1 else ref
+                        new = to_wlc(w, ref) if k == 'exacto' else ref.replace('ָ', 'ׇ') if 'ׇ' in w and 'ׇ' not in ref and ref.count('ָ') == 1 else ref
                         e['o'] = re.sub(r'(?<!' + HEBW + r')' + re.escape(w) + r'(?!' + HEBW + r')', new, e['o'], count=1)
                         e.setdefault('fix', []).append(w); changed += 1
     if changed:
         json.dump(d, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
         with open(p.replace('.json', '.reparaciones.txt'), 'a') as f:
-            f.write('\n== Acentos restaurados según el WLC (tools/acentos.py) ==\n' +
-                    '\n'.join(f'{h} v{n}: {w} → {r} ({v})' for h, n, w, r, v, k in rows if k in ('acento', 'mappiq')) + '\n')
+            f.write(('\n== Ortografía igualada al WLC (tools/acentos.py --exacto) ==\n' if exacto else '\n== Acentos restaurados según el WLC (tools/acentos.py) ==\n') +
+                    '\n'.join(f'{h} v{n}: {w} → {r} ({v})' for h, n, w, r, v, k in rows if k in ('acento', 'mappiq', 'exacto')) + '\n')
     return rows
 
 
 if __name__ == '__main__':
-    corrige = '--corrige' in sys.argv
-    for p in [a for a in sys.argv[1:] if a != '--corrige']:
-        for h, n, w, r, v, k in run(p, corrige):
+    corrige = '--corrige' in sys.argv; exacto = '--exacto' in sys.argv   # --exacto: también dagesh, holam de vav, puntos extraordinarios
+    for p in [a for a in sys.argv[1:] if not a.startswith('--')]:
+        for h, n, w, r, v, k in run(p, corrige, exacto):
             print(f'{os.path.basename(p)}\t{k}\t{v}\t{h} v{n}\tPDF {w}\tWLC {r}')

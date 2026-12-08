@@ -40,3 +40,7 @@ AD VESPERAS v8: בִּרְצוֹנְך → בִּרְצוֹנְךָ
 AD VESPERAS v: פָנֶ֗יך → פָנֶ֗יךָ
 AD LAUDES MATUTINAS v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (acento)
 AD VESPERAS v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → מִצְוֺתֶֽיךָ (Ps.119.19)
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.21)

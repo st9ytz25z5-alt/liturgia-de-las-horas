@@ -51,3 +51,7 @@ AD HORAM MEDIAM v: יִקְרְא֖ו → יִקְרְא֖וֹ (acento)
 AD VESPERAS v: יְ֝שַׂגֶּבְךָ → יְ֝שַׂגֶּבְךָ֗ (acento)
 AD VESPERAS v: וּ֝בִישׁ֥וּעָתְךָ → וּ֝בִישׁ֥וּעָתְךָ֗ (acento)
 Jer 23,5: מֶ֨לֶך → מֶ֨לֶךְ֙ (revisión a mano)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → מִצְוֺתֶֽיךָ (Ps.119.6)
+AD VESPERAS v14: בְעֻזֶּ֑ךָ → בְּעֻזֶּ֑ךָ (Ps.21.14)

@@ -79,3 +79,7 @@ AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → מִצְוֺתֶֽיךָ (Ps.119.19)
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.21)

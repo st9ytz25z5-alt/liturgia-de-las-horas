@@ -94,3 +94,7 @@ AD LAUDES MATUTINAS v4: וְנֹ֙גַהּ֙ → וְנֹ֨גַהּ֙ (Hab.3.4)
 AD LAUDES MATUTINAS v13: יָצָ֙אתָ֙ → יָצָ֨אתָ֙ (Hab.3.13)
 AD LAUDES MATUTINAS v: אָנ֙וּחַ֙ → אָנ֨וּחַ֙ (Hab.3.16)
 Hab 3,2: בְּרֹ֖ גֶזרַ חֵ֥ם → בְּרֹ֖גֶז רַחֵ֥ם (revisión a mano)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: מִּֽמִּתְקוֹמְמַ֥י → מִּמִתְקוֹמְמַ֥י (Ps.59.2)
+AD HORAM MEDIAM v4: עַזִּ֑ים → עַזִ֑ים (Ps.59.4)

@@ -45,3 +45,6 @@ AD VESPERAS v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)
 AD LAUDES MATUTINAS v: שָׁרָשֶׁ֗יהָ → שָׁ֝רָשֶׁ֗יהָ (Ps.80.10)
 AD LAUDES MATUTINAS v: אַפְּךָ → אַפְּךָ֖ (Isa.12.1)
 AD VESPERAS v: שָׁ֗לוֹם → שָׁ֝ל֗וֹם (Ps.72.7)
+
+== Ortografía igualada al WLC (a mano) ==
+AD LAUDES MATUTINAS v14: מִיָּ֑עַר → ayin suspendida, como en el códice (Ps.80.14)

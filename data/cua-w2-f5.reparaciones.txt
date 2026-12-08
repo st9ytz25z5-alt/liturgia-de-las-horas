@@ -83,3 +83,6 @@ AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
+
+== Ortografía igualada al WLC (a mano) ==
+AD LAUDES MATUTINAS v14: מִיָּ֑עַר → ayin suspendida, como en el códice (Ps.80.14)

@@ -56,3 +56,8 @@ AD LAUDES MATUTINAS v: פָנַי → פָנַי֙ (acento)
 AD HORAM MEDIAM v9: מֶסֶךְ → מֶסֶךְ֮ (acento)
 AD HORAM MEDIAM v31: פִּשְׁעֵיכֶם → פִּשְׁעֵיכֶם֙ (acento)
 AD VESPERAS v: הָיִ֑ית → הָיִ֑יתָ (acento)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.10)
+AD HORAM MEDIAM v14: עֵדְוֹתֶ֥יךָ → עֵדְוֺתֶ֥יךָ (Ps.119.14)
+AD VESPERAS v13: ל֗וּלֵא → לׅׄוּלֵׅׄ֗אׅׄ (Ps.27.13)

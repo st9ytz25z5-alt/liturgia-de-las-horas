@@ -36,3 +36,6 @@ AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v13: ל֗וּלֵא → לׅׄוּלֵׅׄ֗אׅׄ (Ps.27.13)

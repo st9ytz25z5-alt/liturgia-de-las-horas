@@ -62,3 +62,8 @@ AD LAUDES MATUTINAS v9: אֱלֹהִ֑יםָֽה ה֣וּא → ה֣וּא הָ�
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v: וַֽיִּפְדְּךָ → וַֽיִּפְדְּךָ֙ (Deut.7.8)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.10)
+AD HORAM MEDIAM v14: עֵדְוֹתֶ֥יךָ → עֵדְוֺתֶ֥יךָ (Ps.119.14)
+AD VESPERAS v13: ל֗וּלֵא → לׅׄוּלֵׅׄ֗אׅׄ (Ps.27.13)
