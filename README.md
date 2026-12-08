@@ -34,7 +34,7 @@ Si el día trae salmos abreviados, añadir los pasajes a `tools/completar.py` y 
 Luego registrar `<id>` en `DOCS` dentro de `index.html` (las fiestas de fecha fija llevan `fija:[mes0,día]`) y añadir el archivo a `sw.js`, subiendo la versión de la caché.
 
 ## Calendario
-`index.html` decide el texto de cada día: primero un archivo por fecha (`data/dias.js`), luego las solemnidades fijas, los domingos de Adviento y, en el Tiempo ordinario, el día del salterio que toca. El sábado y la víspera de una solemnidad ofrece las I Vísperas del día siguiente, y siempre añade las Completas (tras I Vísperas, las del domingo I; en domingo y solemnidad, las del domingo II). Las memorias y fiestas del santoral salen en una pestaña aparte.
+`index.html` decide el texto de cada día: primero un archivo por fecha (`data/dias.js`), luego las solemnidades fijas, el Adviento (domingos, ferias y 17-24 de diciembre) y, en el Tiempo ordinario, el día del salterio que toca. El sábado y la víspera de una solemnidad ofrece las I Vísperas del día siguiente, y siempre añade las Completas (tras I Vísperas, las del domingo I; en domingo y solemnidad, las del domingo II). Las memorias y fiestas del santoral salen en una pestaña aparte.
 
 ## Diciembre de 2026
 ```
@@ -45,6 +45,18 @@ salmodia de feria en el 17-23, memorias como hora `MEMORIA`, y al final las I V�
 siguiente cuando tocan) y `data/dias.js` (`const DIAS={'2026-12-01':{f,es,c}}`), y los añade a `sw.js`.
 El 8 es `data/inmaculada.json`. Los tramos de páginas de cada día están en `UNITS`.
 
+## Ferias de Adviento (cualquier año)
+```
+python3 tools/build_adviento.py "Liturgia Horarum (...) December MMXXVI.pdf" [carpeta-caché] [clave …]
+```
+Genera `adv-w{1-3}-{f2…sab}` (ferias hasta el 16 de diciembre; el sábado de la III semana cae siempre después),
+`adv-d17` … `adv-d24` (propio de cada fecha), `adv-ps1723` (salmodia de Laudes y Vísperas del 17 al 23, semanas III y IV,
+horas `III|f5|LAUDES`…), `adv-dom4` (de los archivos de 2026) y `data/adviento.js`. En `adv-dNN` la salmodia es un hueco
+que la app llena según el año: `{"k":"ps","adv":"LAUDES"}` con `adv-ps1723`, y en la Hora intermedia `{"k":"ps","propria":1}`
+con los salmos del salterio de la feria sin sus antífonas (el propio da la de cada Hora). Las Laudes del 24 vienen completas
+en el PDF. Tras extraer, cada hora se alinea con la misma hora ya revisada (el día de 2026 o, si no lo hay, el salterio) y toma
+su hebreo y los versos añadidos; luego pasan `completar`, `rehaz`, `acentos --exacto`, `huecos`, `glosas` y `latin_acentos`.
+`index.html` usa estas claves en cualquier año; en 2026 siguen mandando los archivos por fecha (`data/dias.js`).
 
 ## Santoral (cualquier año)
 ```
@@ -54,7 +66,8 @@ Genera, con los tramos de `tools/units_santoral.py`, las solemnidades de fecha f
 (`juan-bautista` 24 jun., `pedro-pablo` 29 jun., `carmen` 16 jul., `asuncion` 15 ago., `todos-santos` 1 nov.) y los
 ocho comunes (`com-dedicacion`, `com-maria`, `com-apostoles`, `com-martires`, `com-pastores`, `com-doctores`,
 `com-virgenes`, `com-santos`: Invitatorio, Laudes y Vísperas). Añade las claves a `data/tiempos.js` sin tocar las demás
-y les pasa `rehaz`, `huecos`, `acentos`, `glosas`, `latin_acentos` y `glosas_faltan`.
+y les pasa `rehaz`, `huecos`, `acentos`, `glosas`, `latin_acentos` y `glosas_faltan`; como el resto, Padre nuestro y
+cánticos evangélicos quedan solo en griego.
 
 `index.html`: `solemne()` pone las solemnidades (calendario de España: `CHILE=false`; con `true`, el Carmen es solemnidad y salen las memorias propias de Chile);
 la pestaña Memoria/Fiesta arma Invitatorio, Laudes y Vísperas sobre la hora del día: salmodia de la feria (en las fiestas,
@@ -67,8 +80,8 @@ Iglesia (lunes después de Pentecostés) e Inmaculado Corazón de María (sábad
 feria, como indica el breviario) y el responsorio breve de los comunes.
 
 ## Glosas que faltaban
-`python3 tools/glosas_faltan.py [--corrige] data/*.json`: Padre nuestro (griego y latín, con la traducción litúrgica
-española, que el PDF no glosa), glosas que quedaron en una línea aparte («allelúia.» / «aleluya»), glosas corridas una
+`python3 tools/glosas_faltan.py [--corrige] data/*.json`: Padre nuestro en la forma antigua griego+latín (si queda alguno,
+con la traducción litúrgica española; el texto actual es solo griego con interlineal), glosas que quedaron en una línea aparte («allelúia.» / «aleluya»), glosas corridas una
 posición y una lista de casos revisados a mano. Lo que queda sin glosa son rótulos («Ad Tertiam», «Vel Ant.»),
 citas y palabras cuya glosa va en la del grupo vecino.
 

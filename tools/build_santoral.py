@@ -46,6 +46,29 @@ def build(U):
         D[k]=T.doc(title,es,hs,[k])
     return D
 
+def griego_solo(files):
+    """Como el resto de data/ (desde el PR 7): Padre nuestro solo en griego con su interlineal (el de ps1-f2)
+    y cánticos evangélicos sin la línea latina."""
+    ps=json.load(open(os.path.join(ROOT,'data','ps1-f2.json')))
+    h=[h for h in ps['hours'] if h['name']=='AD LAUDES MATUTINAS'][0]['b']
+    i=[k for k,b in enumerate(h) if b['k']=='rub' and 'Pater noster' in b['t']][0];PN=h[i:i+11]
+    for fn in files:
+        d=json.load(open(fn))
+        for hh in d['hours']:
+            out=[];sec='';bs=hh['b'];x=0
+            while x<len(bs):
+                b=bs[x]
+                if b['k']=='head': sec=b['t'].upper()
+                if b['k']=='rub' and b['t'].startswith('Pater noster, qui es in cælis'): out+=json.loads(json.dumps(PN));x+=1;continue
+                if b['k']=='l' and b.get('c') and b['c'][0]['o'].strip()=='Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς·':
+                    y=x
+                    while y<len(bs) and y-x<20 and bs[y]['k']=='l' and len(bs[y]['c'])==1: y+=1
+                    out+=json.loads(json.dumps(PN[1:]));x=y;continue
+                if b['k']=='alt' and (sec.startswith('CANTICUM EVANGELICUM') or 'BENEDICTUS' in sec or 'MAGNIFICAT' in sec): x+=1;continue
+                out.append(b);x+=1
+            hh['b']=out
+        json.dump(d,open(fn,'w'),ensure_ascii=False,separators=(',',':'))
+
 def post(files):
     """Los mismos arreglos que llevan los demás archivos de data/."""
     py=sys.executable;t=lambda n:os.path.join(HERE,n)
@@ -56,6 +79,7 @@ def post(files):
     subprocess.run([py,t('glosas.py'),'--corrige']+files,check=True)
     subprocess.run([py,t('latin_acentos.py'),'--corrige']+files,check=True)
     subprocess.run([py,t('glosas_faltan.py'),'--corrige']+files,check=True)
+    griego_solo(files)
 
 if __name__=='__main__':
     pdf=sys.argv[1];cache=sys.argv[2] if len(sys.argv)>2 else os.path.join(tempfile.gettempdir(),'santoral')

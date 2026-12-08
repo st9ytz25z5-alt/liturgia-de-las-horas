@@ -1,0 +1,10 @@
+## d22
+AD HORAM MEDIAM v: מַרְעִיש → מַרְעִישׁ
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ (acento)
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ (acento)
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ (acento)
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ (acento)
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ (acento)
+AD HORAM MEDIAM v: וְיָשָׁ֕בו → וְיָשָׁ֕בוּ (acento)
+AD HORAM MEDIAM v: מַרְעִישׁ → מַרְעִישׁ֙ (acento)
+AD HORAM MEDIAM v: בִּכְנָפֶ֑יה → בִּכְנָפֶ֑יהָ (acento)
