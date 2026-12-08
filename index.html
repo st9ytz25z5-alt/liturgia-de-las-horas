@@ -54,6 +54,8 @@ h2{color:var(--red);font-size:20px;font-weight:600;margin:30px 0 8px;text-align:
 .v{position:absolute;inset-inline-start:0;top:.35em;color:var(--red);font-size:12px;font-style:normal}
 .m{color:var(--red)}
 .ast{color:var(--red);margin-inline-start:.15em}
+.il.add,.w.add{background:light-dark(#ece2cf,#2a221b);border-radius:6px}
+.nota{font-size:14px;color:var(--mut);font-style:italic;margin:10px 0}.nota b{background:light-dark(#ece2cf,#2a221b);border-radius:4px;padding:0 6px;font-weight:normal}
 .il[lang=he]{direction:rtl;padding-inline-start:1.8em;column-gap:.7em}
 [lang=he] .wo{font-family:"Noto Serif Hebrew","SBL Hebrew","Ezra SIL",serif;font-size:1.3em;line-height:1.55}
 [lang=la],.lat{font-feature-settings:"locl" 0}
@@ -139,17 +141,20 @@ function docFor(d){
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const langOf=t=>/[֐-׿]/.test(t)?'he':/[Ͱ-Ͽἀ-῿]/.test(t)?'grc':'la';
 function chunk(e){
+ const ADDT=' title="No está en el breviario: texto del Códice de Leningrado con glosa añadida"';
+ if(e.add)return chunk({...e,add:0}).replace('<span class="w','<span'+ADDT+' class="w add');
  const fix=e.fix?` fix" title="Reparada según el Códice de Leningrado (en el PDF: ${esc(e.fix.join(', '))})`:'';
  return `<span class="w${fix}"><span class="wo${e.m?' m':''}">${esc(e.o)}${e.a?'<span class="ast">*</span>':''}</span><span class="g" lang="es">${e.g?esc(e.g):'&nbsp;'}</span></span>`;
 }
 function line(b,showSingle){
  const lg=b.he?'he':langOf(b.c.map(e=>e.o).join(' '));
  const ind=b.i&&b.k!='epi'?` style="padding-inline-start:${1.6+b.i*.7}em"`:'';
- return `<div class="il${b.k=='epi'?' epi':''}" lang="${lg}"${ind}>${b.n?`<span class="v">${esc(b.n)}</span>`:''}${b.c.map(chunk).join('')}</div>`;
+ return `<div class="il${b.k=='epi'?' epi':''}${b.add?' add" title="No está en el breviario: texto del Códice de Leningrado con glosa añadida':''}" lang="${lg}"${ind}>${b.n?`<span class="v">${esc(b.n)}</span>`:''}${b.c.map(chunk).join('')}</div>`;
 }
 const optKey=t=>{const m=/(TERTI|SEXT|NON)/i.exec(t);return m?{TERTI:'t',SEXT:'s',NON:'n'}[m[1].toUpperCase()]:null};
 function renderHour(h,cyc,opt){
  let year=null,o=null,out='';
+ if(h.b.some(b=>b.add||(b.c&&b.c.some(e=>e.add))))out+='<p class="nota"><b>Sombreado</b>: versículos que el breviario omite, añadidos del Códice de Leningrado con glosa nueva.</p>';
  for(const b of h.b){
   if(b.k=='head'){year=null;const k=/^AD (TERTIAM|SEXTAM|NONAM)/.test(b.t)?optKey(b.t):null;if(k)o=k;else if(!/^(LECTIO|VERSUS)/.test(b.t))o=null}
   if(b.k=='year')year=b.t;
