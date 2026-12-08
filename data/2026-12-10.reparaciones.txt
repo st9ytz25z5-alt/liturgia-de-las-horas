@@ -1,0 +1,47 @@
+## adv-f5
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: בְתוֹכָ֣ה → בְתוֹכָ֣הּ
+AD LAUDES MATUTINAS v: אֲ֝זַמֶּרְך → אֲ֝זַמֶּרְךָ
+AD LAUDES MATUTINAS v: וְאִמְר֗ו → וְאִמְר֗וּ
+AD LAUDES MATUTINAS v: יִשְׂבָּ֖עו → יִשְׂבָּ֖עוּ
+AD LAUDES MATUTINAS v: אֱ֝לֹהֵ֗ינו → אֱ֝לֹהֵ֗ינוּ
+AD LAUDES MATUTINAS v: תְּ֝סַפְּר֗ו → תְּ֝סַפְּר֗וּ
+AD LAUDES MATUTINAS v: עָ֝שַׁ֗נְת → עָ֝שַׁ֗נְתָּ
+AD LAUDES MATUTINAS v: שָׁרָשֶׁ֗יה → שָׁרָשֶׁ֗יהָ
+AD LAUDES MATUTINAS v14: מִיָּ֑עַר → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: אַפְּך → אַפְּךָ
+AD LAUDES MATUTINAS v: כּ֑וּש → כּ֑וּשׁ
+AD LAUDES MATUTINAS v: אִתּ֔ו → אִתּ֔וֹ
+AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: מִשְׁפָּטֶ֥יך → מִשְׁפָּטֶ֥יךָ
+AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: אֵ֝ב֗וֹש → אֵ֝ב֗וֹשׁ
+AD HORAM MEDIAM v: יִשְׁמֹ֑רו → יִשְׁמֹ֑רוּ
+AD HORAM MEDIAM v: בְתוֹכָ֣ה → בְתוֹכָ֣הּ
+AD HORAM MEDIAM v: אֲ֝זַמֶּרְך → אֲ֝זַמֶּרְךָ
+AD HORAM MEDIAM v1: בְּֽנַחֲלָתֶ֗ך → בְּֽנַחֲלָתֶ֗ךָ
+AD HORAM MEDIAM v: ם → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: ִַ֣לָׁשָׂ֖מוּ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: יְרוּש → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: חַ֝טֹּאתֵ֗ינו → חַ֝טֹּאתֵ֗ינוּ
+AD HORAM MEDIAM v: לְעֵינֵ֑ינו → לְעֵינֵ֑ינוּ
+AD HORAM MEDIAM v: זְרוֹעֲך → זְרוֹעֲךָ
+AD HORAM MEDIAM v: עָ֝שַׁ֗נְת → עָ֝שַׁ֗נְתָּ
+AD HORAM MEDIAM v: שָׁרָשֶׁ֗יה → שָׁרָשֶׁ֗יהָ
+AD HORAM MEDIAM v14: מִיָּ֑עַר → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: וְיָשָׁ֕בו → וְיָשָׁ֕בוּ
+AD HORAM MEDIAM v: מַרְעִיש → מַרְעִישׁ
+AD HORAM MEDIAM v: בִּכְנָפֶ֑יה → בִּכְנָפֶ֑יהָ
+AD VESPERAS v: אֵ֝לֶ֗יך → אֵ֝לֶ֗יךָ
+AD VESPERAS v8: בִּרְצוֹנְך → בִּרְצוֹנְךָ
+AD VESPERAS v: פָנֶ֗יך → פָנֶ֗יךָ
+AD VESPERAS v: ב֑ו → ב֑וֹ
+AD VESPERAS v: בִטְנְך → בִטְנְךָ
+AD LAUDES MATUTINAS v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (acento)
+AD HORAM MEDIAM v: אֲ֝זַמֶּרְךָ → אֲ֝זַמֶּרְךָ֗ (acento)
+AD HORAM MEDIAM v: מַרְעִישׁ → מַרְעִישׁ֙ (acento)
+AD VESPERAS v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)
