@@ -16,3 +16,18 @@ AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
 AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 Nota: en el PDF la Conclusión de las I Vísperas (pág. 15) aparece maquetada dentro del Salmo 95 del Invitatorio; se ha devuelto al final de las I Vísperas.
 Nota: las Conclusiones de la Hora intermedia (pág. 35) y de Laudes (pág. 47) también están maquetadas fuera de su hora; se han devuelto al final de cada una.
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v: צְבָאָֽיו → צְבָאָֽו (Ps.148.2, ketiv con las vocales de la qere)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia

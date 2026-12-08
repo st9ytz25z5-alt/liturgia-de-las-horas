@@ -15,6 +15,11 @@ con traducción interlineal al español.
 - `tools/completar.py`: completa los salmos que el breviario abrevia (hebreo del WLC, glosa añadida, marcado `add`).
 - `tools/rehaz.py`: rehace con el WLC los grupos hebreos desordenados o partidos que `hebcheck.py` no reconoce (p. ej. «Jerusalén»).
 - `tools/hebcover.py`: comprueba que cada salmo del JSON cubre seguido su pasaje del WLC.
+- `tools/acentos.py`: compara cada palabra hebrea con el códice y restaura acentos; con `--exacto`, también dagesh, holam de vav y puntos extraordinarios.
+- `tools/ketiv.py`: escribe las *ketiv/qere* como el Códice de Leningrado (consonantes de la ketiv con vocales y acentos de la qere); lo usan `wlc.py` y `hebcheck.py`.
+- `tools/glosas.py`: devuelve a su verso hebreo las glosas que la extracción dejó sueltas (como líneas o rúbricas).
+- `tools/huecos.py`: repone las medias líneas hebreas que el PDF omite, copiando la glosa de otro día y el texto del WLC.
+- `tools/latin_acentos.py`: corrige acentos latinos mal puestos (lista revisada a mano).
 - `tools/build.py`: índice de páginas del PDF y generación en bloque del salterio (`ps1-dom` … `ps4-sab`), las Completas (`comp-dom1`, `comp-dom2`, `comp-f2` … `comp-f6`) y el propio de los santos (`santos`): `python3 tools/build.py breviario.pdf [clave …]`.
 - `sw.js`, `manifest.webmanifest`, `icon.svg`: instalación y uso sin conexión.
 
@@ -64,8 +69,17 @@ Ascensión y Corpus van en domingo, como en España; con `ASC_DOMINGO` y `CORPUS
 Los tramos de páginas están en `tools/units_tiempos.py`.
 
 Hebreo: tras extraer, `hebcheck.py` repara palabra a palabra con el WLC y `rehaz.py` rehace los grupos desordenados;
-lo poco que no resuelven se corrige en `A_MANO` (`tools/build_tiempos.py`). Comprobado: ≈97.000 palabras hebreas, todas con
-las consonantes y vocales del Códice de Leningrado (quedan avisos de acentos, que el PDF a veces omite).
+lo poco que no resuelven se corrige en `A_MANO` (`tools/build_tiempos.py`). El PDF se salta a menudo medias líneas
+(p. ej. Sal 110,4 «אַתָּה כֹהֵן לְעוֹלָם»); `huecos.py` las repone desde el WLC con la glosa de otro día que sí las trae
+(≈610 líneas). Los cortes de versículos enteros y de las lecturas breves son litúrgicos y se respetan.
+Comprobado: ≈147.700 palabras hebreas, todas idénticas al Códice de Leningrado en consonantes, vocales y acentos
+(`acentos.py --corrige --exacto`, `ketiv.py`).
+
+Griego: cotejado palabra a palabra con el SBLGNT (Nuevo Testamento) y con la Septuaginta de Rahlfs (Daniel 3, Tobías,
+Judit, Eclesiástico, Sabiduría…). No hay errores de extracción; las diferencias son variantes de edición del breviario
+(p. ej. Nestle-Aland frente a SBLGNT en Ap 5,10 βασιλεύσουσιν, Ap 19,7 δώσωμεν) y se dejan como en el PDF.
+
+Latín: cotejado con la Nova Vulgata y revisada la coherencia de los acentos en todo el año (`latin_acentos.py`).
 
 Lagunas del PDF: al domingo I de Cuaresma le faltan las páginas del Invitatorio y del comienzo de Laudes (se avisa en la app
 y se toma la salmodia del domingo I del salterio). Las Horas intermedias de algunas solemnidades remiten a la salmodia

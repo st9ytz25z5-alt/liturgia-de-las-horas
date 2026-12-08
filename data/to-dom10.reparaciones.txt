@@ -1,0 +1,12 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וַאֲנַ֤חְנוּ עַ֣ם מַ֭רְעִיתוֹ וְצֹ֣אן יָד֑וֹ ← «y nosotros | el pueblo que él pastorea | y el rebaño de su mano» (como en otros días)
+AD LAUDES MATUTINAS v: הַֽ֝לְל֗וּהוּ כְּרֹ֣ב גֻּדְלֽוֹ׃ ← «alábenlo por su inmensa grandeza» (como en otros días)
+AD HORAM MEDIAM v: דִּשַּׁ֖נְתָּ בַשֶּׁ֥מֶן רֹ֝אשִׁ֗י כּוֹסִ֥י רְוָיָֽה׃ ← «unges con perfume mi cabeza | mi copa rebosa» (como en otros días)
+AD II VESPERAS v: בְּֽהַדְרֵי־קֹ֭דֶשׁ מֵרֶ֣חֶם מִשְׁחָ֑ר ← «con esplendores sagrados | desde el seno de la aurora» (como en otros días)
+AD II VESPERAS v: עֵינַ֥יִם לָ֝הֶ֗ם וְלֹ֣א יִרְאֽוּ׃ ← «tienen ojos y no ven» (como en otros días)
+AD II VESPERAS v12: יְהוָה֮ זְכָרָ֪נוּ יְבָ֫רֵ֥ךְ ← «YHWH se acuerda de nosotros y bendecirá» (como en otros días)
+AD II VESPERAS v: מֵֽעַתָּ֥ה וְעַד־עוֹלָ֗ם הַֽלְלוּ־יָֽהּ׃ ← «desde ahora y por siempre | ¡aleluya!» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD II VESPERAS — Ps.115.17: añadida al final de la línea la palabra que faltaba «יָ֑הּ»

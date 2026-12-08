@@ -1,0 +1,12 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v4: הרבה → הֶ֭רֶבה (Ps.51.4)
+AD LAUDES MATUTINAS v: ולא → וְלֹ֣א (Ps.100.3)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: וְלֹ֥א יָדָֽעוּ׃ ← «sin saber adónde» (como en otros días)
+AD LAUDES MATUTINAS v: וְעַד־דֹּ֥ר וָ֝דֹ֗ר אֱמוּנָתֽוֹ׃ ← «y su fidelidad, de generación en generación» (como en otros días)
+AD HORAM MEDIAM v: יְהַֽלְל֣וּ יְ֭הוָה דֹּ֣רְשָׁ֑יו ← «alabarán a YHWH los que lo buscan»
+AD VESPERAS v7: מַֽעֲלֶ֣ה נְשִׂאִים֮ מִקְצֵ֪ה הָ֫אָ֥רֶץ ← «hace subir las nubes desde el confín de la tierra» (como en otros días)
+AD VESPERAS v: אַ֝֗ף אֵין־יֶשׁ־ר֥וּחַ בְּפִיהֶֽם׃ ← «ni hay aliento en su boca» (como en otros días)

@@ -83,3 +83,11 @@ corpus p2078 Ps.116.16: PDF «יְהוָ» → WLC «יְהוָה֮» (1 letra(s
 corpus p2078 Ps.116.16: PDF «כִּֽ֮י» → WLC «כִּֽי» (1 letra(s) con marcas distintas)
 corpus p2078 Ps.116.16: PDF «עַ֫בְדֶָּ֥» → WLC «עַ֫בְדֶּ֥ךָ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 corpus p2079 Ps.116.16: PDF «אֲמָ» → WLC «אֲמָתֶ֑ךָ» (2 letra(s) ausentes en el PDF)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD II VESPERAS v4: נִשְׁבַּ֤ע יְהוָ֨ה ׀ וְלֹ֥א יִנָּחֵ֗ם ← «juró | YHWH | y no se arrepentirá» (como en otros días)
+AD II VESPERAS v16: אָֽנָּ֣ה יְהוָה֮ כִּֽי־אֲנִ֪י עַ֫בְדֶּ֥ךָ ← «ah, YHWH, | yo soy tu siervo» (como en otros días)
+

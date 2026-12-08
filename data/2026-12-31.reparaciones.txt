@@ -30,3 +30,9 @@ AD HORAM MEDIAM v: אִמְר֕ו → אִמְר֕וּ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁכָּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּש → כָּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּשָׁלִָֽם׃
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD I VESPERAS v: עִ֝֗ם נְדִיבֵ֥י עַמּֽוֹ׃ ← «con los príncipes de su pueblo» (como en otros días)

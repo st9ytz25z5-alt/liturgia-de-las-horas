@@ -1,0 +1,4 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD COMPLETORIUM v5: יְֽהוָ֗ה מְנָת־חֶלְקִ֥י וְכוֹסִ֑י ← «YHWH | es mi parte y mi copa» (como en otros días)
+AD COMPLETORIUM v: נְעִמ֖וֹת בִּימִינְךָ֣ נֶֽצַח׃ ← «delicias a tu derecha para siempre» (como en otros días)

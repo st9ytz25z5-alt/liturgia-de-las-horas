@@ -15,3 +15,24 @@ AD II VESPERAS v: לְ֝ך → לְ֝ךָ
 AD II VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
 AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
 AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v: צְבָאָֽיו → צְבָאָֽו (Ps.148.2, ketiv con las vocales de la qere)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.93.1: repuesta la línea que faltaba «לָבֵ֣שׁ יְ֭הוָה עֹ֣ז הִתְאַזָּ֑ר» (copiada de 2026-12-13.json)
+AD HORAM MEDIAM — Ps.118.27: repuesta la línea que faltaba «אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים» (copiada de 2026-12-06.json)
+AD II VESPERAS — Ps.111.10: repuesta la línea que faltaba «שֵׂ֣כֶל ט֭וֹב לְכָל־עֹשֵׂיהֶ֑ם» (copiada de 2026-12-13.json)
+AD II VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)

@@ -63,3 +63,12 @@ san-jose p1707 Ps.112.2: PDF «זַרְֹ» → WLC «זַרְע֑וֹ» (2 letr
 san-jose p1707 Ps.112.2: PDF «דּ֖וֹר» → WLC «דּ֭וֹר» (1 letra(s) con marcas distintas)
 san-jose p1707 Ps.112.3: PDF «בְּבֵיֹ» → WLC «בְּבֵית֑וֹ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 san-jose p1707 Ps.112.4: PDF «א֖וֹר» → WLC «א֭וֹר» (1 letra(s) con marcas distintas)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v7: וצפן → וִצְֹפּ֣ן (Prov.2.7)
+AD HORAM MEDIAM v8: חסידו → חֲסִידָ֣ו (Prov.2.8)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD LAUDES MATUTINAS v7: אִם־זְכַרְתִּ֥יךָ עַל־יְצוּעָ֑י ← «cuando te recuerdo | en mi lecho» (como en otros días)
+AD LAUDES MATUTINAS v: לִהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ ← «para que permanezca siempre ante ti»
+

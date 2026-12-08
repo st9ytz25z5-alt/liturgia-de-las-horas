@@ -1,0 +1,17 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v6: ועת → וְ֭עַתָּ (Ps.74.6)
+AD HORAM MEDIAM v: חוקך → חֵֽוקְךָ֣ (Ps.74.11)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v7: הֲֽלֹא־אַ֭תָּה תָּשׁ֣וּב תְּחַיֵּ֑נוּ ← «¿no vas a devolvernos la vida» (como en otros días)
+AD LAUDES MATUTINAS v: וְ֝אַרְצֵ֗נוּ תִּתֵּ֥ן יְבוּלָֽהּ׃ ← «y nuestra tierra dará su fruto» (como en otros días)
+AD LAUDES MATUTINAS v9: נַפְשִׁ֤י אִוִּיתִ֨יךָ֙ בַּלַּ֔יְלָה ← «mi alma te desea de noche» (como en otros días)
+AD HORAM MEDIAM v97: מָֽה־אָהַ֥בְתִּי תוֹרָתֶ֑ךָ ← «¡cuánto amo tu ley!» (como en otros días)
+AD HORAM MEDIAM v: הַר־צִ֝יּ֗וֹן זֶ֤ה ׀ שָׁכַ֬נְתָּ בּֽוֹ׃ ← «del monte Sión donde pusiste tu morada» (como en otros días)
+AD HORAM MEDIAM v13: אַתָּ֤ה פוֹרַ֣רְתָּ בְעׇזְּךָ֣ יָ֑ם ← «tú dividiste con tu poder el mar» (como en otros días)
+AD VESPERAS v1: הַבֹּטְחִ֥ים בַּיהוָ֑ה ← «los que confían en YHWH» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v: שבות → שְׁבִ֣ות (ketiv con las vocales de la qere, como en el códice)

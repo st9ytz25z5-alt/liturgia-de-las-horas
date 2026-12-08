@@ -33,3 +33,9 @@ AD VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v5: מוּדַ֥עַת → מֻידַ֥עַת (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)

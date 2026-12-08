@@ -30,3 +30,15 @@ AD LAUDES MATUTINAS v: עֻ֝זְּךָ → עֻ֝זְּךָ֗ (acento)
 AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
 AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (acento ausente en el PDF; corregido después)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia

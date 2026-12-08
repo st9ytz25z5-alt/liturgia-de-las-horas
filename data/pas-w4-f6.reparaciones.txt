@@ -57,3 +57,16 @@ AD LAUDES MATUTINAS v: הִגִּידָ֗ה → הִגִּידָ֗הּ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v13: ידעת → יָדַ֗עְתִּ (Ps.140.13)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v4: הֶ֭רֶב → הֶ֭רֶבה (Ps.51.4, ketiv con las vocales de la qere)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v6: טָֽמְנֽוּ־גֵאִ֨ים ׀ פַּ֡ח לִ֗י ← «los soberbios me esconden trampas» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v: וּ֝מִדְּבָרְךָ֗ → וּ֝מִדְּבָרְיךָ֗ (ketiv con las vocales de la qere, como en el códice)
+AD VESPERAS v: וּגְדוּלָּתְךָ֥ → וּגְדוּלָּתְיךָ֥ (ketiv con las vocales de la qere, como en el códice)

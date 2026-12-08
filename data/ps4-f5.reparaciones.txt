@@ -1,0 +1,11 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: למענותם → לְמַעֲנִותָֽם (Ps.129.3)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: בְּֽמַעֲשֵׂ֖ה יָדֶ֣יךָ אֲשׂוֹחֵֽחַ׃ ← «en la obra de tus manos | reflexiono» (como en otros días)
+AD LAUDES MATUTINAS v: בְּצִדְקָתְךָ֓ ׀ תוֹצִ֖יא מִצָּרָ֣ה נַפְשִֽׁי׃ ← «por tu justicia | saca mi alma de la angustia» (como en otros días)
+AD LAUDES MATUTINAS v5: גָּד֣וֹל אֲדוֹנֵ֣ינוּ וְרַב־כֹּ֑חַ ← «nuestro Señor es grande y poderoso» (como en otros días)
+AD HORAM MEDIAM v5: יֵ֭בֹשׁוּ וְיִסֹּ֣גוּ אָח֑וֹר ← «retrocedan avergonzados» (como en otros días)
+AD VESPERAS v: בְּנֵ֥בֶל עָ֝שׂ֗וֹר אֲזַמְּרָה־לָּֽךְ׃ ← «tocaré para ti el arpa de diez cuerdas» (como en otros días)

@@ -48,3 +48,14 @@ AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD VESPERAS v16: תּ֖וּבַלְנָה → תּ֭וּבַלְנָה (Ps.45.16)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v: אֱמוּנָתְךָ֣ וּתְשׁוּעָתְךָ֣ אָמָ֑רְתִּי ← «he proclamado tu fidelidad y tu salvación»
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.19.5: repuesta la línea que faltaba «וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם» (copiada de ascension.json)
+AD LAUDES MATUTINAS — Ps.42.9: repuesta la línea que faltaba «וּ֭בַלַּיְלָה שִׁירֹ֣ה עִמִּ֑י» (copiada de ps2-f2.json)
+AD VESPERAS — Ps.45.5: repuesta la línea que faltaba «עַֽל־דְּבַר־אֱ֭מֶת וְעַנְוָה־צֶ֑דֶק» (copiada de pas-w4-sab.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.19.7: repuesta la línea que faltaba «וּתְקוּפָת֥וֹ עַל־קְצוֹתָ֑ם» (copiada de ascension.json)

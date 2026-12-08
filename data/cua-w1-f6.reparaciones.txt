@@ -89,3 +89,18 @@ AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת י�
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD VESPERAS v7: ג֖וֹיִם → ג֭וֹיִם (Ps.46.7)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v4: הֶ֭רֶב → הֶ֭רֶבה (Ps.51.4, ketiv con las vocales de la qere)
+AD VESPERAS v3: וְאֻשַּׁ֣ר → יְאֻשַּׁ֣ר (Ps.41.3, ketiv con las vocales de la qere)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v: צָרְפָ֖ה → צָרְופָ֖ה (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.100.3: repuesta la línea que faltaba «הֽוּא־עָ֭שָׂנוּ וְלֹ֣א אֲנַ֑חְנוּ» (copiada de ps1-f6.json)
+AD LAUDES MATUTINAS — Isa.45.23: repuesta la línea que faltaba «כִּי־לִי֙ תִּכְרַ֣ע כָּל־בֶּ֔רֶךְ» (copiada de ps1-f6.json)
+AD LAUDES MATUTINAS — Isa.45.21: repuesta la línea que faltaba «וְאֵֽין־ע֤וֹד אֱלֹהִים֙ מִבַּלְעָדַ֔י» (copiada de ps1-f6.json)
+AD LAUDES MATUTINAS — Isa.45.18: repuesta la línea que faltaba «ה֣וּא הָאֱלֹהִ֗ים» (copiada de ps1-f6.json)
+AD VESPERAS — Ps.41.10: repuesta la línea que faltaba «אוֹכֵ֣ל לַחְמִ֑י» (copiada de ps1-f6.json)
+AD VESPERAS — Ps.41.7: repuesta la línea que faltaba «לִבּ֗וֹ יִקְבָּץ־אָ֥וֶן ל֑וֹ» (copiada de ps1-f6.json)

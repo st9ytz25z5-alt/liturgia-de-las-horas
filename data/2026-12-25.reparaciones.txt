@@ -86,3 +86,13 @@ nativ p1520 Ps.130.2: PDF «אֲדֹ» → WLC «אֲדֹנָי֮» (2 letra(s) 
 nativ p1521 Ps.130.7: PDF «וְהַבֵּ֖ה» → WLC «וְהַרְבֵּ֖ה» (1 letra(s) ausentes en el PDF)
 nativ p1521 Ps.130.8: PDF «יִשְׂאֵ֑ל» → WLC «יִשְׂרָאֵ֑ל» (1 letra(s) ausentes en el PDF)
 nativ p1521 Ps.130.8: PDF «כֹּ֗ל» → WLC «מִ֝כֹּ֗ל» (1 letra(s) ausentes en el PDF)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD LAUDES MATUTINAS v: צָמְאָ֬ה לְךָ֨ ׀ נַפְשִׁ֗י ← «tiene sed | de ti | mi alma» (como en otros días)
+AD LAUDES MATUTINAS v: וּבְצֵ֖ל כְּנָפֶ֣יךָ אֲרַנֵּֽן׃ ← «y a la sombra de tus alas | exulto» (como en otros días)
+
+== Glosa del título devuelta a su sitio ==
+AD II VESPERAS: EXSULTÁTIO ÁNIMÆ IN DÓMINO ← «la exultación del alma en el Señor»
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD II VESPERAS — Ps.130.3: añadida al final de la línea la palabra que faltaba «יָ֑הּ»

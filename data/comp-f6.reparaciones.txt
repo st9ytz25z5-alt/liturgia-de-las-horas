@@ -1,0 +1,5 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD COMPLETORIUM v6: בַּמֵּתִ֗ים חָ֫פְשִׁ֥י כְּמ֤וֹ חֲלָלִ֨ים ׀ שֹׁ֥כְבֵי קֶ֗בֶר ← «abandonado entre los muertos | como los caídos que yacen en el sepulcro» (como en otros días)
+AD COMPLETORIUM v: אֱ֝מֽוּנָתְךָ֗ בָּאֲבַדּֽוֹן׃ ← «tu fidelidad en el reino de la perdición?» (como en otros días)
+AD COMPLETORIUM v19: הִרְחַ֣קְתָּ מִ֭מֶּנִּי אֹהֵ֣ב וָרֵ֑עַ ← «alejaste de mí al amigo y al compañero» (como en otros días)

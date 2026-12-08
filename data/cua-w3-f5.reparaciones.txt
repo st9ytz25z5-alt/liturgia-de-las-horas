@@ -92,3 +92,18 @@ AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
 
 == Ortografía igualada al WLC (a mano) ==
 AD HORAM MEDIAM v14: מִיָּ֑עַר → ayin suspendida, como en el códice (Ps.80.14)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.99.8: repuesta la línea que faltaba «אֵ֣ל נֹ֭שֵׂא הָיִ֣יתָ לָהֶ֑ם» (copiada de ps3-f5.json)
+AD LAUDES MATUTINAS — Ps.99.5: repuesta la línea que faltaba «וְֽ֭הִשְׁתַּחֲווּ לַהֲדֹ֥ם רַגְלָ֗יו» (copiada de ps3-f5.json)
+AD LAUDES MATUTINAS — Isa.40.15: repuesta la línea que faltaba «וּכְשַׁ֥חַק מֹאזְנַ֖יִם נֶחְשָׁ֑בוּ» (copiada de ps3-f5.json)
+AD LAUDES MATUTINAS — Isa.40.12: repuesta la línea que faltaba «וְכָ֥ל בַּשָּׁלִ֖שׁ עֲפַ֣ר הָאָ֑רֶץ» (copiada de ps3-f5.json)
+AD HORAM MEDIAM — Ps.80.15: repuesta la línea que faltaba «הַבֵּ֣ט מִשָּׁמַ֣יִם וּרְאֵ֑ה» (copiada de pas-7f5.json)
+AD HORAM MEDIAM — Ps.80.3: repuesta la línea que faltaba «עוֹרְרָ֥ה אֶת־גְּבֽוּרָתֶ֑ךָ» (copiada de pas-7f5.json)
+AD HORAM MEDIAM — Ps.79.8: repuesta la línea que faltaba «מַ֭הֵר יְקַדְּמ֣וּנוּ רַחֲמֶ֑יךָ» (copiada de pas-7f5.json)
+AD HORAM MEDIAM — Ps.79.2: repuesta la línea que faltaba «מַ֭אֲכָל לְע֣וֹף הַשָּׁמָ֑יִם» (copiada de pas-7f5.json)
+AD VESPERAS — Ps.132.12: repuesta la línea que faltaba «וְעֵדֹתִ֥י ז֗וֹ אֲלַ֫מְּדֵ֥ם» (copiada de ps3-f5.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Isa.40.10: repuesta la línea que faltaba «וּזְרֹע֖וֹ מֹ֣שְׁלָה ל֑וֹ» (copiada de ps3-f5.json)
+AD HORAM MEDIAM — Ps.79.1: repuesta la línea que faltaba «טִ֭מְּאוּ אֶת־הֵיכַ֣ל קָדְשֶׁ֑ךָ» (copiada de pas-7f5.json)

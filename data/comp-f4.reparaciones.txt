@@ -1,0 +1,3 @@
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD COMPLETORIUM — Ps.130.3: añadida al final de la línea la palabra que faltaba «יָ֑הּ»

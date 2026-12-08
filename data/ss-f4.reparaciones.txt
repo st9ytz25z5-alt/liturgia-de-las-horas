@@ -22,3 +22,18 @@ AD HORAM MEDIAM v: רַ כּ֖ וּדְבָרָ֥יו מִשֶּׁ֗מֶן → �
 AD LAUDES MATUTINAS v: שְׁנ֗וֹת → שְׁ֝נ֗וֹת (Ps.77.6)
 AD LAUDES MATUTINAS v: שְׁנ֗וֹת → שְׁ֝נ֗וֹת (Ps.77.11)
 AD LAUDES MATUTINAS v5: בַּלֶּ֙חֶם֙ → בַּלֶּ֨חֶם֙ (1Sam.2.5)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v9: חֲסִידָיו֙ → חֲסִידָו֙ (1Sam.2.9, ketiv con las vocales de la qere)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v12: אֶזְכּ֥וֹר → אֶזְכֹּ֥יר (ketiv con las vocales de la qere, como en el códice)
+AD LAUDES MATUTINAS v20: וּֽ֭שְׁבִֽילְךָ → וּֽ֭שְׁבִֽילְיךָ (ketiv con las vocales de la qere, como en el códice)
+AD LAUDES MATUTINAS v10: מְרִיבָ֗יו → מְרִיבָ֗ו (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.97.7: repuesta la línea que faltaba «הַמִּֽתְהַלְלִ֥ים בָּאֱלִילִ֑ים» (copiada de ps2-f4.json)
+AD LAUDES MATUTINAS — 1Sam.2.10: repuesta la línea que faltaba «יְהוָ֖ה יָדִ֣ין אַפְסֵי־אָ֑רֶץ» (copiada de ps2-f4.json)
+AD LAUDES MATUTINAS — 1Sam.2.3: repuesta la línea que faltaba «יֵצֵ֥א עָתָ֖ק מִפִּיכֶ֑ם» (copiada de ps2-f4.json)
+AD VESPERAS — Ps.67.5: repuesta la línea que faltaba «כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישׁ֑וֹר» (copiada de ps2-f4.json)
+AD VESPERAS — Ps.62.9: repuesta la línea que faltaba «שִׁפְכֽוּ־לְפָנָ֥יו לְבַבְכֶ֑ם» (copiada de ps2-f4.json)

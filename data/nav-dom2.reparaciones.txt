@@ -21,3 +21,22 @@ AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD HORAM MEDIAM v: וּמְעוֹנָת֣וֹ → וּמְע֖וֹנָת֣וֹ (Ps.76.3)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD I VESPERAS: viscéra → víscera
+AD I VESPERAS: viscéra → víscera
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.118.27: repuesta la línea que faltaba «אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים» (copiada de 2026-12-06.json)
+AD HORAM MEDIAM — Ps.23.4: repuesta la línea que faltaba «כִּי־אַתָּ֥ה עִמָּדִ֑י» (copiada de ps2-dom.json)
+AD II VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)

@@ -1,0 +1,18 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v20: הראיתנו → הִרְאִיתַ֨נִו (Ps.71.20)
+AD HORAM MEDIAM v: תחיינו → תְּחַיֵּ֑ינִו (Ps.71.20)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: וְכִתְּת֨וּ חַרְבוֹתָ֜ם לְאִתִּ֗ים ← «de sus espadas forjarán arados» (como en otros días)
+AD HORAM MEDIAM v2: בְּצִדְקָתְךָ֗ תַּצִּילֵ֥נִי וּֽתְפַלְּטֵ֑נִי ← «por tu justicia líbrame y ponme a salvo» (como en otros días)
+AD HORAM MEDIAM v: כׇּל־הַ֝יּ֗וֹם תִּפְאַרְתֶּֽךָ׃ ← «de tu gloria todo el día» (como en otros días)
+AD HORAM MEDIAM v19: וְצִדְקָתְךָ֥ אֱלֹהִ֗ים עַד־מָ֫ר֥וֹם ← «tu justicia, oh Dios, llega hasta el cielo» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v: חישה → חֻֽישָׁה (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.96.12: añadida al final de la línea la palabra que faltaba «בּ֑וֹ»
+AD HORAM MEDIAM — Ps.71.23: añadida al final de la línea la palabra que faltaba «לָּ֑ךְ»

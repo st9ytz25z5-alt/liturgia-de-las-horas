@@ -68,3 +68,8 @@ sagrado-corazon p2136 Ps.111.6: PDF «לְעַֹ» → WLC «לְעַמּ֑וֹ�
 sagrado-corazon p2137 Ps.111.9: PDF «לְעַ» → WLC «לְעַמּ֗וֹ» (2 letra(s) ausentes en el PDF)
 sagrado-corazon p2137 Ps.111.9: PDF «בְּרִיֹ» → WLC «בְּרִית֑וֹ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 sagrado-corazon p2137 Ps.111.10: PDF «ט֖וֹב» → WLC «ט֭וֹב» (1 letra(s) con marcas distintas)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD LAUDES MATUTINAS v4: כִּי־ט֣וֹב חַ֭סְדְּךָ מֵֽחַיִּ֗ים ← «porque | tu amor fiel es mejor que la vida» (como en otros días)
+AD II VESPERAS v: עַל־דִּ֝בְרָתִ֗י מַלְכִּי־צֶֽדֶק׃ ← «según el orden de Melquisedec» (como en otros días)
+

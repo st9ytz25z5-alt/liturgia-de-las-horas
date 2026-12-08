@@ -53,3 +53,23 @@ AD LAUDES MATUTINAS v: ם׃ִָֽלָׁוּדְבַר־יְהוָ֖ה מִירו
 AD LAUDES MATUTINAS v4: לָה → לָהּ֮ (Ps.84.4)
 AD LAUDES MATUTINAS v: וְיֹרֵ֙נוּ֙ → וְיֹרֵ֨נוּ֙ (Isa.2.3)
 AD VESPERAS v: נַ֝֗חְלָה → נַ֗֜חְלָה (Ps.124.4)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v20: הראיתנו → הִרְאִיתַ֨נִו (Ps.71.20)
+AD HORAM MEDIAM v: תחיינו → תְּחַיֵּ֑ינִו (Ps.71.20)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v2: בְּצִדְקָתְךָ֗ תַּצִּילֵ֥נִי וּֽתְפַלְּטֵ֑נִי ← «por tu justicia líbrame y ponme a salvo» (como en otros días)
+AD HORAM MEDIAM v: כׇּל־הַ֝יּ֗וֹם תִּפְאַרְתֶּֽךָ׃ ← «de tu gloria todo el día» (como en otros días)
+AD HORAM MEDIAM v19: וְצִדְקָתְךָ֥ אֱלֹהִ֗ים עַד־מָ֫ר֥וֹם ← «tu justicia, oh Dios, llega hasta el cielo» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v: חישה → חֻֽישָׁה (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.96.10: repuesta la línea que faltaba «אַף־תִּכּ֣וֹן תֵּ֭בֵל בַּל־תִּמּ֑וֹט» (copiada de 2026-12-13.json)
+AD LAUDES MATUTINAS — Isa.2.3: repuesta la línea que faltaba «אֶל־בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב» (copiada de ps3-f2.json)
+AD LAUDES MATUTINAS — Ps.84.12: repuesta la línea que faltaba «חֵ֣ן וְ֭כָבוֹד יִתֵּ֣ן יְהוָ֑ה» (copiada de ps3-f2.json)
+AD LAUDES MATUTINAS — Ps.84.11: repuesta la línea que faltaba «בָּחַ֗רְתִּי הִ֭סְתּוֹפֵף בְּבֵ֣ית אֱלֹהַ֑י» (copiada de ps3-f2.json)
+AD LAUDES MATUTINAS — Ps.84.4: repuesta la línea que faltaba «אֲשֶׁר־שָׁ֪תָה אֶפְרֹ֫חֶ֥יהָ» (copiada de ps3-f2.json)
+AD HORAM MEDIAM — Ps.71.23: añadida al final de la línea la palabra que faltaba «לָּ֑ךְ»

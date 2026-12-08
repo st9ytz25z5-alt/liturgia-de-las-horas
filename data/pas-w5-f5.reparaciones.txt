@@ -44,3 +44,18 @@ AD VESPERAS v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)
 == Ortografía igualada al WLC (tools/acentos.py --exacto) ==
 AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → מִצְוֺתֶֽיךָ (Ps.119.19)
 AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.21)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v4: דְּרָכֶ֣יךָ יְ֭הוָה הוֹדִיעֵ֑נִי ← «tus caminos, YHWH, | muéstrame» (como en otros días)
+AD HORAM MEDIAM v10: כׇּל־אׇרְח֣וֹת יְ֭הוָה חֶ֣סֶד וֶאֱמֶ֑ת ← «todas las sendas de YHWH | son amor fiel y verdad» (como en otros días)
+AD HORAM MEDIAM v21: תֹּם־וָיֹ֥שֶׁר יִצְּר֑וּנִי ← «integridad y rectitud me protejan» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD VESPERAS v: מִיָּֽרְדִי → מִיָּֽורְדִי (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Jer.31.13: repuesta la línea que faltaba «וְהָפַכְתִּ֨י אֶבְלָ֤ם לְשָׂשׂוֹן֙» (copiada de ps1-f5.json)
+AD LAUDES MATUTINAS — Jer.31.12: repuesta la línea que faltaba «וְהָיְתָ֤ה נַפְשָׁם֙ כְּגַ֣ן רָוֶ֔ה» (copiada de ps1-f5.json)
+AD LAUDES MATUTINAS — Jer.31.12: repuesta la línea que faltaba «עַל־דָּגָן֙ וְעַל־תִּירֹ֣שׁ וְעַל־יִצְהָ֔ר» (copiada de nav-0104.json)
+AD LAUDES MATUTINAS — Ps.57.5: repuesta la línea que faltaba «בְּֽנֵי־אָדָ֗ם» (copiada de ps1-f5.json)
+AD VESPERAS — Ps.32.6: repuesta la línea que faltaba «לְעֵ֪ת מְ֫צֹ֥א» (copiada de ps1-f5.json)

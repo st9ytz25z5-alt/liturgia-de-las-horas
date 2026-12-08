@@ -1,0 +1,12 @@
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: Allelú́ia → Allelúia
+AD II VESPERAS: allelú́ia → allelúia

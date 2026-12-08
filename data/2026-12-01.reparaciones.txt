@@ -55,3 +55,15 @@ Jer 23,5: מֶ֨לֶך → מֶ֨לֶךְ֙ (revisión a mano)
 == Ortografía igualada al WLC (tools/acentos.py --exacto) ==
 AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → מִצְוֺתֶֽיךָ (Ps.119.6)
 AD VESPERAS v14: בְעֻזֶּ֑ךָ → בְּעֻזֶּ֑ךָ (Ps.21.14)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v6: דֹּרְשָׁ֑יו → דֹּרְשָׁ֑ו (Ps.24.6, ketiv con las vocales de la qere)
+AD LAUDES MATUTINAS v: שִׁיל֔וֹ → שִׁילֹ֔ה (Gen.49.10, ketiv con las vocales de la qere)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.24.9: repuesta la línea que faltaba «וּ֭שְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם» (copiada de ps1-f3.json)
+AD LAUDES MATUTINAS — Ps.24.7: repuesta la línea que faltaba «וְֽ֭הִנָּשְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם» (copiada de ps1-f3.json)
+AD LAUDES MATUTINAS — Ps.24.4: repuesta la línea que faltaba «אֲשֶׁ֤ר׀ לֹא־נָשָׂ֣א לַשָּׁ֣וְא נַפְשִׁ֑י» (copiada de ps1-f3.json)
+AD HORAM MEDIAM — Ps.13.3: repuesta la línea que faltaba «יָג֣וֹן בִּלְבָבִ֣י יוֹמָ֑ם» (copiada de pas-w5-f3.json)
+AD VESPERAS — Ps.20.7: repuesta la línea que faltaba «יַ֭עֲנֵהוּ מִשְּׁמֵ֣י קָדְשׁ֑וֹ» (copiada de ps1-f3.json)
+AD VESPERAS — Ps.20.6: repuesta la línea que faltaba «וּבְשֵֽׁם־אֱלֹהֵ֥ינוּ נִדְגֹּ֑ל» (copiada de ps1-f3.json)

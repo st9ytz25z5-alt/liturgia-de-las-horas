@@ -41,3 +41,6 @@ stephan p3492 Ps.149.4: PDF «בְּעַֹ» → WLC «בְּעַמּ֑וֹ» (2
 stephan p3492 Ps.149.5: PDF «יַעְלְ» → WLC «יַעְלְז֣וּ» (2 letra(s) ausentes en el PDF)
 stephan p3492 Ps.149.5: PDF «יְ֝רַנְּנ֗» → WLC «יְ֝רַנְּנ֗וּ» (1 letra(s) ausentes en el PDF)
 stephan p3493 Ps.149.7: PDF «תּֽ֝וֹת» → WLC «תּֽ֝וֹכֵחֹ֗ת» (2 letra(s) ausentes en el PDF)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD LAUDES MATUTINAS: confessí → conféssi

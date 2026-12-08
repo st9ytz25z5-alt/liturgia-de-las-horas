@@ -1,0 +1,12 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v: עלתה → עַלָ֥תָה (Ps.92.16)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD HORAM MEDIAM v87: כִּ֭מְעַט כִּלּ֣וּנִי בָאָ֑רֶץ ← «casi acaban conmigo en la tierra» (como en otros días)
+AD HORAM MEDIAM v: שְׁ֝נוֹתָ֗יו כְּמוֹ־דֹ֥ר וָדֹֽר׃ ← «que sus años duren por generaciones» (como en otros días)
+
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Jer.6.16: añadida al final de la línea la palabra que faltaba «וַיֹּאמְר֖וּ»

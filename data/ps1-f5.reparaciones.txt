@@ -1,0 +1,14 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v6: מעלותו → מַעֲלוֹתָ֔ו (Amos.9.6)
+AD VESPERAS v: מיורדי → מִיָּֽורְדִי (Ps.30.4)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD HORAM MEDIAM v17: גְּמֹ֖ל עַֽל־עַבְדְּךָ֥ אֶֽחְיֶ֗ה ← «haz bien a tu siervo | y viviré» (como en otros días)
+AD HORAM MEDIAM v24: גַּֽם־עֵ֭דֹתֶיךָ שַׁעֲשֻׁעָ֗י ← «tus testimonios son mi delicia» (como en otros días)
+AD HORAM MEDIAM v4: דְּרָכֶ֣יךָ יְ֭הוָה הוֹדִיעֵ֑נִי ← «tus caminos, YHWH, | muéstrame» (como en otros días)
+AD HORAM MEDIAM v10: כׇּל־אׇרְח֣וֹת יְ֭הוָה חֶ֣סֶד וֶאֱמֶ֑ת ← «todas las sendas de YHWH | son amor fiel y verdad» (como en otros días)
+AD HORAM MEDIAM v21: תֹּם־וָיֹ֥שֶׁר יִצְּר֑וּנִי ← «integridad y rectitud me protejan» (como en otros días)
+AD HORAM MEDIAM v: וַֽיִּשְׁפְּכֵ֛ם עַל־פְּנֵ֥י הָאָ֖רֶץ יְהוָ֥ה שְׁמֽוֹ׃ ← «y las derrama sobre la faz de la tierra | YHWH es su nombre» (como en otros días)
+AD VESPERAS v8: יְֽהוָ֗ה בִּרְצוֹנְךָ֮ הֶעֱמַ֪דְתָּה לְֽהַרְרִ֫י עֹ֥ז ← «YHWH | por tu favor | me afianzaste como monte fuerte» (como en otros días)

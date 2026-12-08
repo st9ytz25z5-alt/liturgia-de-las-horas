@@ -14,3 +14,22 @@ AD LAUDES MATUTINAS v: בַּפֶּ֙לֶס֙ → בַּפֶּ֨לֶס֙ (Isa.40
 AD HORAM MEDIAM v119: סִ֭גִים → סִגִ֗ים (Ps.119.119)
 AD HORAM MEDIAM v119: הִשְׁבַּ֣תָּ → הִשְׁבַּ֥תָּ (Ps.119.119)
 AD VESPERAS v: בִטְנְךָ → בִטְנְךָ֑ (Ps.132.11)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: בגיים → בַּגֹּייִ֣ם (Ps.79.10)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v: מַ֭הֵר יְקַדְּמ֣וּנוּ רַחֲמֶ֑יךָ ← «que tu compasión venga pronto a nuestro encuentro»
+AD HORAM MEDIAM v: עַד־מָתַ֥י עָ֝שַׁ֗נְתָּ בִּתְפִלַּ֥ת עַמֶּֽךָ׃ ← «¿hasta cuándo estarás airado | contra la oración de tu pueblo?» (como en otros días)
+AD HORAM MEDIAM v: וְאֶל־נָ֝הָ֗ר יֽוֹנְקוֹתֶֽיהָ׃ ← «y sus brotes hasta el río» (como en otros días)
+AD HORAM MEDIAM v19: וְלֹא־נָס֥וֹג מִמֶּ֑ךָּ ← «no nos apartaremos de ti» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.99.8: repuesta la línea que faltaba «אֵ֣ל נֹ֭שֵׂא הָיִ֣יתָ לָהֶ֑ם» (copiada de ps3-f5.json)
+AD LAUDES MATUTINAS — Ps.99.5: repuesta la línea que faltaba «וְֽ֭הִשְׁתַּחֲווּ לַהֲדֹ֥ם רַגְלָ֗יו» (copiada de ps3-f5.json)
+AD LAUDES MATUTINAS — Isa.40.15: repuesta la línea que faltaba «וּכְשַׁ֥חַק מֹאזְנַ֖יִם נֶחְשָׁ֑בוּ» (copiada de ps3-f5.json)
+AD LAUDES MATUTINAS — Isa.40.12: repuesta la línea que faltaba «וְכָ֥ל בַּשָּׁלִ֖שׁ עֲפַ֣ר הָאָ֑רֶץ» (copiada de ps3-f5.json)
+AD VESPERAS — Ps.132.12: repuesta la línea que faltaba «וְעֵדֹתִ֥י ז֗וֹ אֲלַ֫מְּדֵ֥ם» (copiada de ps3-f5.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Isa.40.10: repuesta la línea que faltaba «וּזְרֹע֖וֹ מֹ֣שְׁלָה ל֑וֹ» (copiada de ps3-f5.json)

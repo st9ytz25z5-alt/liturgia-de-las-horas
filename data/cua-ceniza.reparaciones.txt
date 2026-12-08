@@ -55,3 +55,21 @@ AD LAUDES MATUTINAS v: כַנֹּ֙גַהּ֙ → כַנֹּ֨גַהּ֙ (Isa.62
 AD LAUDES MATUTINAS v: וַֽיִּפְדְּךָ → וַֽיִּפְדְּךָ֙ (Deut.7.8)
 AD VESPERAS v14: א֥וֹדְךָ֗ → אֽוֹדְךָ֗ (Ps.139.14)
 Hab 3,2: בְּרֹ֖ גֶזרַ חֵ֥ם → בְּרֹ֖גֶז רַחֵ֥ם (revisión a mano)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v4: הֶ֭רֶב → הֶ֭רֶבה (Ps.51.4, ketiv con las vocales de la qere)
+AD LAUDES MATUTINAS v: וּצְנִ֥יף → וּצְנִ֥וף (Isa.62.3, ketiv con las vocales de la qere)
+
+== Ketiv/qere escritas como en el códice ==
+AD VESPERAS v6: פְּלִ֣יאָֽה → פְּלִ֣אָֽיה (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.146.6: repuesta la línea que faltaba «אֶת־הַיָּ֥ם וְאֶת־כָּל־אֲשֶׁר־בָּ֑ם» (copiada de ps4-f4.json)
+AD LAUDES MATUTINAS — Isa.62.4: repuesta la línea que faltaba «וּלְאַרְצֵךְ֙ לֹא־יֵאָמֵ֥ר עוֹד֙ שְׁמָמָ֔ה» (copiada de ps4-f4.json)
+AD LAUDES MATUTINAS — Isa.62.1: repuesta la línea que faltaba «וּלְמַ֥עַן יְרוּשָׁלִַ֖ם לֹ֣א אֶשְׁק֑וֹט» (copiada de ps4-f4.json)
+AD LAUDES MATUTINAS — Isa.61.11: repuesta la línea que faltaba «וּכְגַנָּ֖ה זֵרוּעֶ֣יהָ תַצְמִ֑יחַ» (copiada de ps4-f4.json)
+AD VESPERAS — Ps.139.14: repuesta la línea que faltaba «נִפְלָאִ֥ים מַעֲשֶׂ֑יךָ» (copiada de ps4-f4.json)
+AD VESPERAS — Ps.139.12: repuesta la línea que faltaba «וְ֭לַיְלָה כַּיּ֣וֹם יָאִ֑יר» (copiada de ps4-f4.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.146.10: repuesta la línea que faltaba «אֱלֹהַ֣יִךְ צִ֭יּוֹן לְדֹ֥ר וָדֹ֗ר» (copiada de ps4-f4.json)

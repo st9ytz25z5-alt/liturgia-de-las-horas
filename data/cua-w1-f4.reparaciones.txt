@@ -67,3 +67,12 @@ AD LAUDES MATUTINAS v: וַֽיִּפְדְּךָ → וַֽיִּפְדְּךָ
 AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.10)
 AD HORAM MEDIAM v14: עֵדְוֹתֶ֥יךָ → עֵדְוֺתֶ֥יךָ (Ps.119.14)
 AD VESPERAS v13: ל֗וּלֵא → לׅׄוּלֵׅׄ֗אׅׄ (Ps.27.13)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v11: סְבָב֑וּנוּ → סְבָב֑וּנֻי (ketiv con las vocales de la qere, como en el códice)
+AD HORAM MEDIAM v: וּֽצְפוּנְךָ֮ → וּֽצְפֻינְךָ֮ (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.36.7: repuesta la línea que faltaba «מִ֭שְׁפָּטֶךָ תְּה֣וֹם רַבָּ֑ה» (copiada de ps1-f4.json)
+AD LAUDES MATUTINAS — Ps.36.5: repuesta la línea que faltaba «יִ֭תְיַצֵּב עַל־דֶּ֣רֶךְ לֹא־ט֑וֹב» (copiada de ps1-f4.json)
+AD HORAM MEDIAM — Ps.17.14: repuesta la línea que faltaba «חֶלְקָ֥ם בַּֽחַיִּים֮» (copiada de pas-w5-f4.json)

@@ -74,3 +74,14 @@ AD LAUDES MATUTINAS v: ם׃ִָֽלָׁמִירוּש → מִירוּשָׁלִ
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v: מִצִּיּוֹן → מִצִּיּוֹן֙ (Isa.2.3)
 AD HORAM MEDIAM v6: אֱלֹהַי → אֱלֹהַי֮ (Ps.40.6)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.19.5: repuesta la línea que faltaba «וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם» (copiada de ascension.json)
+AD LAUDES MATUTINAS — Ps.42.9: repuesta la línea que faltaba «וּ֭בַלַּיְלָה שִׁירֹ֣ה עִמִּ֑י» (copiada de ps2-f2.json)
+AD HORAM MEDIAM — Ps.40.6: repuesta la línea que faltaba «נִֽפְלְאֹתֶ֥יךָ וּמַחְשְׁבֹתֶ֗יךָ אֵ֫לֵ֥ינוּ» (copiada de pas-w2-f2.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.19.7: repuesta la línea que faltaba «וּתְקוּפָת֥וֹ עַל־קְצוֹתָ֑ם» (copiada de ascension.json)

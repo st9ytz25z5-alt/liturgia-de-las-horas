@@ -5,7 +5,8 @@ sof pasuq) y en una cadena de consonantes con un mapa consonante → token, de
 modo que una línea del PDF puede localizarse por sus consonantes aunque el PDF
 haya perdido o inventado espacios.
 """
-import glob, os, pickle, re, unicodedata as u
+import glob, os, pickle, re, sys, unicodedata as u
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from difflib import SequenceMatcher
 
 REF = os.environ.get('WLC_DIR', os.path.join(os.path.dirname(__file__), '..', 'ref'))
@@ -18,6 +19,8 @@ _BOOKS = None
 
 def _parse(fn):
     x = open(fn, encoding='utf-8').read()
+    from ketiv import codice
+    x = codice(x)   # ketiv como en el códice (consonantes de la ketiv, vocales de la qere)
     x = re.sub(r'<note\b.*?</note>', '', x, flags=re.S)
     toks = []  # (texto, tipo, ref)
     for vm in re.finditer(r'<verse osisID="([^"]+)">(.*?)</verse>', x, flags=re.S):

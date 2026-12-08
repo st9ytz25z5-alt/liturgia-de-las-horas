@@ -40,3 +40,9 @@ AD LAUDES MATUTINAS v11: כְּנֶ֙שֶׁר֙ → כְּנֶ֨שֶׁר֙ (Deut
 
 == Ortografía igualada al WLC (a mano) ==
 AD HORAM MEDIAM v: פִקֻּדֶֽיךָ → פִקֻּודֶֽיךָ (Ps.119.87)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.8.3: repuesta la línea que faltaba «לְמַ֥עַן צוֹרְרֶ֑יךָ» (copiada de ascension.json)
+AD LAUDES MATUTINAS — Ps.92.10: repuesta la línea que faltaba «כִּֽי־הִנֵּ֣ה אֹיְבֶ֣יךָ יֹאבֵ֑דוּ» (copiada de ps2-sab.json)
+AD LAUDES MATUTINAS — Ps.92.8: repuesta la línea que faltaba «וַ֭יָּצִיצוּ כָּל־פֹּ֣עֲלֵי אָ֑וֶן» (copiada de ps2-sab.json)
+AD HORAM MEDIAM — Ps.64.6: repuesta la línea que faltaba «יְֽ֭סַפְּרוּ לִטְמ֣וֹן מוֹקְשִׁ֑ים» (copiada de pas-6sab.json)

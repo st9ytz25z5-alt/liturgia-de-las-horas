@@ -71,3 +71,7 @@ pascua p1816 Ps.114.2: PDF «לְקָדְֹ» → WLC «לְקָדְשׁ֑וֹ»
 pascua p1817 Ps.114.4: PDF «רָקְּ» → WLC «רָקְד֣וּ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 pascua p1817 Ps.114.6: PDF «תִּרְקְ» → WLC «תִּרְקְד֣וּ» (2 letra(s) ausentes en el PDF)
 pascua p1817 Ps.114.8: PDF «חַ֝לָּמִ֗י» → WLC «חַ֝לָּמִ֗ישׁ» (1 letra(s) ausentes en el PDF)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v7: הַ֝יּ֗וֹם אִֽם־בְּקֹל֥וֹ תִשְׁמָֽעוּ׃ ← «hoy | ¡ojalá escuchéis su voz!» (como en otros días)
+

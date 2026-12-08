@@ -1,0 +1,16 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: לֹ֖א יִדְבַּ֣ק בִּֽי׃ ← «no se me pegará» (como en otros días)
+AD HORAM MEDIAM v137: צַדִּ֣יק אַתָּ֣ה יְהוָ֑ה ← «justo eres tú, YHWH» (como en otros días)
+AD HORAM MEDIAM v: וּ֝בַבֹּ֗קֶר תְּֽפִלָּתִ֥י תְקַדְּמֶֽךָּ׃ ← «por la mañana mi oración se adelanta a ti» (como en otros días)
+AD HORAM MEDIAM v: וְהוֹלִידָ֖הּ וְהִצְמִיחָ֑הּ וְנָ֤תַן זֶ֨רַע֙ לַזֹּרֵ֔עַ ← «para que dé semilla al sembrador fecundarla y hacerla germinar»
+
+== Glosas divididas a mano ==
+AD HORAM MEDIAM: וְהוֹלִידָ֖הּ וְהִצְמִיחָ֑הּ וְנָ֤תַן זֶ֨רַע֙ לַזֹּרֵ֔עַ → glosa por partes (orden corregido)
+
+== Glosa del título devuelta a su sitio ==
+AD VESPERAS: HYMNUS REDEMPTÓRUM ← «himno de los redimidos»
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v5: מלושני → מְלָושְׁנִ֬י (ketiv con las vocales de la qere, como en el códice)

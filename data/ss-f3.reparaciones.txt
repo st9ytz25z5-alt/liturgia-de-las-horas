@@ -28,3 +28,16 @@ AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v13: בֹּ֙קֶר֙ → בֹּ֨קֶר֙ (Isa.38.13)
+
+== Ketiv/qere escritas como en el códice ==
+AD VESPERAS v: וְ֭צוּרָם → וְ֭צֻירָם (ketiv con las vocales de la qere, como en el códice)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD VESPERAS: difficíle → diffícile
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Isa.38.13: repuesta la línea que faltaba «כֵּ֥ן יְשַׁבֵּ֖ר כָּל־עַצְמוֹתָ֑י» (copiada de ps2-f3.json)
+AD LAUDES MATUTINAS — Ps.43.4: repuesta la línea que faltaba «אֶל־אֵל֮ שִׂמְחַ֪ת גִּ֫ילִ֥י» (copiada de ps2-f3.json)
+AD LAUDES MATUTINAS — Ps.43.1: repuesta la línea que faltaba «מִגּ֥וֹי לֹא־חָסִ֑יד» (copiada de ps2-f3.json)
+AD HORAM MEDIAM — Ps.53.5: repuesta la línea que faltaba «אֹכְלֵ֣י עַ֭מִּי אָ֣כְלוּ לֶ֑חֶם» (copiada de 2026-12-01.json)
+AD VESPERAS — Ps.49.11: repuesta la línea que faltaba «יַ֤חַד כְּסִ֣יל וָבַ֣עַר יֹאבֵ֑דוּ» (copiada de ps2-f3.json)

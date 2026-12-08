@@ -90,3 +90,19 @@ AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת י�
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v: מַדּ֙וּעַ֙ → מַדּ֨וּעַ֙ (Jer.14.19)
 AD HORAM MEDIAM v16: וּ֖לְשׁוֹנִי → וּ֭לְשׁוֹנִי (Ps.22.16)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v4: הֶ֭רֶב → הֶ֭רֶבה (Ps.51.4, ketiv con las vocales de la qere)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.100.3: repuesta la línea que faltaba «הֽוּא־עָ֭שָׂנוּ וְלֹ֣א אֲנַ֑חְנוּ» (copiada de ps1-f6.json)
+AD LAUDES MATUTINAS — Jer.14.19: repuesta la línea que faltaba «וְאֵ֥ין לָ֖נוּ מַרְפֵּ֑א» (copiada de ps3-f6.json)
+AD LAUDES MATUTINAS — Jer.14.17: repuesta la línea que faltaba «וְאַל־תִּדְמֶ֑ינָה» (copiada de ps3-f6.json)
+AD HORAM MEDIAM — Ps.22.30: repuesta la línea que faltaba «לְפָנָ֣יו יִ֭כְרְעוּ כָּל־יוֹרְדֵ֣י עָפָ֑ר» (copiada de pas-7f6.json)
+AD HORAM MEDIAM — Ps.22.27: repuesta la línea que faltaba «יְהַֽלְל֣וּ יְ֭הוָה דֹּ֣רְשָׁ֑יו» (copiada de pas-7f6.json)
+AD HORAM MEDIAM — Ps.22.25: repuesta la línea que faltaba «וְלֹא־הִסְתִּ֣יר פָּנָ֣יו מִמֶּ֑נּוּ» (copiada de pas-7f6.json)
+AD VESPERAS — Ps.135.7: repuesta la línea que faltaba «בְּרָקִ֣ים לַמָּטָ֣ר עָשָׂ֑ה» (copiada de epifania.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Jer.14.21: repuesta la línea que faltaba «אַל־תְּנַבֵּ֖ל כִּסֵּ֣א כְבוֹדֶ֑ךָ» (copiada de ps3-f6.json)
+AD HORAM MEDIAM — Ps.22.24: repuesta la línea que faltaba «כָּל־זֶ֣רַע יַעֲקֹ֣ב כַּבְּד֑וּהוּ» (copiada de pas-7f6.json)

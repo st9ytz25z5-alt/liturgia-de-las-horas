@@ -43,3 +43,6 @@ nav-1227 p3535 Ps.149.4: PDF «בְּעַֹ» → WLC «בְּעַמּ֑וֹ» (
 nav-1227 p3535 Ps.149.5: PDF «יַעְלְ» → WLC «יַעְלְז֣וּ» (2 letra(s) ausentes en el PDF)
 nav-1227 p3535 Ps.149.5: PDF «יְ֝רַנְּנ֗» → WLC «יְ֝רַנְּנ֗וּ» (1 letra(s) ausentes en el PDF)
 nav-1227 p3536 Ps.149.7: PDF «תּֽ֝וֹת» → WLC «תּֽ֝וֹכֵחֹ֗ת» (2 letra(s) ausentes en el PDF)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)

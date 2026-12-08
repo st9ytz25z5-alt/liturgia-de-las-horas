@@ -40,3 +40,15 @@ AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.4.29)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v: צְבָאָֽיו → צְבָאָֽו (Ps.148.2, ketiv con las vocales de la qere)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD II VESPERAS: misericórdiarum → misericordiárum
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.93.1: repuesta la línea que faltaba «לָבֵ֣שׁ יְ֭הוָה עֹ֣ז הִתְאַזָּ֑ר» (copiada de 2026-12-13.json)
+AD HORAM MEDIAM — Ps.118.27: repuesta la línea que faltaba «אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים» (copiada de 2026-12-06.json)
+AD II VESPERAS — Ps.111.10: repuesta la línea que faltaba «שֵׂ֣כֶל ט֭וֹב לְכָל־עֹשֵׂיהֶ֑ם» (copiada de 2026-12-13.json)
+AD II VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)

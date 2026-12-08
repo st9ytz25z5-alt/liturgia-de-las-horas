@@ -40,3 +40,20 @@ AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)
 AD HORAM MEDIAM v: וּמְעוֹנָת֣וֹ → וּמְע֖וֹנָת֣וֹ (Ps.76.3)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v: וּנְצוּרֵ֥י → וּנְצֻירֵ֥י (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD I VESPERAS — Ps.135.7: repuesta la línea que faltaba «בְּרָקִ֣ים לַמָּטָ֣ר עָשָׂ֑ה» (copiada de epifania.json)
+AD HORAM MEDIAM — Ps.7.9: repuesta la línea que faltaba «שָׁפְטֵ֥נִי יְהוָ֑ה» (copiada de pas-w5-f2.json)
+AD HORAM MEDIAM — Ps.7.7: repuesta la línea que faltaba «הִ֭נָּשֵׂא בְּעַבְר֣וֹת צוֹרְרָ֑י» (copiada de pas-w5-f2.json)
+AD HORAM MEDIAM — Ps.7.6: repuesta la línea que faltaba «וְיִרְמֹ֣ס לָאָ֣רֶץ חַיָּ֑י» (copiada de pas-w5-f2.json)
+AD HORAM MEDIAM — Ps.19.14: repuesta la línea que faltaba «אָ֣ז אֵיתָ֑ם» (copiada de 2026-12-25.json)
+AD HORAM MEDIAM — Ps.19.10: repuesta la línea que faltaba «מִֽשְׁפְּטֵי־יְהוָ֥ה אֱמֶ֑ת» (copiada de 2026-12-25.json)
+AD HORAM MEDIAM — Ps.23.4: repuesta la línea que faltaba «כִּי־אַתָּ֥ה עִמָּדִ֑י» (copiada de ps2-dom.json)
+AD HORAM MEDIAM — Ps.118.27: repuesta la línea que faltaba «אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים» (copiada de 2026-12-06.json)
+AD II VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.19.15: repuesta la línea que faltaba «וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ» (copiada de 2026-12-25.json)

@@ -1,0 +1,10 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v11: סבבוני → סְבָב֑וּנֻי (Ps.17.11)
+AD HORAM MEDIAM v: וצפינך → וּֽצְפֻינְךָ֮ (Ps.17.14)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD HORAM MEDIAM v9: בַּמֶּ֣ה יְזַכֶּה־נַּ֭עַר אֶת־אׇרְח֑וֹ ← «¿cómo purificará el joven | su sendero?» (como en otros días)
+AD HORAM MEDIAM v9: מִפְּנֵ֣י רְ֭שָׁעִים ז֣וּ שַׁדּ֑וּנִי ← «de los malvados | que me despojan» (como en otros días)
+AD HORAM MEDIAM v13: קוּמָ֤ה יְהוָ֗ה קַדְּמָ֣ה פָ֭נָיו הַכְרִיעֵ֑הוּ ← «levántate, YHWH | sal a su encuentro | derríbalo» (como en otros días)

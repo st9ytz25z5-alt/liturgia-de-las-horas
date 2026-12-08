@@ -78,3 +78,13 @@ trinidad p2011 Ps.114.2: PDF «לְקָדְֹ» → WLC «לְקָדְשׁ֑וֹ
 trinidad p2011 Ps.114.4: PDF «רָקְּ» → WLC «רָקְד֣וּ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 trinidad p2011 Ps.114.6: PDF «תִּרְקְ» → WLC «תִּרְקְד֣וּ» (2 letra(s) ausentes en el PDF)
 trinidad p2011 Ps.114.8: PDF «חַ֝לָּמִ֗י» → WLC «חַ֝לָּמִ֗ישׁ» (1 letra(s) ausentes en el PDF)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD I VESPERAS v: כְּ֝פ֗וֹר כָּאֵ֥פֶר יְפַזֵּֽר׃ ← «esparce la escarcha como ceniza» (como en otros días)
+AD LAUDES MATUTINAS v7: אִם־זְכַרְתִּ֥יךָ עַל־יְצוּעָ֑י ← «cuando te recuerdo | en mi lecho» (como en otros días)
+AD HORAM MEDIAM v: כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃ ← «porque su amor fiel es eterno» (como en otros días)
+AD HORAM MEDIAM v28: אֵלִ֣י אַתָּ֣ה וְאוֹדֶ֑ךָּ ← «tú eres mi Dios | y te daré gracias» (como en otros días)
+

@@ -81,3 +81,14 @@ pentecostes p1944 Ps.114.2: PDF «לְקָדְֹ» → WLC «לְקָדְשׁ֑�
 pentecostes p1944 Ps.114.4: PDF «רָקְ» → WLC «רָקְד֣וּ» (2 letra(s) ausentes en el PDF)
 pentecostes p1944 Ps.114.6: PDF «תִּרְקְ» → WLC «תִּרְקְד֣וּ» (2 letra(s) ausentes en el PDF)
 pentecostes p1945 Ps.114.8: PDF «חַ֝לָּמִ֗י» → WLC «חַ֝לָּמִ֗ישׁ» (1 letra(s) ausentes en el PDF)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD LAUDES MATUTINAS v4: כִּי־ט֣וֹב חַ֭סְדְּךָ מֵֽחַיִּ֗ים ← «porque | tu amor fiel es mejor que la vida» (como en otros días)
+AD LAUDES MATUTINAS v: תְּ֝הִלָּת֗וֹ בִּקְהַ֥ל חֲסִידִֽים׃ ← «su alabanza | en la asamblea de los fieles» (como en otros días)
+AD LAUDES MATUTINAS v: וְ֝נִכְבְּדֵיהֶ֗ם בְּכַבְלֵ֥י בַרְזֶֽל׃ ← «y a sus nobles | con cadenas de hierro» (como en otros días)
+AD HORAM MEDIAM v27: אֵ֤ל ׀ יְהוָה֮ וַיָּ֪אֶר לָ֥נוּ ← «YHWH es Dios | y nos ilumina» (como en otros días)
+AD II VESPERAS v: עַל־דִּ֝בְרָתִ֗י מַלְכִּי־צֶֽדֶק׃ ← «según el orden de Melquisedec» (como en otros días)
+
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD I VESPERAS — Ps.147.5: añadida al final de la línea la palabra que faltaba «כֹּ֑חַ»

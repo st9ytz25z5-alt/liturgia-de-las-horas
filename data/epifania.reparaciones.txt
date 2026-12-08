@@ -96,3 +96,15 @@ epifania p1649 Ps.112.2: PDF «זַרְעֹ֑» → WLC «זַרְע֑וֹ» (1 
 epifania p1650 Ps.112.2: PDF «דּ֖וֹר» → WLC «דּ֭וֹר» (1 letra(s) con marcas distintas)
 epifania p1650 Ps.112.3: PDF «בְּבֵיֹ» → WLC «בְּבֵית֑וֹ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 epifania p1650 Ps.112.4: PDF «א֖וֹר» → WLC «א֭וֹר» (1 letra(s) con marcas distintas)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: ונצירי → וּנְצֻירֵ֥י (Isa.49.6)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD LAUDES MATUTINAS v6: רוֹמְמ֣וֹת אֵ֭ל בִּגְרוֹנָ֑ם ← «las alabanzas de Dios en su garganta» (como en otros días)
+AD HORAM MEDIAM v7: בְּי֣וֹם צָ֭רָתִ֥י אֶקְרָאֶ֗ךָּ ← «en el día del peligro te llamo» (como en otros días)
+AD HORAM MEDIAM v7: יִרְעַ֣ם הַ֭יָּם וּמְלֹא֑וֹ ← «retumbe el mar y cuanto lo llena» (como en otros días)
+AD II VESPERAS v1: נְאֻ֤ם יְהוָ֨ה ׀ לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י ← «oráculo de YHWH | a mi Señor | siéntate a mi derecha» (como en otros días)
+AD II VESPERAS v2: גִּבּ֣וֹר בָּ֭אָרֶץ יִהְיֶ֣ה זַרְע֑וֹ ← «su linaje será poderoso en la tierra» (como en otros días)
+AD II VESPERAS v9: פִּזַּ֤ר ׀ נָ֘תַ֤ן לָאֶבְיוֹנִ֗ים צִ֭דְקָתוֹ עֹמֶ֣דֶת לָעַ֑ד ← «reparte limosna a los pobres | su justicia permanece para siempre» (como en otros días)
+

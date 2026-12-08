@@ -52,3 +52,17 @@ AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD HORAM MEDIAM v: ת֝֗וֹרָתְךָ֗ → תֽ֝וֹרָתְךָ֗ (Ps.119.153)
 AD HORAM MEDIAM v: לְבָבְךָ → לְבָבְךָ֖ (Deut.30.2)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v: לְמַעֲנִיתָֽם → לְמַעֲנִותָֽם (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Isa.66.12: repuesta la línea que faltaba «וּכְנַ֧חַל שׁוֹטֵ֛ף כְּב֥וֹד גּוֹיִ֖ם» (copiada de ps4-f5.json)
+AD LAUDES MATUTINAS — Ps.143.8: repuesta la línea que faltaba «הוֹדִיעֵ֗נִי דֶּֽרֶךְ־ז֥וּ אֵלֵ֑ךְ» (copiada de comp-f3.json)
+AD LAUDES MATUTINAS — Ps.143.7: repuesta la línea que faltaba «אַל־תַּסְתֵּ֣ר פָּנֶ֣יךָ מִמֶּ֑נִּי» (copiada de 2026-12-02.json)
+AD LAUDES MATUTINAS — Ps.143.5: repuesta la línea que faltaba «הָגִ֥יתִי בְכָל־פָּעֳלֶ֑ךָ» (copiada de comp-f3.json)
+AD LAUDES MATUTINAS — Ps.143.3: repuesta la línea que faltaba «דִּכָּ֣א לָ֭אָרֶץ חַיָּתִ֑י» (copiada de comp-f3.json)
+AD VESPERAS — Ps.144.7: repuesta la línea que faltaba «פְּצֵ֣נִי וְ֭הַצִּילֵנִי מִמַּ֣יִם רַבִּ֑ים» (copiada de ps4-f3.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.143.1: repuesta la línea que faltaba «הַאֲזִ֥ינָה אֶל־תַּחֲנוּנַ֑י» (copiada de comp-f3.json)

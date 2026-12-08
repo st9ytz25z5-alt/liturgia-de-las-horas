@@ -85,3 +85,4 @@ ascension p1880 Ps.47.6: PDF «יְ֝הוָ֗ה» → WLC «יְ֝הֹוָ֗ה»
 ascension p1880 Ps.47.7: PDF «זַמֵּ֑רּ» → WLC «זַמֵּ֑רוּ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 ascension p1880 Ps.47.7: PDF «לְמַלְכֵּ֣נ» → WLC «לְמַלְכֵּ֣נוּ» (1 letra(s) ausentes en el PDF)
 ascension p1880 Ps.47.10: PDF «נֶאֱסָ֗פ» → WLC «נֶאֱסָ֗פוּ» (1 letra(s) ausentes en el PDF)
+

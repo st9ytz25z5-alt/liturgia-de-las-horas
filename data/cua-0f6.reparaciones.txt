@@ -17,3 +17,15 @@ AD LAUDES MATUTINAS v: לַמָּ֨וֶת → לַמָּ֨וֶת֙ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v4: הֶ֭רֶב → הֶ֭רֶבה (Ps.51.4, ketiv con las vocales de la qere)
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v: וּ֝מִדְּבָרְךָ֗ → וּ֝מִדְּבָרְיךָ֗ (ketiv con las vocales de la qere, como en el códice)
+AD VESPERAS v: וּגְדוּלָּתְךָ֥ → וּגְדוּלָּתְיךָ֥ (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.140.6: repuesta la línea que faltaba «וַחֲבָלִ֗ים פָּ֣רְשׂוּ רֶ֭שֶׁת לְיַד־מַעְגָּ֑ל» (copiada de pas-w4-f6.json)
+AD HORAM MEDIAM — Ps.140.5: repuesta la línea que faltaba «מֵאִ֣ישׁ חֲמָסִ֣ים תִּנְצְרֵ֑נִי» (copiada de cua-0f6.json)
+AD HORAM MEDIAM — Ps.133.2: repuesta la línea que faltaba «יֹרֵ֗ד עַֽל־הַזָּקָ֥ן זְקַֽן־אַהֲרֹ֑ן» (copiada de pas-w4-f6.json)

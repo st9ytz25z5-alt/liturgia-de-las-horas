@@ -52,3 +52,13 @@ AD HORAM MEDIAM v: חֲמָתְךָ → חֲמָתְךָ֖ (Jer.18.20)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD HORAM MEDIAM v: חֲמָתְךָ → חֲמָתְךָ֖ (Jer.18.20)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.19.5: repuesta la línea que faltaba «וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם» (copiada de ascension.json)
+AD LAUDES MATUTINAS — Ps.42.9: repuesta la línea que faltaba «וּ֭בַלַּיְלָה שִׁירֹ֣ה עִמִּ֑י» (copiada de ps2-f2.json)
+AD HORAM MEDIAM — Jer.31.3: repuesta la línea que faltaba «מֵרָח֕וֹק יְהוָ֖ה נִרְאָ֣ה לִ֑י» (copiada de sagrado-corazon.json)
+AD HORAM MEDIAM — Ps.40.6: repuesta la línea que faltaba «נִֽפְלְאֹתֶ֥יךָ וּמַחְשְׁבֹתֶ֗יךָ אֵ֫לֵ֥ינוּ» (copiada de pas-w2-f2.json)
+AD VESPERAS — Ps.45.5: repuesta la línea que faltaba «עַֽל־דְּבַר־אֱ֭מֶת וְעַנְוָה־צֶ֑דֶק» (copiada de pas-w4-sab.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.19.7: repuesta la línea que faltaba «וּתְקוּפָת֥וֹ עַל־קְצוֹתָ֑ם» (copiada de ascension.json)

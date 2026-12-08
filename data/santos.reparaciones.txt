@@ -1,0 +1,21 @@
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+05-03|Ss. Philippi et Iacobi, apostolorum (Festum): Moýses → Móyses
+05-03|Ss. Philippi et Iacobi, apostolorum (Festum): mansérint → mánserint
+07-03|S. Thomæ, apostoli (Festum): festivítate → festivitáte
+07-13|S. Teresiæ a Iesu de Los Andes, virginis (in Chilia) (Festum): própinquam → propínquam
+07-13|S. Teresiæ a Iesu de Los Andes, virginis (in Chilia) (Festum): téneritúdo → teneritúdo
+07-13|S. Teresiæ a Iesu de Los Andes, virginis (in Chilia) (Festum): homínum → hóminum
+07-13|S. Teresiæ a Iesu de Los Andes, virginis (in Chilia) (Festum): própinqua → propínqua
+07-25|S. Iacobi, apostoli (Festum): Quícumque → Quicúmque
+08-11|S. Claræ, virginis (Memoria): paupértate → paupertáte
+09-03|S. Gregorii Magni, papæ et Ecclesiæ doctoris (Memoria): regímen → régimen
+09-27|S. Vincentii de Paul, presbyteri (Memoria): paupérum → páuperum
+10-18|S. Lucæ, evangelistæ (Festum): dulcedínem → dulcédinem
+11-10|S. Leonis Magni, papæ et Ecclesiæ doctoris (Memoria): permánens → pérmanens
+11-17|S. Elisabeth Hungariæ, religiosæ (Memoria): indígentibus → indigéntibus
+11-24|Ss. Andreæ Dũng-Lạc, presbyteri, et sociorum, martyrum (Memoria): sanguínis → sánguinis
+
+== Revisión del latín y del griego (a mano) ==
+07-13|S. Teresiæ a Iesu de Los Andes, virginis (in Chilia) (Festum): virgínalis → virginális (acento)
+11-22|S. Cæciliæ, virginis et martyris (Memoria): aurórafinem → auróra finem (palabras pegadas)

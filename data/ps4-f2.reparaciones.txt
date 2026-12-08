@@ -1,0 +1,15 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: לָ֝עֶ֗רֶב יְמוֹלֵ֥ל וְיָבֵֽשׁ׃ ← «por la tarde se marchita y se seca» (como en otros días)
+AD LAUDES MATUTINAS v: יָרִ֨יעַ֙ אַף־יַצְרִ֔יחַ עַל־אֹיְבָ֖יו יִתְגַּבָּֽר׃ ← «lanza el grito de guerra, ruge | se muestra valiente contra sus enemigos» (como en otros días)
+AD LAUDES MATUTINAS v2: שֶׁ֣֭עֹֽמְדִים בְּבֵ֣ית יְהוָ֑ה ← «que están en la casa de YHWH» (como en otros días)
+AD LAUDES MATUTINAS v: מֵ֝אָדָ֗ם עַד־בְּהֵמָֽה׃ ← «desde el hombre hasta el ganado» (como en otros días)
+AD HORAM MEDIAM v135: פָּ֭נֶיךָ הָאֵ֣ר בְּעַבְדֶּ֑ךָ ← «haz brillar tu rostro sobre tu siervo» (como en otros días)
+AD HORAM MEDIAM v: וּכְאַחַ֖ד הַשָּׂרִ֣ים תִּפֹּֽלוּ׃ ← «caerán como cualquier príncipe» (como en otros días)
+AD VESPERAS v: כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃ ← «porque su amor fiel es eterno» (como en otros días)
+AD VESPERAS v: כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃ ← «porque su amor fiel es eterno» (como en otros días)
+AD VESPERAS v: כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃ ← «porque su amor fiel es eterno» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v8: שת → שַׁתָּ֣ (ketiv con las vocales de la qere, como en el códice)

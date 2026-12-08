@@ -23,3 +23,6 @@ AD LAUDES MATUTINAS v: שִׁ֣ירו → שִׁ֣ירוּ (acento)
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)
 AD HORAM MEDIAM v33: חֻקֶּ֑יךָ → חֻקֶּ֗יךָ (Ps.119.33)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.96.10: repuesta la línea que faltaba «אַף־תִּכּ֣וֹן תֵּ֭בֵל בַּל־תִּמּ֑וֹט» (copiada de 2026-12-13.json)

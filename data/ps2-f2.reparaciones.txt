@@ -1,0 +1,16 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v16: דבריך → דְבָֽרְיךָ֙ (Jer.15.16)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v2: הַשָּׁמַ֗יִם מְֽסַפְּרִ֥ים כְּבֽוֹד־אֵ֑ל ← «los cielos | cuentan la gloria de Dios» (como en otros días)
+AD HORAM MEDIAM v: אֲשֶׁ֣ר אָהָֽבְתִּי׃ ← «que amo» (como en otros días)
+AD HORAM MEDIAM v: אֱמוּנָתְךָ֣ וּתְשׁוּעָתְךָ֣ אָמָ֑רְתִּי ← «he proclamado tu fidelidad y tu salvación»
+AD VESPERAS v8: אָהַ֣בְתָּ צֶּדֶק֮ וַתִּשְׂנָ֫א רֶ֥שַׁע ← «amas la justicia y odias la maldad» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v: שירה → שִׁירֹ֣ה (ketiv con las vocales de la qere, como en el códice)
+
+== Revisión del latín y del griego (a mano) ==
+AD LAUDES MATUTINAS: glosa «llamado con tu nombre» devuelta a su línea (Eclo 36,11)

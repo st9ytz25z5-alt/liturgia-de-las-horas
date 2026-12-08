@@ -69,3 +69,8 @@ Hab 3,2: בְּרֹ֖ גֶזרַ חֵ֥ם → בְּרֹ֖גֶז רַחֵ֥ם (r
 == Ortografía igualada al WLC (tools/acentos.py --exacto) ==
 AD HORAM MEDIAM v: מִּֽמִּתְקוֹמְמַ֥י → מִּמִתְקוֹמְמַ֥י (Ps.59.2)
 AD HORAM MEDIAM v4: עַזִּ֑ים → עַזִ֑ים (Ps.59.4)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v4: הֶ֭רֶב → הֶ֭רֶבה (Ps.51.4, ketiv con las vocales de la qere)
+AD HORAM MEDIAM v: וְ֝יֹדְעֵ֗י → וְֹ֝ידְעֵ֗ו (Ps.119.79, ketiv con las vocales de la qere)
+AD HORAM MEDIAM v11: חַסְדִּ֣י → חַסְדִּ֣ו (Ps.59.11, ketiv con las vocales de la qere)

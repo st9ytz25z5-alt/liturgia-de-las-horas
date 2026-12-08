@@ -75,3 +75,20 @@ AD LAUDES MATUTINAS v: יָרִ֙יעַ֙ → יָרִ֨יעַ֙ (Isa.42.13)
 AD LAUDES MATUTINAS v14: הֶחֱשֵׁ֙יתִי֙ → הֶחֱשֵׁ֨יתִי֙ (Isa.42.14)
 AD LAUDES MATUTINAS v16: בְּדֶ֙רֶךְ֙ → בְּדֶ֨רֶךְ֙ (Isa.42.16)
 Ps 136,1: ה֣וֹדוּ → הוֹד֣וּ (revisión a mano)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v8: שַׁתָּ֣ה → שַׁתָּ֣ (Ps.90.8, ketiv con las vocales de la qere)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v135: פָּ֭נֶיךָ הָאֵ֣ר בְּעַבְדֶּ֑ךָ ← «haz brillar tu rostro sobre tu siervo» (como en otros días)
+AD HORAM MEDIAM v: וּכְאַחַ֖ד הַשָּׂרִ֣ים תִּפֹּֽלוּ׃ ← «caerán como cualquier príncipe» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.135.7: repuesta la línea que faltaba «בְּרָקִ֣ים לַמָּטָ֣ר עָשָׂ֑ה» (copiada de epifania.json)
+AD LAUDES MATUTINAS — Isa.42.16: repuesta la línea que faltaba «בִּנְתִיב֥וֹת לֹֽא־יָדְע֖וּ אַדְרִיכֵ֑ם» (copiada de ps4-f2.json)
+AD LAUDES MATUTINAS — Isa.42.13: repuesta la línea que faltaba «כְּאִ֥ישׁ מִלְחָמ֖וֹת יָעִ֣יר קִנְאָ֑ה» (copiada de ps4-f2.json)
+AD LAUDES MATUTINAS — Ps.90.4: repuesta la línea que faltaba «כְּי֣וֹם אֶ֭תְמוֹל כִּ֣י יַעֲבֹ֑ר» (copiada de ps4-f2.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Isa.42.10: repuesta la línea que faltaba «תְּהִלָּת֖וֹ מִקְצֵ֣ה הָאָ֑רֶץ» (copiada de ps4-f2.json)
+AD LAUDES MATUTINAS — Ps.90.10: repuesta la línea que faltaba «וְאִ֤ם בִּגְבוּרֹ֨ת׀ שְׁמ֘וֹנִ֤ים שָׁנָ֗ה» (copiada de ps4-f2.json)

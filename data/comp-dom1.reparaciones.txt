@@ -1,0 +1,3 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD COMPLETORIUM v: יְהוָ֥ה יִ֝שְׁמַ֗ע בְּקׇרְאִ֥י אֵלָֽיו׃ ← «YHWH escucha cuando lo invoco»

@@ -1,0 +1,22 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v12: אזכיר → אֶזְכֹּ֥יר (Ps.77.12)
+AD LAUDES MATUTINAS v: ולא → וְלֹ֥א (1Sam.2.3)
+AD LAUDES MATUTINAS v9: חסידו → חֲסִידָו֙ (1Sam.2.9)
+AD LAUDES MATUTINAS v10: מריבו → מְרִיבָ֗ו (1Sam.2.10)
+AD LAUDES MATUTINAS v10: עלו → עָלָו֙ (1Sam.2.10)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD HORAM MEDIAM v: לֹֽא־מְ֭שַׂנְאִי עָלַ֣י הִגְדִּ֑יל וְאֶסָּתֵ֥ר מִמֶּֽנּוּ׃ ← «si mi adversario se alzara contra mí | me escondería de él» (como en otros días)
+AD HORAM MEDIAM v: חִלֵּ֥ל בְּרִיתֽוֹ׃ ← «viola su alianza» (como en otros días)
+AD HORAM MEDIAM v: שָׁמֹ֤עַ בֵּין־אֲחֵיכֶם֙ וּשְׁפַטְתֶּ֣ם צֶ֔דֶק ← «escuchad las causas de vuestros hermanos y juzguen con justicia»
+
+== Glosas divididas a mano ==
+AD HORAM MEDIAM: שָׁמֹ֤עַ בֵּין־אֲחֵיכֶם֙ וּשְׁפַטְתֶּ֣ם צֶ֔דֶק → glosa por partes (orden corregido)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v20: ושביליך → וּֽ֭שְׁבִֽילְיךָ (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.77.12: añadida al final de la línea la palabra que faltaba «יָ֑הּ»

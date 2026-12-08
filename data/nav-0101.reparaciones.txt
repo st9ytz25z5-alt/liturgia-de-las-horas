@@ -62,3 +62,17 @@ nav-0101 p1582 Ps.122.8: PDF «וְעָ֑י» → WLC «וְרֵעָ֑י» (1 le
 nav-0101 p1583 Ps.122.9: PDF «אֱלֹהֵ֑ינּ» → WLC «אֱלֹהֵ֑ינוּ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 nav-0101 p1585 Ps.127.1: PDF «בֹּ֑» → WLC «בּ֑וֹ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 nav-0101 p1585 Ps.127.5: PDF «יֵבֹ֑» → WLC «יֵבֹ֑שׁוּ» (2 letra(s) ausentes en el PDF)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD I VESPERAS v: עִ֝֗ם נְדִיבֵ֥י עַמּֽוֹ׃ ← «con los príncipes de su pueblo» (como en otros días)
+AD LAUDES MATUTINAS v7: אִם־זְכַרְתִּ֥יךָ עַל־יְצוּעָ֑י ← «cuando te recuerdo | en mi lecho» (como en otros días)
+AD LAUDES MATUTINAS v: וְיֶ֣תֶר אֶחָ֔יו יְשׁוּב֖וּן עַל־בְּנֵ֥י יִשְׂרָאֵֽל׃ ← «volverá a los hijos de Israel y el resto de sus hermanos»
+
+== Glosas divididas a mano ==
+AD LAUDES MATUTINAS: וְיֶ֣תֶר אֶחָ֔יו יְשׁוּב֖וּן עַל־בְּנֵ֥י יִשְׂרָאֵֽל׃ → glosa por partes (orden corregido)
+
+== Glosa del título devuelta a su sitio ==
+AD II VESPERAS: DE DEO SALVATÓRE ← «Dios salvador»

@@ -48,3 +48,22 @@ AD VESPERAS v: שָׁ֗לוֹם → שָׁ֝ל֗וֹם (Ps.72.7)
 
 == Ortografía igualada al WLC (a mano) ==
 AD LAUDES MATUTINAS v14: מִיָּ֑עַר → ayin suspendida, como en el códice (Ps.80.14)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v7: יצפינו → יִצְפֹּ֗ינוּ (Ps.56.7)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v9: נֹדִי֮ סָפַ֪רְתָּ֫ה אָ֥תָּה שִׂ֣ימָה דִמְעָתִ֣י בְנֹאדֶ֑ךָ ← «tú has contado los pasos de mi destierro | recoge mis lágrimas en tu odre» (como en otros días)
+AD HORAM MEDIAM v: עַ֖ל כׇּל־הָאָ֣רֶץ כְּבוֹדֶֽךָ׃ ← «sobre toda la tierra tu gloria» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v: מוּדַ֥עַת → מֻידַ֥עַת (ketiv con las vocales de la qere, como en el códice)
+AD VESPERAS v17: יִנּ֪וֹן → יִנֹּ֪ין (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.81.6: repuesta la línea que faltaba «בְּ֭צֵאתוֹ עַל־אֶ֣רֶץ מִצְרָ֑יִם» (copiada de ps2-f5.json)
+AD LAUDES MATUTINAS — Isa.12.4: repuesta la línea que faltaba «הוֹד֤וּ לַֽיהוָה֙ קִרְא֣וּ בִשְׁמ֔וֹ» (copiada de ps2-f5.json)
+AD LAUDES MATUTINAS — Ps.80.15: repuesta la línea que faltaba «הַבֵּ֣ט מִשָּׁמַ֣יִם וּרְאֵ֑ה» (copiada de pas-7f5.json)
+AD LAUDES MATUTINAS — Ps.80.3: repuesta la línea que faltaba «עוֹרְרָ֥ה אֶת־גְּבֽוּרָתֶ֑ךָ» (copiada de pas-7f5.json)
+AD VESPERAS — Ps.72.16: repuesta la línea que faltaba «יִרְעַ֣שׁ כַּלְּבָנ֣וֹן פִּרְי֑וֹ» (copiada de ps2-f5.json)
+AD VESPERAS — Ps.72.15: repuesta la línea que faltaba «וְיִתְפַּלֵּ֣ל בַּעֲד֣וֹ תָמִ֑יד» (copiada de ps2-f5.json)

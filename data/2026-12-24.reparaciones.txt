@@ -115,3 +115,13 @@ nativ p1521 Ps.130.8: PDF «כֹּ֗ל» → WLC «מִ֝כֹּ֗ל» (1 letra(s
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD HORAM MEDIAM v: ם׃ִָֽלָׁבִּירוּש → בִּירוּשָׁלִָֽם׃
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: למענותם → לְמַעֲנִותָֽם (Ps.129.3)
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v5: יֵ֭בֹשׁוּ וְיִסֹּ֣גוּ אָח֑וֹר ← «retrocedan avergonzados» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.118.27: repuesta la línea que faltaba «אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים» (copiada de 2026-12-06.json)

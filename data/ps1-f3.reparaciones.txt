@@ -1,0 +1,17 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: ירא → יִרְאֶ (Jer.17.8)
+AD HORAM MEDIAM v15: מפניים → מִפְּנִיים (Prov.3.15)
+AD HORAM MEDIAM v: וידו → וְיָדָ֥ו (Job.5.18)
+AD VESPERAS v: יגיל → יָּ֥גֶיל (Ps.21.2)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: בְּנֵ֥בֶל עָ֝שׂ֗וֹר זַמְּרוּ־לֽוֹ׃ ← «con el arpa de diez cuerdas | cántenle» (como en otros días)
+AD LAUDES MATUTINAS v: הֽוּא־צִ֝וָּ֗ה וַֽיַּעֲמֹֽד׃ ← «él lo mandó | y surgió» (como en otros días)
+AD LAUDES MATUTINAS v: גִּ֝בּ֗וֹר לֹֽא־יִנָּצֵ֥ל בְּרָב־כֹּֽחַ׃ ← «el guerrero | no se libra | por su mucha fuerza» (como en otros días)
+AD HORAM MEDIAM v: וְ֝אָדָ֗ם יָפִ֥יק תְּבוּנָֽה׃ ← «y el hombre que alcanza la inteligencia»
+AD VESPERAS v2: יַֽעַנְךָ֣ יְ֭הוָה בְּי֣וֹם צָרָ֑ה ← «que YHWH te responda | en el día de la angustia» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v6: דרשו → דֹּרְשָׁ֑ו (ketiv con las vocales de la qere, como en el códice)

@@ -1,0 +1,3 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD COMPLETORIUM v4: שַׂ֭מֵּחַ נֶ֣פֶשׁ עַבְדֶּ֑ךָ ← «alegra el alma de tu siervo» (como en otros días)

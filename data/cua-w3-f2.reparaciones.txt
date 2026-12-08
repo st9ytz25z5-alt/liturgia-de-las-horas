@@ -90,3 +90,16 @@ AD LAUDES MATUTINAS v: ם׃ִָֽלָׁוּדְבַר־יְהוָ֖ה מִירו
 AD LAUDES MATUTINAS v4: לָה → לָהּ֮ (Ps.84.4)
 AD LAUDES MATUTINAS v: וְיֹרֵ֙נוּ֙ → וְיֹרֵ֨נוּ֙ (Isa.2.3)
 AD VESPERAS v: נַ֝֗חְלָה → נַ֗֜חְלָה (Ps.124.4)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD HORAM MEDIAM v20: הִרְאִיתַ֨נִי → הִרְאִיתַ֨נִו (Ps.71.20, ketiv con las vocales de la qere)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.96.10: repuesta la línea que faltaba «אַף־תִּכּ֣וֹן תֵּ֭בֵל בַּל־תִּמּ֑וֹט» (copiada de 2026-12-13.json)
+AD LAUDES MATUTINAS — Isa.2.3: repuesta la línea que faltaba «אֶל־בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב» (copiada de ps3-f2.json)
+AD LAUDES MATUTINAS — Ps.84.12: repuesta la línea que faltaba «חֵ֣ן וְ֭כָבוֹד יִתֵּ֣ן יְהוָ֑ה» (copiada de ps3-f2.json)
+AD LAUDES MATUTINAS — Ps.84.11: repuesta la línea que faltaba «בָּחַ֗רְתִּי הִ֭סְתּוֹפֵף בְּבֵ֣ית אֱלֹהַ֑י» (copiada de ps3-f2.json)
+AD LAUDES MATUTINAS — Ps.84.4: repuesta la línea que faltaba «אֲשֶׁר־שָׁ֪תָה אֶפְרֹ֫חֶ֥יהָ» (copiada de ps3-f2.json)
+AD HORAM MEDIAM — Ps.71.20: repuesta la línea que faltaba «תָּשׁ֥וּב תְּחַיֵּ֑ינִו» (copiada de pas-7f2.json)
+AD HORAM MEDIAM — Ps.71.19: repuesta la línea que faltaba «אֲשֶׁר־עָשִׂ֥יתָ גְדֹל֑וֹת» (copiada de pas-7f2.json)
+AD HORAM MEDIAM — Ps.71.3: repuesta la línea que faltaba «צִוִּ֥יתָ לְהוֹשִׁיעֵ֑נִי» (copiada de pas-7f2.json)

@@ -1,0 +1,11 @@
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD I VESPERAS v: וּבַל־אֶ֝לְחַ֗ם בְּמַנְעַמֵּיהֶֽם׃ ← «y que no pruebe sus manjares» (como en otros días)
+AD I VESPERAS v6: זָעַ֥קְתִּי אֵלֶ֗יךָ יְה֫וָ֥ה אָ֭מַרְתִּי אַתָּ֣ה מַחְסִ֑י ← «a ti clamo, YHWH | digo: tú eres mi refugio» (como en otros días)
+AD INVITATORIUM v: וַאֲנַ֤חְנוּ עַ֣ם מַ֭רְעִיתוֹ וְצֹ֣אן יָד֑וֹ ← «y nosotros | el pueblo que él pastorea | y el rebaño de su mano» (como en otros días)
+AD HORAM MEDIAM v: עָנָ֖נִי בַמֶּרְחָ֣ב יָֽהּ׃ ← «me respondió | Yah, dándome holgura» (como en otros días)
+AD HORAM MEDIAM v22: אֶ֭בֶן מָאֲס֣וּ הַבּוֹנִ֑ים ← «la piedra | que desecharon los constructores» (como en otros días)
+AD HORAM MEDIAM v: אֱ֝לֹהַ֗י אֲרוֹמְמֶֽךָּ׃ ← «Dios mío | te ensalzaré» (como en otros días)
+AD II VESPERAS v1: נְאֻ֤ם יְהוָ֨ה ׀ לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י ← «oráculo de YHWH | a mi Señor | siéntate a mi derecha» (como en otros días)
+
+== Glosas del «Gloria» que quedaron tras el encabezado de página, devueltas a su sitio (1) ==

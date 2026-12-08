@@ -36,3 +36,13 @@ AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acen
 AD LAUDES MATUTINAS v: הָאֶ֙בֶן֙ → הָאֶ֨בֶן֙ (Ezek.36.26)
 AD HORAM MEDIAM v: וְ֝ת֣וֹרָתְךָ֗ → וְ֝תֽוֹרָתְךָ֗ (Ps.119.174)
 AD HORAM MEDIAM v16: תּ֖וּבַלְנָה → תּ֭וּבַלְנָה (Ps.45.16)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.8.3: repuesta la línea que faltaba «לְמַ֥עַן צוֹרְרֶ֑יךָ» (copiada de ascension.json)
+AD LAUDES MATUTINAS — Ezek.36.26: repuesta la línea que faltaba «וְר֥וּחַ חֲדָשָׁ֖ה אֶתֵּ֣ן בְּקִרְבְּכֶ֑ם» (copiada de ps4-sab.json)
+AD LAUDES MATUTINAS — Ps.92.10: repuesta la línea que faltaba «כִּֽי־הִנֵּ֣ה אֹיְבֶ֣יךָ יֹאבֵ֑דוּ» (copiada de ps2-sab.json)
+AD LAUDES MATUTINAS — Ps.92.8: repuesta la línea que faltaba «וַ֭יָּצִיצוּ כָּל־פֹּ֣עֲלֵי אָ֑וֶן» (copiada de ps2-sab.json)
+AD HORAM MEDIAM — Ps.45.5: repuesta la línea que faltaba «עַֽל־דְּבַר־אֱ֭מֶת וְעַנְוָה־צֶ֑דֶק» (copiada de pas-w4-sab.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ezek.36.24: repuesta la línea que faltaba «וְקִבַּצְתִּ֥י אֶתְכֶ֖ם מִכָּל־הָאֲרָצ֑וֹת» (copiada de ps4-sab.json)

@@ -49,3 +49,9 @@ p53 Ps.122.8: PDF «וְעָ֑י» → WLC «וְרֵעָ֑י» (1 letra(s) ause
 p53 Ps.122.9: PDF «אֱלֹהֵ֑ינּ» → WLC «אֱלֹהֵ֑ינוּ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 p55 Ps.127.1: PDF «בֹּ֑» → WLC «בּ֑וֹ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
 p56 Ps.127.5: PDF «יֵבֹ֑» → WLC «יֵבֹ֑שׁוּ» (2 letra(s) ausentes en el PDF)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD LAUDES MATUTINAS: libéra → líbera

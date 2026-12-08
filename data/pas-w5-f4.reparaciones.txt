@@ -36,3 +36,15 @@ AD VESPERAS v: הָיִ֑ית → הָיִ֑יתָ (acento)
 AD HORAM MEDIAM v: מִמִּצְוֹתֶֽיךָ → מִמִּצְוֺתֶֽיךָ (Ps.119.10)
 AD HORAM MEDIAM v14: עֵדְוֹתֶ֥יךָ → עֵדְוֺתֶ֥יךָ (Ps.119.14)
 AD VESPERAS v13: ל֗וּלֵא → לׅׄוּלֵׅׄ֗אׅׄ (Ps.27.13)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v11: סבבוני → סְבָב֑וּנֻי (Ps.17.11)
+AD HORAM MEDIAM v: וצפינך → וּֽצְפֻינְךָ֮ (Ps.17.14)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD HORAM MEDIAM v9: מִפְּנֵ֣י רְ֭שָׁעִים ז֣וּ שַׁדּ֑וּנִי ← «de los malvados | que me despojan» (como en otros días)
+AD HORAM MEDIAM v13: קוּמָ֤ה יְהוָ֗ה קַדְּמָ֣ה פָ֭נָיו הַכְרִיעֵ֑הוּ ← «levántate, YHWH | sal a su encuentro | derríbalo» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.36.7: repuesta la línea que faltaba «מִ֭שְׁפָּטֶךָ תְּה֣וֹם רַבָּ֑ה» (copiada de ps1-f4.json)
+AD LAUDES MATUTINAS — Ps.36.5: repuesta la línea que faltaba «יִ֭תְיַצֵּב עַל־דֶּ֣רֶךְ לֹא־ט֑וֹב» (copiada de ps1-f4.json)

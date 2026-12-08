@@ -1,0 +1,8 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v: לדבריך → לִדְבָרְיךָ֥ (Ps.119.147)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD HORAM MEDIAM v2: אֲבָרֲכָ֣ה אֶת־יְהוָ֣ה בְּכׇל־עֵ֑ת ← «bendeciré a YHWH en todo tiempo» (como en otros días)
+AD HORAM MEDIAM v9: טַעֲמ֣וּ וּ֭רְאוּ כִּי־ט֣וֹב יְהוָ֑ה ← «gustad y ved | qué bueno es YHWH» (como en otros días)

@@ -43,3 +43,8 @@ AD II VESPERAS v6: םִָ֑לָׁשַׁ֭אֲלוּ שְׁל֣וֹם יְרוּ�
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v16: צִוְּךָ → צִוְּךָ֖ (Deut.5.16)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.118.27: repuesta la línea que faltaba «אִסְרוּ־חַ֥ג בַּעֲבֹתִ֑ים» (copiada de 2026-12-06.json)
+AD II VESPERAS — Ps.127.2: repuesta la línea que faltaba «אֹ֭כְלֵי לֶ֣חֶם הָעֲצָבִ֑ים» (copiada de inmaculada.json)
+AD II VESPERAS — Ps.127.1: repuesta la línea que faltaba «שָׁ֤וְא׀ עָמְל֣וּ בוֹנָ֣יו בּ֑וֹ» (copiada de inmaculada.json)

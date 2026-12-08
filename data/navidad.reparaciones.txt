@@ -88,3 +88,17 @@ navidad p1520 Ps.130.2: PDF «אֲדֹ» → WLC «אֲדֹנָי֮» (2 letra(s
 navidad p1521 Ps.130.7: PDF «וְהַבֵּ֖ה» → WLC «וְהַרְבֵּ֖ה» (1 letra(s) ausentes en el PDF)
 navidad p1521 Ps.130.8: PDF «יִשְׂאֵ֑ל» → WLC «יִשְׂרָאֵ֑ל» (1 letra(s) ausentes en el PDF)
 navidad p1521 Ps.130.8: PDF «כֹּ֗ל» → WLC «מִ֝כֹּ֗ל» (1 letra(s) ausentes en el PDF)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD LAUDES MATUTINAS v: צָמְאָ֬ה לְךָ֨ ׀ נַפְשִׁ֗י ← «tiene sed | de ti | mi alma» (como en otros días)
+AD LAUDES MATUTINAS v: וּבְצֵ֖ל כְּנָפֶ֣יךָ אֲרַנֵּֽן׃ ← «y a la sombra de tus alas | exulto» (como en otros días)
+
+
+== Revisión del latín y del griego (a mano) ==
+AD II VESPERAS: glosa del subtítulo devuelta a su sitio
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD II VESPERAS — Ps.130.3: añadida al final de la línea la palabra que faltaba «יָ֑הּ»

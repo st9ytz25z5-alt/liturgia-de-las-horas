@@ -33,3 +33,26 @@ AD VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: allelú́ia → allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: allelú́ia → allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: allelú́ia → allelúia
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.19.14: repuesta la línea que faltaba «אָ֣ז אֵיתָ֑ם» (copiada de 2026-12-25.json)
+AD HORAM MEDIAM — Ps.19.10: repuesta la línea que faltaba «מִֽשְׁפְּטֵי־יְהוָ֥ה אֱמֶ֑ת» (copiada de 2026-12-25.json)
+AD HORAM MEDIAM — Ps.19.5: repuesta la línea que faltaba «וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם» (copiada de ascension.json)
+AD HORAM MEDIAM — Ps.8.3: repuesta la línea que faltaba «לְמַ֥עַן צוֹרְרֶ֑יךָ» (copiada de ascension.json)
+AD VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.19.15: repuesta la línea que faltaba «וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ» (copiada de 2026-12-25.json)
+AD HORAM MEDIAM — Ps.19.7: repuesta la línea que faltaba «וּתְקוּפָת֥וֹ עַל־קְצוֹתָ֑ם» (copiada de ascension.json)

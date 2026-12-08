@@ -1,0 +1,13 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD VESPERAS v: נודו → נ֝֗וּדִו (Ps.11.1)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v13: וְעַתָּ֣ה אֱלֹהֵ֔ינוּ מוֹדִ֥ים אֲנַ֖חְנוּ לָ֑ךְ ← «y ahora, Dios nuestro, | te damos gracias» (como en otros días)
+AD LAUDES MATUTINAS v: יָחִ֥יל יְ֝הוָ֗ה מִדְבַּ֥ר קָדֵֽשׁ׃ ← «sacude YHWH | el desierto de Cadés» (como en otros días)
+AD HORAM MEDIAM v: מִֽנִּסְתָּר֥וֹת נַקֵּֽנִי׃ ← «de las faltas ocultas límpiame» (como en otros días)
+AD VESPERAS v: וְר֥וּחַ זִלְעָפ֗וֹת מְנָ֣ת כּוֹסָֽם׃ ← «y viento abrasador | (es) la porción de su copa» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v: הושר → הַוְשַׁ֖ר (ketiv con las vocales de la qere, como en el códice)

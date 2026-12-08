@@ -1,0 +1,11 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v4: הרבה → הֶ֭רֶבה (Ps.51.4)
+AD LAUDES MATUTINAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+AD HORAM MEDIAM v: ומדבריך → וּ֝מִדְּבָרְיךָ֗ (Ps.119.161)
+AD HORAM MEDIAM v13: ידעת → יָדַ֗עְתִּ (Ps.140.13)
+AD VESPERAS v: וגדולתיך → וּגְדוּלָּתְיךָ֥ (Ps.145.6)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD LAUDES MATUTINAS v9: תְּחַטְּאֵ֣נִי בְאֵז֣וֹב וְאֶטְהָ֑ר ← «rocíame con el hisopo y quedaré limpio» (como en otros días)
+AD HORAM MEDIAM v6: טָֽמְנֽוּ־גֵאִ֨ים ׀ פַּ֡ח לִ֗י ← «los soberbios me esconden trampas» (como en otros días)

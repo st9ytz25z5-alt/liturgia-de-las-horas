@@ -8,3 +8,6 @@ AD LAUDES MATUTINAS v5: לָ֔נו → לָ֔נוּ
 AD LAUDES MATUTINAS v: שִׁכְמ֑ו → שִׁכְמ֑וֹ
 AD LAUDES MATUTINAS v: שְׁמ֜ו → שְׁמ֜וֹ
 AD HORAM MEDIAM v: אֱלֹהֵ֔ינו → אֱלֹהֵ֔ינוּ
+
+== Ketiv/qere escritas como en el códice ==
+AD HORAM MEDIAM v5: מוּדַ֥עַת → מֻידַ֥עַת (ketiv con las vocales de la qere, como en el códice)

@@ -1,0 +1,9 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v21: יצתי → יָצָ֜תִי (Job.1.21)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+
+== Ketiv/qere escritas como en el códice ==
+AD VESPERAS v4: שבותנו → שְׁבִותֵ֑נוּ (ketiv con las vocales de la qere, como en el códice)

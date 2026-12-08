@@ -29,3 +29,11 @@ AD LAUDES MATUTINAS v4: וְנֹ֙גַהּ֙ → וְנֹ֨גַהּ֙ (Hab.3.4)
 AD LAUDES MATUTINAS v13: יָצָ֙אתָ֙ → יָצָ֨אתָ֙ (Hab.3.13)
 AD LAUDES MATUTINAS v: אָנ֙וּחַ֙ → אָנ֨וּחַ֙ (Hab.3.16)
 Hab 3,2: בְּרֹ֖ גֶזרַ חֵ֥ם → בְּרֹ֖גֶז רַחֵ֥ם (revisión a mano)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v11: חסדו → חַסְדִּ֣ו (Ps.59.11)
+AD HORAM MEDIAM v: ועננו → וַעֲנֵֽנִו (Ps.60.7)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v4: הֶ֭רֶב → הֶ֭רֶבה (Ps.51.4, ketiv con las vocales de la qere)
+AD HORAM MEDIAM v: וְ֝יֹדְעֵ֗י → וְֹ֝ידְעֵ֗ו (Ps.119.79, ketiv con las vocales de la qere)

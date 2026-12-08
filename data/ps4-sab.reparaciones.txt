@@ -1,0 +1,11 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v: עלתה → עַלָ֥תָה (Ps.92.16)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: וְנָתַתִּ֥י לָכֶ֖ם לֵ֥ב בָּשָֽׂר׃ ← «y os daré un corazón de carne» (como en otros días)
+AD LAUDES MATUTINAS v: כֹּ֝ל שַׁ֣תָּה תַֽחַת־רַגְלָֽיו׃ ← «todo lo pusiste bajo sus pies» (como en otros días)
+AD HORAM MEDIAM v: וּֽמִשְׁפָּטֶ֥ךָ יַעֲזְרֻֽנִי׃ ← «que tus juicios me auxilien» (como en otros días)
+AD HORAM MEDIAM v8: אָהַ֣בְתָּ צֶּדֶק֮ וַתִּשְׂנָ֫א רֶ֥שַׁע ← «amas la justicia y odias la maldad» (como en otros días)
+

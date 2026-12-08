@@ -61,6 +61,8 @@ def canon(w):  # orden canónico de marcas por letra, para comparar
         elif cur: cur[1].append(c)
     if cur: out.append(cur)
     return ''.join(b+''.join(sorted(m)) for b,m in out)
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from ketiv import codice
 def words(t): return [x for x in re.split(r'[\s־׀׃]+',t) if re.search(r'[א-ת]',x)]
 CACHE=os.path.join(REF,'vocab.json')
 if os.path.exists(CACHE):
@@ -68,7 +70,7 @@ if os.path.exists(CACHE):
 else:
     V1,V2=set(),set()
     for fn in XMLS:
-        for w in re.findall(r'<w [^>]*>([^<]+)</w>',open(fn,encoding='utf-8').read()):
+        for w in re.findall(r'<w [^>]*>([^<]+)</w>',codice(open(fn,encoding='utf-8').read())):
             for x in words(w.replace('/','')):
                 V2.add(canon(norm(x)));V1.add(canon(norm(x,False)))
     json.dump([sorted(V1),sorted(V2)],open(CACHE,'w',encoding='utf-8'),ensure_ascii=False)
@@ -111,7 +113,7 @@ if args.salida:
                 if changed: e['o']=' '.join(toks)
     idx={}
     for fn in XMLS:
-        for w in re.findall(r'<w [^>]*>([^<]+)</w>',open(fn,encoding='utf-8').read()):
+        for w in re.findall(r'<w [^>]*>([^<]+)</w>',codice(open(fn,encoding='utf-8').read())):
             for x in words(w.replace('/','')):
                 cl=clusters(x.replace('ׇ','ָ'))
                 key=tuple((b,frozenset(ACC.sub('',''.join(m)))) for b,m in cl[:-1])+((cl[-1][0],),)

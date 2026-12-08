@@ -48,3 +48,23 @@ AD VESPERAS v: לִֽ֝ימִינְךָ → לִֽ֝ימִינְךָ֗ (acento)
 
 == Acentos restaurados según el WLC (tools/acentos.py) ==
 AD LAUDES MATUTINAS v: וְהַתִּפְאֶ֙רֶת֙ → וְהַתִּפְאֶ֨רֶת֙ (1Chr.29.11)
+
+== Qere escrita como en el códice (ketiv con vocales de la qere) ==
+AD LAUDES MATUTINAS v: הַיְשַׁ֖ר → הַוְשַׁ֖ר (Ps.5.9, ketiv con las vocales de la qere)
+
+== Ketiv/qere escritas como en el códice ==
+AD VESPERAS v: נ֝֗וּדִי → נ֝֗וּדִו (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — 1Chr.29.11: repuesta la línea que faltaba «כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ» (copiada de ps1-f2.json)
+AD LAUDES MATUTINAS — Ps.5.10: repuesta la línea que faltaba «קֶֽבֶר־פָּת֥וּחַ גְּרוֹנָ֑ם» (copiada de ps1-f2.json)
+AD HORAM MEDIAM — Ps.19.14: repuesta la línea que faltaba «אָ֣ז אֵיתָ֑ם» (copiada de 2026-12-25.json)
+AD HORAM MEDIAM — Ps.19.10: repuesta la línea que faltaba «מִֽשְׁפְּטֵי־יְהוָ֥ה אֱמֶ֑ת» (copiada de 2026-12-25.json)
+AD VESPERAS — Ps.15.4: repuesta la línea que faltaba «וְאֶת־יִרְאֵ֣י יְהוָ֣ה יְכַבֵּ֑ד» (copiada de ps1-f2.json)
+AD VESPERAS — Ps.11.4: repuesta la línea que faltaba «עֵינָ֥יו יֶחֱז֑וּ» (copiada de ps1-f2.json)
+AD VESPERAS — Ps.11.2: repuesta la línea que faltaba «כּוֹנְנ֣וּ חִצָּ֣ם עַל־יֶ֑תֶר» (copiada de ps1-f2.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.5.12: repuesta la línea que faltaba «וְתָסֵ֣ךְ עָלֵ֑ימוֹ» (copiada de ps1-f2.json)
+AD HORAM MEDIAM — Ps.19.15: repuesta la línea que faltaba «וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ» (copiada de 2026-12-25.json)
+AD VESPERAS — Ps.15.5: repuesta la línea que faltaba «וְשֹׁ֥חַד עַל־נָקִ֗י לֹ֥א לָ֫קָ֥ח» (copiada de ps1-f2.json)

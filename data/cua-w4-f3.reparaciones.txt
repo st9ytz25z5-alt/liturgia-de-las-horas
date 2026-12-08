@@ -63,3 +63,13 @@ AD VESPERAS v: שִׁ֝מְךָ → שִׁ֝מְךָ֗ (acento)
 
 == Grupos rehechos con el WLC (tools/rehaz.py) ==
 AD VESPERAS v: םִַ֑לָׁאִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּש → אִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּשָׁלִַ֑ם
+
+== Ketiv/qere escritas como en el códice ==
+AD LAUDES MATUTINAS v5: מְלׇשְׁנִ֬י → מְלָושְׁנִ֬י (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.144.7: repuesta la línea que faltaba «פְּצֵ֣נִי וְ֭הַצִּילֵנִי מִמַּ֣יִם רַבִּ֑ים» (copiada de ps4-f3.json)
+AD LAUDES MATUTINAS — Ps.101.3: repuesta la línea que faltaba «עֲשֹֽׂה־סֵטִ֥ים שָׂנֵ֑אתִי» (copiada de ps4-f3.json)
+AD VESPERAS — Ps.138.7: repuesta la línea que faltaba «עַ֤ל אַ֣ף אֹ֭יְבַי תִּשְׁלַ֣ח יָדֶ֑ךָ» (copiada de ps4-f3.json)
+AD VESPERAS — Ps.138.2: repuesta la línea que faltaba «עַל־חַסְדְּךָ֥ וְעַל־אֲמִתֶּ֑ךָ» (copiada de ps4-f3.json)
+AD VESPERAS — Ps.137.3: repuesta la línea que faltaba «וְתוֹלָלֵ֣ינוּ שִׂמְחָ֑ה» (copiada de ps4-f3.json)

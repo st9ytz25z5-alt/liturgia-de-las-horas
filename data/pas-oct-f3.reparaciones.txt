@@ -40,3 +40,21 @@ AD LAUDES MATUTINAS v5: אֲבָרֶכְךָ → אֲבָרֶכְךָ֣ (Ps.63.5
 
 == Ortografía igualada al WLC (tools/acentos.py --exacto) ==
 AD HORAM MEDIAM v: מִצְוֹתֶֽיךָ → מִצְוֺתֶֽיךָ (Ps.119.6)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD HORAM MEDIAM: quáerite → quǽrite
+AD HORAM MEDIAM: quáerite → quǽrite
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: allelú́ia → allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: allelú́ia → allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: Allelú́ia → Allelúia
+AD VESPERAS: allelú́ia → allelúia
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.23.4: repuesta la línea que faltaba «כִּי־אַתָּ֥ה עִמָּדִ֑י» (copiada de ps2-dom.json)
+AD VESPERAS — Ps.110.4: repuesta la línea que faltaba «אַתָּֽה־כֹהֵ֥ן לְעוֹלָ֑ם» (copiada de 2026-12-06.json)

@@ -63,3 +63,19 @@ anunciacion p1766 Ps.130.2: PDF «אֲדֹ» → WLC «אֲדֹנָי֮» (2 let
 anunciacion p1767 Ps.130.7: PDF «וְהַבֵּ֖ה» → WLC «וְהַרְבֵּ֖ה» (1 letra(s) ausentes en el PDF)
 anunciacion p1767 Ps.130.8: PDF «יִשְׂאֵ֑ל» → WLC «יִשְׂרָאֵ֑ל» (1 letra(s) ausentes en el PDF)
 anunciacion p1767 Ps.130.8: PDF «כֹּ֗ל» → WLC «מִ֝כֹּ֗ל» (1 letra(s) ausentes en el PDF)
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD I VESPERAS v19: דברו → דְּבָרָ֣ו (Ps.147.19)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וַאֲנַ֤חְנוּ עַ֣ם מַ֭רְעִיתוֹ וְצֹ֣אן יָד֑וֹ ← «y nosotros | el pueblo que él pastorea | y el rebaño de su mano» (como en otros días)
+AD LAUDES MATUTINAS v5: כֵּ֣ן אֲבָרֶכְךָ֣ בְחַיָּ֑י ← «así | te bendeciré | en mi vida» (como en otros días)
+AD LAUDES MATUTINAS v: תְּ֝הִלָּת֗וֹ בִּקְהַ֥ל חֲסִידִֽים׃ ← «su alabanza | en la asamblea de los fieles» (como en otros días)
+AD LAUDES MATUTINAS v: וְ֝נִכְבְּדֵיהֶ֗ם בְּכַבְלֵ֥י בַרְזֶֽל׃ ← «y a sus nobles | con cadenas de hierro» (como en otros días)
+
+
+== Revisión del latín y del griego (a mano) ==
+AD I VESPERAS: glosa del responsorio devuelta a su línea; «En tiempo pascual…» queda como rúbrica
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD II VESPERAS — Ps.130.3: añadida al final de la línea la palabra que faltaba «יָ֑הּ»

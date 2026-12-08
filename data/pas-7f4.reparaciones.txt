@@ -5,3 +5,15 @@ AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
 AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
 AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
 AD LAUDES MATUTINAS v: יְ֝מִינ֗ו → יְ֝מִינ֗וֹ
+
+== Ketiv/qere escritas como en el códice ==
+AD VESPERAS v4: שְׁבִיתֵ֑נוּ → שְׁבִותֵ֑נוּ (ketiv con las vocales de la qere, como en el códice)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.86.14: repuesta la línea que faltaba «וַעֲדַ֣ת עָ֭רִיצִים בִּקְשׁ֣וּ נַפְשִׁ֑י» (copiada de comp-f2.json)
+AD LAUDES MATUTINAS — Ps.86.9: repuesta la línea que faltaba «יָב֤וֹאוּ׀ וְיִשְׁתַּחֲו֣וּ לְפָנֶ֣יךָ אֲדֹנָ֑י» (copiada de comp-f2.json)
+AD VESPERAS — Ps.127.2: repuesta la línea que faltaba «אֹ֭כְלֵי לֶ֣חֶם הָעֲצָבִ֑ים» (copiada de inmaculada.json)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.86.17: repuesta la línea que faltaba «וְיִרְא֣וּ שֹׂנְאַ֣י וְיֵבֹ֑שׁוּ» (copiada de comp-f2.json)
+AD VESPERAS — Ps.127.1: repuesta la línea que faltaba «שָׁ֤וְא׀ עָמְל֣וּ בוֹנָ֣יו בּ֑וֹ» (copiada de 2026-12-16.json)

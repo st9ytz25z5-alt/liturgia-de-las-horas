@@ -1,0 +1,15 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD HORAM MEDIAM v: בגיים → בַּגֹּייִ֣ם (Ps.79.10)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD HORAM MEDIAM v: מַ֭הֵר יְקַדְּמ֣וּנוּ רַחֲמֶ֑יךָ ← «que tu compasión venga pronto a nuestro encuentro»
+AD HORAM MEDIAM v: עַד־מָתַ֥י עָ֝שַׁ֗נְתָּ בִּתְפִלַּ֥ת עַמֶּֽךָ׃ ← «¿hasta cuándo estarás airado | contra la oración de tu pueblo?» (como en otros días)
+AD HORAM MEDIAM v: וְאֶל־נָ֝הָ֗ר יֽוֹנְקוֹתֶֽיהָ׃ ← «y sus brotes hasta el río» (como en otros días)
+AD HORAM MEDIAM v19: וְלֹא־נָס֥וֹג מִמֶּ֑ךָּ ← «no nos apartaremos de ti» (como en otros días)
+AD VESPERAS v: מִפְּרִ֥י בִטְנְךָ֑ אָ֝שִׁ֗ית לְכִסֵּא־לָֽךְ׃ ← «a uno del fruto de tus entrañas | pondré sobre tu trono» (como en otros días)
+AD VESPERAS v18: א֭וֹיְבָיו אַלְבִּ֣ישׁ בֹּ֑שֶׁת ← «a sus enemigos los vestiré de ignominia» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.87.5: añadida al final de la línea la palabra que faltaba «בָּ֑הּ»

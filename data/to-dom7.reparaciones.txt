@@ -1,0 +1,12 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v: צבאו → צְבָאָֽו (Ps.148.2)
+
+== Sal 148,2b-4 rehecho (faltaba el v. 3b y las glosas estaban corridas); copiado de 2026-12-13 ==
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וַאֲנַ֤חְנוּ עַ֣ם מַ֭רְעִיתוֹ וְצֹ֣אן יָד֑וֹ ← «y nosotros | el pueblo que él pastorea | y el rebaño de su mano» (como en otros días)
+AD LAUDES MATUTINAS v: עֵ֥ץ פְּ֝רִ֗י וְכׇל־אֲרָזִֽים׃ ← «árboles frutales y todos los cedros» (como en otros días)
+AD II VESPERAS v1: נְאֻ֤ם יְהוָ֨ה ׀ לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י ← «oráculo de YHWH | a mi Señor | siéntate a mi derecha» (como en otros días)
+AD II VESPERAS v: דְּ֝רוּשִׁ֗ים לְכׇל־חֶפְצֵיהֶֽם׃ ← «dignas de estudio para los que las aman» (como en otros días)
+AD II VESPERAS v: קָד֖וֹשׁ וְנוֹרָ֣א שְׁמֽוֹ׃ ← «su nombre es santo y temible» (como en otros días)

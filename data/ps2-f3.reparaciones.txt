@@ -1,0 +1,20 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD VESPERAS v: וצירם → וְ֭צֻירָם (Ps.49.15)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v: יְבִיא֥וּנִי אֶל־הַֽר־קָ֝דְשְׁךָ֗ וְאֶל־מִשְׁכְּנוֹתֶֽיךָ׃ ← «que me lleven a tu monte santo | y a tus moradas» (como en otros días)
+AD LAUDES MATUTINAS v: מִיּ֥וֹם עַד־לַ֖יְלָה תַּשְׁלִימֵֽנִי׃ ← «de la mañana a la noche acabas conmigo» (como en otros días)
+AD LAUDES MATUTINAS v6: נ֤וֹרָא֨וֹת ׀ בְּצֶ֣דֶק תַּ֭עֲנֵנוּ אֱלֹהֵ֣י יִשְׁעֵ֑נוּ ← «con prodigios de justicia nos respondes | Dios de nuestra salvación» (como en otros días)
+AD LAUDES MATUTINAS v: וּ֝מַעְגָּלֶ֗יךָ יִרְעֲפ֥וּן דָּֽשֶׁן׃ ← «tus carriles rezuman abundancia» (como en otros días)
+AD HORAM MEDIAM v: וָֽ֝אֶשְׁמְרָ֗ה תּוֹרָתֶֽךָ׃ ← «y guardo tu ley» (como en otros días)
+AD VESPERAS v: יַ֝֗חַד עָשִׁ֥יר וְאֶבְיֽוֹן׃ ← «ricos y pobres a la vez» (como en otros días)
+AD VESPERAS v: לֹ֖א יִרְאֶ֣ה הַשָּֽׁחַת׃ ← «sin ver la fosa» (como en otros días)
+AD VESPERAS v: וְ֝יוֹדֻ֗ךָ כִּי־תֵיטִ֥יב לָֽךְ׃ ← «y lo alaban porque te va bien» (como en otros días)
+
+== Acentos latinos corregidos (tools/latin_acentos.py) ==
+AD VESPERAS: difficíle → diffícile
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.54.8: añadida al final de la línea la palabra que faltaba «לָּ֑ךְ»

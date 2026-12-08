@@ -1,0 +1,15 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v: וצנוף → וּצְנִ֥וף (Isa.62.3)
+AD HORAM MEDIAM v: לדבריך → לִדְבָרְיךָ֥ (Ps.119.147)
+AD VESPERAS v6: פלאיה → פְּלִ֣אָֽיה (Ps.139.6)
+AD VESPERAS v: ולא → וְלֹ֖א (Ps.139.16)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD HORAM MEDIAM v145: קָרָ֣אתִי בְכׇל־לֵ֭ב עֲנֵ֥נִי יְהוָ֗ה ← «clamo con todo el corazón | respóndeme, YHWH» (como en otros días)
+AD HORAM MEDIAM v152: קֶ֣דֶם יָ֭דַעְתִּי מֵעֵדֹתֶ֑יךָ ← «desde antiguo sé por tus testimonios» (como en otros días)
+AD HORAM MEDIAM v: וְלֹא־יָ֝בִ֗ין אֱלֹהֵ֥י יַעֲקֹֽב׃ ← «el Dios de Jacob no se entera» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD HORAM MEDIAM — Ps.94.7: añadida al final de la línea la palabra que faltaba «יָּ֑הּ»

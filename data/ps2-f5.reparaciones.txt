@@ -1,0 +1,16 @@
+
+== Ortografía igualada al WLC (tools/acentos.py --exacto) ==
+AD LAUDES MATUTINAS v: מידעת → מֻידַ֥עַת (Isa.12.5)
+AD HORAM MEDIAM v7: יצפינו → יִצְפֹּ֗ינוּ (Ps.56.7)
+AD VESPERAS v17: ינין → יִנֹּ֪ין (Ps.72.17)
+
+== Glosas sueltas devueltas a su verso (tools/glosas.py) ==
+AD INVITATORIUM v: וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם ← «y dije | son un pueblo de corazón extraviado» (como en otros días)
+AD LAUDES MATUTINAS v8: אֱלֹהִ֣ים צְבָא֣וֹת הֲשִׁיבֵ֑נוּ ← «Dios de los ejércitos, restáuranos» (como en otros días)
+AD LAUDES MATUTINAS v15: אֱלֹהִ֣ים צְבָאוֹת֮ שֽׁ֫וּב־נָ֥א ← «Dios de los ejércitos, vuélvete» (como en otros días)
+AD LAUDES MATUTINAS v: יֵ֝לְכ֗וּ בְּֽמוֹעֲצוֹתֵיהֶֽם׃ ← «que anden según sus planes» (como en otros días)
+AD HORAM MEDIAM v9: נֹדִי֮ סָפַ֪רְתָּ֫ה אָ֥תָּה שִׂ֣ימָה דִמְעָתִ֣י בְנֹאדֶ֑ךָ ← «tú has contado los pasos de mi destierro | recoge mis lágrimas en tu odre» (como en otros días)
+AD HORAM MEDIAM v: עַ֖ל כׇּל־הָאָ֣רֶץ כְּבוֹדֶֽךָ׃ ← «sobre toda la tierra tu gloria» (como en otros días)
+
+# Medias líneas hebreas que faltaban en el PDF (tools/huecos.py)
+AD LAUDES MATUTINAS — Ps.81.16: añadida al final de la línea la palabra que faltaba «ל֑וֹ»
