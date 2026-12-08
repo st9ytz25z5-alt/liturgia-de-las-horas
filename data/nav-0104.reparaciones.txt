@@ -1,0 +1,16 @@
+## nav-0104
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: בֶּ֔רֶך → בֶּ֔רֶךְ
+AD HORAM MEDIAM v: וְאִמְר֔ו → וְאִמְר֔וּ
+AD HORAM MEDIAM v: עַמְּך → עַמְּךָ
+AD HORAM MEDIAM v: וּפִסֵּ֔ח → וּפִסֵּ֔חַ
+AD HORAM MEDIAM v11: וּגְאָל֕ו → וּגְאָל֕וֹ
+AD HORAM MEDIAM v8: םִָ֑לָׁוְשָׁכְנ֖וּ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v8: יְרוּש → SIN REPARAR (0 candidatos)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v8: םִָ֑לָׁוְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּש → וְשָׁכְנ֖וּ בְּת֣וֹךְ יְרוּשָׁלִָ֑ם

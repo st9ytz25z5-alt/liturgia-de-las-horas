@@ -1,0 +1,26 @@
+## sabado-santo
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: גֵוְך → גֵוְךָ
+AD LAUDES MATUTINAS v: חַיֵּ֖ינו → חַיֵּ֖ינוּ
+AD LAUDES MATUTINAS v: יֶאְשְׁמ֖ו → יֶאְשְׁמ֖וּ
+AD LAUDES MATUTINAS v: וְיִרְפָּאֵ֑נו → וְיִרְפָּאֵ֑נוּ
+AD LAUDES MATUTINAS v: יַ֖ך → יַ֖ךְ
+AD LAUDES MATUTINAS v: יְקִמֵ֖נו → יְקִמֵ֖נוּ
+AD HORAM MEDIAM v: אׇהֳל֑ו → אׇהֳל֑וֹ
+AD HORAM MEDIAM v: בְ֭אׇהֳלו → בְ֭אׇהֳלוֹ
+AD HORAM MEDIAM v: אֵ֝לֶ֗יך → אֵ֝לֶ֗יךָ
+AD HORAM MEDIAM v8: בִּרְצוֹנְך → בִּרְצוֹנְךָ
+AD HORAM MEDIAM v: פָנֶ֗יך → פָנֶ֗יךָ
+AD HORAM MEDIAM v: לְפָנֶ֗יך → לְפָנֶ֗יךָ
+AD VESPERAS v: אֲמָתֶ֑ך → אֲמָתֶ֑ךָ
+AD VESPERAS v: לְפָנֶ֣יך → לְפָנֶ֣יךָ
+AD VESPERAS v: יָדֶ֣יך → יָדֶ֣יךָ
+AD VESPERAS v: לְך → לְךָ
+AD VESPERAS v: אֵ֝לֶיך → אֵ֝לֶיךָ
+AD LAUDES MATUTINAS v: גֵוְךָ → גֵוְךָ֖ (acento)
+AD HORAM MEDIAM v: הָיִ֑ית → הָיִ֑יתָ (acento)
+AD HORAM MEDIAM v8: בִּרְצוֹנְךָ → בִּרְצוֹנְךָ֮ (acento)

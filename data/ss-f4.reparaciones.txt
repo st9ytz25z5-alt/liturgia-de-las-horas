@@ -1,0 +1,19 @@
+## ss-f4
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: לְמַלְכּ֔ו → לְמַלְכּ֔וֹ
+AD LAUDES MATUTINAS v: כַּֽחַלָּמִ֔יש → כַּֽחַלָּמִ֔ישׁ
+AD HORAM MEDIAM v: מֵ֝רְחֹבָ֗ה → מֵ֝רְחֹבָ֗הּ
+AD HORAM MEDIAM v: לָ֑מו → לָ֑מוֹ
+AD HORAM MEDIAM v: רַ → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: כּ֖ → SIN REPARAR (0 candidatos)
+AD VESPERAS v: יְבָרֵ֑כו → יְבָרֵ֑כוּ
+AD VESPERAS v: לָּ֣נו → לָּ֣נוּ
+AD VESPERAS v: אִתָּ֣נו → אִתָּ֣נוּ
+AD LAUDES MATUTINAS v: פָנַי → פָנַי֙ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD HORAM MEDIAM v: רַ כּ֖ וּדְבָרָ֥יו מִשֶּׁ֗מֶן → רַכּ֖וּ דְבָרָ֥יו מִשֶּׁ֗מֶן

@@ -1,0 +1,18 @@
+## pas-7f6
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: נַפְשֶׁ֔ך → נַפְשֶׁ֔ךָ
+AD LAUDES MATUTINAS v: הִכִּיתָ֔נו → הִכִּיתָ֔נוּ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃

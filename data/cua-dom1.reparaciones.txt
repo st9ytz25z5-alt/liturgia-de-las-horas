@@ -1,0 +1,38 @@
+## cua-dom1
+AD HORAM MEDIAM v: דֹּ֭עֲכו → דֹּ֭עֲכוּ
+AD HORAM MEDIAM v27: לָ֥נו → לָ֥נוּ
+AD HORAM MEDIAM v29: אֱלֹהֶ֖יך → אֱלֹהֶ֖יךָ
+AD HORAM MEDIAM v: וּמָצָ֑את → וּמָצָ֑אתָ
+AD HORAM MEDIAM v: תִדְרְשֶׁ֔נּו → תִדְרְשֶׁ֔נּוּ
+AD HORAM MEDIAM v: לְבָבְך → לְבָבְךָ
+AD HORAM MEDIAM v30: וּמְצָא֕וּך → וּמְצָא֕וּךָ
+AD HORAM MEDIAM v: וְשַׁבְת → וְשַׁבְתָּ
+AD HORAM MEDIAM v: אֱלֹהֶ֔יך → אֱלֹהֶ֔יךָ
+AD HORAM MEDIAM v31: אֱלֹהֶ֔יך → אֱלֹהֶ֔יךָ
+AD HORAM MEDIAM v31: יַרְפְּך → יַרְפְּךָ
+AD HORAM MEDIAM v: יַשְׁחִיתֶ֑ך → יַשְׁחִיתֶ֑ךָ
+AD HORAM MEDIAM v: אֲבֹתֶ֔יך → אֲבֹתֶ֔יךָ
+AD II VESPERAS v: אֹ֝יְבֶ֗יך → אֹ֝יְבֶ֗יךָ
+AD II VESPERAS v3: חֵ֫ילֶ֥ך → חֵ֫ילֶ֥ךָ
+AD II VESPERAS v: קֹ֖דֶש → קֹ֖דֶשׁ
+AD II VESPERAS v: לְ֝ך → לְ֝ךָ
+AD II VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
+AD II VESPERAS v4: רָקְד֣ו → רָקְד֣וּ
+AD II VESPERAS v6: תִּרְקְד֣ו → תִּרְקְד֣וּ
+AD II VESPERAS v: חַ֝לָּמִ֗יש → חַ֝לָּמִ֗ישׁ
+AD HORAM MEDIAM v: וָנַ֨חַת → וָנַ֨חַת֙ (acento)
+AD HORAM MEDIAM v: יִשְׁכַּח → יִשְׁכַּח֙ (acento)
+AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
+AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)
+# Hebreo FreeSerif reconstruido con el WLC
+cua-dom1 p4576 Ps.95.1: PDF «לְ֭כ» → WLC «לְ֭כוּ» (1 letra(s) ausentes en el PDF)
+cua-dom1 p4577 Ps.95.4: PDF «בְּ֭יָד» → WLC «בְּ֭יָדוֹ» (1 letra(s) ausentes en el PDF)
+cua-dom1 p4577 Ps.95.5: PDF «עָשָׂ֑הּ» → WLC «עָשָׂ֑הוּ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+cua-dom1 p4577 Ps.95.7: PDF «אֱלֹהֵ֗ינּ» → WLC «אֱלֹהֵ֗ינוּ» (1 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+cua-dom1 p4577 Ps.95.7: PDF «וַאֲנַ֤חְנ» → WLC «וַאֲנַ֤חְנוּ» (1 letra(s) ausentes en el PDF)
+cua-dom1 p4577 Ps.95.7: PDF «עַּ֣ם» → WLC «עַ֣ם» (1 letra(s) con marcas distintas)
+cua-dom1 p4577 Ps.95.7: PDF «מַ֭רְעִיתוְֹ» → WLC «מַ֭רְעִיתוֹ» (1 letra(s) con marcas distintas)
+cua-dom1 p4577 Ps.95.7: PDF «צֹ֣אן» → WLC «וְצֹ֣אן» (1 letra(s) ausentes en el PDF)
+cua-dom1 p4577 Ps.95.7: PDF «יָד֑» → WLC «יָד֑וֹ» (1 letra(s) ausentes en el PDF)
+cua-dom1 p4577 Ps.95.10: PDF «יָדְּ» → WLC «יָדְע֥וּ» (2 letra(s) ausentes en el PDF) (1 letra(s) con marcas distintas)
+cua-dom1 p4577 Ps.95.10: PDF «דְכָֽי» → WLC «דְרָכָֽי» (1 letra(s) ausentes en el PDF)

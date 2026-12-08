@@ -1,0 +1,10 @@
+## nav-0107
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v5: לָ֔נו → לָ֔נוּ
+AD LAUDES MATUTINAS v: שִׁכְמ֑ו → שִׁכְמ֑וֹ
+AD LAUDES MATUTINAS v: שְׁמ֜ו → שְׁמ֜וֹ
+AD HORAM MEDIAM v: אֱלֹהֵ֔ינו → אֱלֹהֵ֔ינוּ

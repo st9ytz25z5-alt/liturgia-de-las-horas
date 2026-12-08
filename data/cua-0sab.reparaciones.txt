@@ -1,0 +1,19 @@
+## cua-0sab
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: תֵּלֵ֔כו → תֵּלֵ֔כוּ
+AD LAUDES MATUTINAS v16: רֹ֥ע → רֹ֥עַ
+AD LAUDES MATUTINAS v: יַלְבִּ֔ינו → יַלְבִּ֔ינוּ
+AD HORAM MEDIAM v: אֱ֭לֹהֶיך → אֱ֭לֹהֶיךָ
+AD HORAM MEDIAM v: עַ֝מֵּ֗ך → עַ֝מֵּ֗ךְ
+AD HORAM MEDIAM v: אֲ֝דֹנַ֗יִך → אֲ֝דֹנַ֗יִךְ
+AD HORAM MEDIAM v: יְחַלּ֗ו → יְחַלּ֗וּ
+AD HORAM MEDIAM v: רֵעוֹתֶ֑יה → רֵעוֹתֶ֑יהָ
+AD HORAM MEDIAM v: יְ֝הוֹדֻ֗ך → יְ֝הוֹדֻ֗ךָ
+AD HORAM MEDIAM v: יְצַרְתִּ֤יך → יְצַרְתִּ֤יךָ
+AD HORAM MEDIAM v22: פְּשָׁעֶ֔יך → פְּשָׁעֶ֔יךָ
+AD HORAM MEDIAM v22: חַטֹּאותֶ֑יך → חַטֹּאותֶ֑יךָ
+AD LAUDES MATUTINAS v: כַּשָּׁנִים → כַּשָּׁנִים֙ (acento)

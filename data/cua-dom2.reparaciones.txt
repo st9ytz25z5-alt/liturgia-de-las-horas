@@ -1,0 +1,33 @@
+## cua-dom2
+AD I VESPERAS v: חֲ֝סִידְך → חֲ֝סִידְךָ
+AD I VESPERAS v: פָּנֶ֑יך → פָּנֶ֑יךָ
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: דֹּ֭עֲכו → דֹּ֭עֲכוּ
+AD LAUDES MATUTINAS v27: לָ֥נו → לָ֥נוּ
+AD HORAM MEDIAM v: וּ֝מִשְׁעַנְתֶּ֗ך → וּ֝מִשְׁעַנְתֶּ֗ךָ
+AD HORAM MEDIAM v: לְפָנֶ֗יך → לְפָנֶ֗יךָ
+AD HORAM MEDIAM v29: אֱלֹהֶ֖יך → אֱלֹהֶ֖יךָ
+AD HORAM MEDIAM v: וּמָצָ֑את → וּמָצָ֑אתָ
+AD HORAM MEDIAM v: תִדְרְשֶׁ֔נּו → תִדְרְשֶׁ֔נּוּ
+AD HORAM MEDIAM v: לְבָבְך → לְבָבְךָ
+AD HORAM MEDIAM v30: וּמְצָא֕וּך → וּמְצָא֕וּךָ
+AD HORAM MEDIAM v: וְשַׁבְת → וְשַׁבְתָּ
+AD HORAM MEDIAM v: אֱלֹהֶ֔יך → אֱלֹהֶ֔יךָ
+AD HORAM MEDIAM v31: אֱלֹהֶ֔יך → אֱלֹהֶ֔יךָ
+AD HORAM MEDIAM v31: יַרְפְּך → יַרְפְּךָ
+AD HORAM MEDIAM v: יַשְׁחִיתֶ֑ך → יַשְׁחִיתֶ֑ךָ
+AD HORAM MEDIAM v: אֲבֹתֶ֔יך → אֲבֹתֶ֔יךָ
+AD II VESPERAS v: אֹ֝יְבֶ֗יך → אֹ֝יְבֶ֗יךָ
+AD II VESPERAS v3: חֵ֫ילֶ֥ך → חֵ֫ילֶ֥ךָ
+AD II VESPERAS v: קֹ֖דֶש → קֹ֖דֶשׁ
+AD II VESPERAS v: לְ֝ך → לְ֝ךָ
+AD II VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
+AD I VESPERAS v: חֲ֝סִידְךָ → חֲ֝סִידְךָ֗ (acento)
+AD HORAM MEDIAM v: וָנַ֨חַת → וָנַ֨חַת֙ (acento)
+AD HORAM MEDIAM v: יִשְׁכַּח → יִשְׁכַּח֙ (acento)
+AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
+AD II VESPERAS v: לְ֝ךָ → לְ֝ךָ֗ (acento)

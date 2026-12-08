@@ -1,0 +1,59 @@
+## viernes-santo
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: רַ֝חֲמֶ֗יך → רַ֝חֲמֶ֗יךָ
+AD LAUDES MATUTINAS v: בְּדׇבְרֶ֗ך → בְּדׇבְרֶ֗ךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁך → קָ֝דְשְׁךָ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁתִּ֝בְנֶ֗ה → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: יְרוּש → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: תּוֹדִ֑יע → תּוֹדִ֑יעַ
+AD LAUDES MATUTINAS v: בְּרֹ֖ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: גֶזרַ → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: חֵ֥ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: הוֹד֔ו → SIN REPARAR (9 candidatos)
+AD LAUDES MATUTINAS v: מְשִׁיחֶ֑ך → מְשִׁיחֶ֑ךָ
+AD LAUDES MATUTINAS v: מֵאִ֖יש → מֵאִ֖ישׁ
+AD LAUDES MATUTINAS v: מַרְאֵ֑הו → מַרְאֵ֑הוּ
+AD LAUDES MATUTINAS v: וְתֹאֲר֖ו → וְתֹאֲר֖וֹ
+AD LAUDES MATUTINAS v15: יִקְפְּצ֥ו → יִקְפְּצ֥וּ
+AD LAUDES MATUTINAS v: רָא֔ו → SIN REPARAR (17 candidatos)
+AD LAUDES MATUTINAS v: שָׁמְע֖ו → SIN REPARAR (18 candidatos)
+AD HORAM MEDIAM v: וְיִירָ֑או → וְיִירָ֑אוּ
+AD HORAM MEDIAM v: אֵלֶ֗יך → אֵלֶ֗יךָ
+AD HORAM MEDIAM v: וַ֝אֲמִתְּך → וַ֝אֲמִתְּךָ
+AD HORAM MEDIAM v: וַ֝אֲמִתְּך → וַ֝אֲמִתְּךָ
+AD HORAM MEDIAM v: עִנִּ֥ית → עִנִּ֥יתָ
+AD HORAM MEDIAM v: יוֹד֬וּך → יוֹד֬וּךָ
+AD HORAM MEDIAM v2: וְכַשֹּׁ֨רֶש → וְכַשֹּׁ֨רֶשׁ
+AD HORAM MEDIAM v: וְנִרְאֵ֥הו → וְנִרְאֵ֥הוּ
+AD HORAM MEDIAM v: מִמֶּ֔נּו → מִמֶּ֔נּוּ
+AD HORAM MEDIAM v: חֲשַׁבְנֻ֔הו → חֲשַׁבְנֻ֔הוּ
+AD HORAM MEDIAM v: נָג֛וּע → נָג֛וּעַ
+AD HORAM MEDIAM v5: מִפְּשָׁעֵ֔נו → מִפְּשָׁעֵ֔נוּ
+AD HORAM MEDIAM v: מֵעֲוֺנֹתֵ֑ינו → מֵעֲוֺנֹתֵ֑ינוּ
+AD HORAM MEDIAM v: שְׁלוֹמֵ֨נו → שְׁלוֹמֵ֨נוּ
+AD HORAM MEDIAM v: וּבַחֲבֻרָת֖ו → וּבַחֲבֻרָת֖וֹ
+AD HORAM MEDIAM v6: תָּעִ֔ינו → תָּעִ֔ינוּ
+AD HORAM MEDIAM v6: לְדַרְכּ֖ו → לְדַרְכּ֖וֹ
+AD HORAM MEDIAM v: פָּנִ֑ינו → פָּנִ֑ינוּ
+AD HORAM MEDIAM v: בּ֔ו → בּ֔וֹ
+AD HORAM MEDIAM v: גֹזְזֶ֖יה → גֹזְזֶ֖יהָ
+AD VESPERAS v: אֲמָתֶ֑ך → אֲמָתֶ֑ךָ
+AD VESPERAS v: לְפָנֶ֣יך → לְפָנֶ֣יךָ
+AD VESPERAS v: יָדֶ֣יך → יָדֶ֣יךָ
+AD VESPERAS v: לְך → לְךָ
+AD VESPERAS v: אֵ֝לֶיך → אֵ֝לֶיךָ
+AD LAUDES MATUTINAS v: קָ֝דְשְׁךָ → קָ֝דְשְׁךָ֗ (acento)
+AD LAUDES MATUTINAS v: הוֹד֔ו → הוֹד֔וֹ (acento)
+AD LAUDES MATUTINAS v: רָא֔ו → רָא֔וּ (acento)
+AD HORAM MEDIAM v: וַ֝אֲמִתְּךָ → וַ֝אֲמִתְּךָ֗ (acento)
+AD HORAM MEDIAM v: וַ֝אֲמִתְּךָ → וַ֝אֲמִתְּךָ֗ (acento)
+AD HORAM MEDIAM v2: וְכַשֹּׁ֨רֶשׁ → וְכַשֹּׁ֨רֶשׁ֙ (acento)
+AD HORAM MEDIAM v: שְׁלוֹמֵ֨נוּ → שְׁלוֹמֵ֨נוּ֙ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁתִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּש → תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלִָֽם׃

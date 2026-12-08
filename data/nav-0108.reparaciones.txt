@@ -1,0 +1,22 @@
+## nav-0108
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: ם → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: ִָֽלָׁכָּל → SIN REPARAR (0 candidatos)
+AD LAUDES MATUTINAS v: בִּירוּש → SIN REPARAR (0 candidatos)
+AD HORAM MEDIAM v: יְשַׁלֵּ֔ח → יְשַׁלֵּ֔חַ
+AD HORAM MEDIAM v: אִמְר֕ו → SIN REPARAR (10 candidatos)
+AD VESPERAS v: יִרְצ֣ו → יִרְצ֣וּ
+AD VESPERAS v: יְבָרֵ֑כו → יְבָרֵ֑כוּ
+AD VESPERAS v: לָּ֣נו → לָּ֣נוּ
+AD VESPERAS v: אִתָּ֣נו → אִתָּ֣נוּ
+AD VESPERAS v: ב֑ו → ב֑וֹ
+AD LAUDES MATUTINAS v: ל֑ו → ל֑וֹ (acento)
+AD HORAM MEDIAM v20: מִכַּשְׂדִּים → מִכַּשְׂדִּים֒ (acento)
+AD HORAM MEDIAM v: אִמְר֕ו → אִמְר֕וּ (acento)
+
+== Grupos rehechos con el WLC (tools/rehaz.py) ==
+AD LAUDES MATUTINAS v: ם׃ִָֽלָׁכָּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּש → כָּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּשָׁלִָֽם׃

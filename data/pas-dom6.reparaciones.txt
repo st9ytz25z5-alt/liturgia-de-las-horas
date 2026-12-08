@@ -1,0 +1,18 @@
+## pas-dom6
+AD I VESPERAS v: חֲ֝סִידְך → חֲ֝סִידְךָ
+AD I VESPERAS v: פָּנֶ֑יך → פָּנֶ֑יךָ
+AD INVITATORIUM v4: בְּ֭יָדו → בְּ֭יָדוֹ
+AD INVITATORIUM v: וַאֲנַ֤חְנו → וַאֲנַ֤חְנוּ
+AD INVITATORIUM v: מַ֭רְעִיתו → מַ֭רְעִיתוֹ
+AD INVITATORIUM v: יָד֑ו → יָד֑וֹ
+AD INVITATORIUM v: יָדְע֥ו → יָדְע֥וּ
+AD LAUDES MATUTINAS v: דֹּ֭עֲכו → דֹּ֭עֲכוּ
+AD LAUDES MATUTINAS v27: לָ֥נו → לָ֥נוּ
+AD HORAM MEDIAM v: וּ֝מִשְׁעַנְתֶּ֗ך → וּ֝מִשְׁעַנְתֶּ֗ךָ
+AD HORAM MEDIAM v: לְפָנֶ֗יך → לְפָנֶ֗יךָ
+AD II VESPERAS v: אֹ֝יְבֶ֗יך → אֹ֝יְבֶ֗יךָ
+AD II VESPERAS v3: חֵ֫ילֶ֥ך → חֵ֫ילֶ֥ךָ
+AD II VESPERAS v: קֹ֖דֶש → קֹ֖דֶשׁ
+AD II VESPERAS v: אַפּ֣ו → אַפּ֣וֹ
+AD I VESPERAS v: חֲ֝סִידְךָ → חֲ֝סִידְךָ֗ (acento)
+AD II VESPERAS v3: נְדָבֹת → נְדָבֹת֮ (acento)
